@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fodel.github.io/quiz-sti/sitemap.xml

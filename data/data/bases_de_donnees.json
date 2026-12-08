@@ -1,0 +1,2022 @@
+[
+  {
+    "id": 7001,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quel langage est utilisé pour créer, modifier ou supprimer la structure des tables ?",
+    "options": [
+      "LMD (Langage de Manipulation de Données)",
+      "LDD (Langage de Définition de Données)",
+      "SELECT",
+      "INSERT INTO"
+    ],
+    "reponse": [
+      "LDD (Langage de Définition de Données)"
+    ],
+    "explication": "Le LDD regroupe notamment `CREATE TABLE`, `ALTER TABLE` et `DROP TABLE`, qui agissent sur la structure des tables."
+  },
+  {
+    "id": 7002,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande permet de créer une nouvelle table dans la base de données ?",
+    "options": [
+      "`INSERT INTO`",
+      "`UPDATE`",
+      "`CREATE TABLE`",
+      "`DELETE FROM`"
+    ],
+    "reponse": [
+      "`CREATE TABLE`"
+    ],
+    "explication": "La commande `CREATE TABLE` définit une nouvelle table, ses colonnes et ses contraintes."
+  },
+  {
+    "id": 7003,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Dans le langage SQL, quel langage permet d’ajouter, de modifier ou de supprimer des enregistrements dans une table ?",
+    "options": [
+      "LDD (Langage de Définition de Données)",
+      "SELECT",
+      "LMD (Langage de Manipulation de Données)",
+      "CREATE TABLE"
+    ],
+    "reponse": [
+      "LMD (Langage de Manipulation de Données)"
+    ],
+    "explication": "Le LMD comprend notamment `INSERT INTO`, `UPDATE` et `DELETE FROM`, qui agissent sur les enregistrements."
+  },
+  {
+    "id": 7004,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LMD est utilisée pour ajouter de nouvelles lignes dans une table ?",
+    "options": [
+      "`UPDATE`",
+      "`CREATE TABLE`",
+      "`INSERT INTO`",
+      "`ALTER TABLE`"
+    ],
+    "reponse": [
+      "`INSERT INTO`"
+    ],
+    "explication": "La commande `INSERT INTO` ajoute un ou plusieurs nouveaux enregistrements dans une table."
+  },
+  {
+    "id": 7005,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande permet de lire des données dans une ou plusieurs tables ?",
+    "options": [
+      "`INSERT INTO`",
+      "`UPDATE`",
+      "`DELETE FROM`",
+      "`SELECT`"
+    ],
+    "reponse": [
+      "`SELECT`"
+    ],
+    "explication": "La commande `SELECT` extrait les données demandées depuis une ou plusieurs tables."
+  },
+  {
+    "id": 7006,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LDD supprime définitivement une table et tout son contenu ?",
+    "options": [
+      "`DELETE FROM`",
+      "`UPDATE`",
+      "`DROP TABLE`",
+      "`ALTER TABLE`"
+    ],
+    "reponse": [
+      "`DROP TABLE`"
+    ],
+    "explication": "`DROP TABLE` supprime la structure de la table ainsi que toutes ses données. `DELETE FROM` supprime seulement des lignes."
+  },
+  {
+    "id": 7007,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LDD modifie la structure d’une table existante ?",
+    "options": [
+      "`UPDATE`",
+      "`INSERT INTO`",
+      "`ALTER TABLE`",
+      "`SELECT`"
+    ],
+    "reponse": [
+      "`ALTER TABLE`"
+    ],
+    "explication": "`ALTER TABLE` permet notamment d’ajouter, de supprimer ou de modifier une colonne et de gérer les contraintes."
+  },
+  {
+    "id": 7008,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle clause de `SELECT` permet de filtrer les lignes retournées ?",
+    "options": [
+      "`WHERE`",
+      "`FILTER`",
+      "`ORDER BY`",
+      "`GROUP BY`"
+    ],
+    "reponse": [
+      "`WHERE`"
+    ],
+    "explication": "La clause `WHERE` est utilisée pour indiquer une condition que les lignes doivent respecter pour être incluses dans le résultat."
+  },
+  {
+    "id": 7009,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle clause de `SELECT` permet de trier les résultats ?",
+    "options": [
+      "`SORT BY`",
+      "`ORDER BY`",
+      "`GROUP BY`",
+      "`HAVING`"
+    ],
+    "reponse": [
+      "`ORDER BY`"
+    ],
+    "explication": "La clause `ORDER BY` trie les lignes du résultat selon une ou plusieurs colonnes, en ordre ascendant (`ASC`) ou descendant (`DESC`)."
+  },
+  {
+    "id": 7010,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle clause de `SELECT` regroupe des lignes pour utiliser des fonctions d'agrégat ?",
+    "options": [
+      "`AGGREGATE BY`",
+      "`ORDER BY`",
+      "`GROUP BY`",
+      "`SUMMARIZE BY`"
+    ],
+    "reponse": [
+      "`GROUP BY`"
+    ],
+    "explication": "La clause `GROUP BY` est utilisée pour regrouper des lignes ayant les mêmes valeurs dans des colonnes spécifiées."
+  },
+  {
+    "id": 7011,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat calcule la moyenne des valeurs d'une colonne ?",
+    "options": [
+      "`AVG()`",
+      "`COUNT()`",
+      "`MAX()`",
+      "`SUM()`"
+    ],
+    "reponse": [
+      "`AVG()`"
+    ],
+    "explication": "La fonction `AVG()` calcule la moyenne arithmétique des valeurs numériques d’une colonne."
+  },
+  {
+    "id": 7012,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat compte le nombre de lignes ?",
+    "options": [
+      "`MIN()`",
+      "`COUNT()`",
+      "`MAX()`",
+      "`SUM()`"
+    ],
+    "reponse": [
+      "`COUNT()`"
+    ],
+    "explication": "`COUNT(*)` compte toutes les lignes d'un groupe, tandis que `COUNT(colonne)` compte les valeurs non nulles de cette colonne."
+  },
+  {
+    "id": 7013,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat trouve la plus grande valeur dans une colonne ?",
+    "options": [
+      "`MAX()`",
+      "`AVG()`",
+      "`COUNT()`",
+      "`SUM()`"
+    ],
+    "reponse": [
+      "`MAX()`"
+    ],
+    "explication": "La fonction `MAX()` retourne la plus grande valeur d’une colonne."
+  },
+  {
+    "id": 7014,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat trouve la plus petite valeur dans une colonne ?",
+    "options": [
+      "`MIN()`",
+      "`AVG()`",
+      "`COUNT()`",
+      "`SUM()`"
+    ],
+    "reponse": [
+      "`MIN()`"
+    ],
+    "explication": "La fonction `MIN()` retourne la plus petite valeur d’une colonne."
+  },
+  {
+    "id": 7015,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat additionne toutes les valeurs d'une colonne ?",
+    "options": [
+      "`COUNT()`",
+      "`AVG()`",
+      "`SUM()`",
+      "`MAX()`"
+    ],
+    "reponse": [
+      "`SUM()`"
+    ],
+    "explication": "La fonction `SUM()` calcule la somme totale d'un ensemble de valeurs numériques."
+  },
+  {
+    "id": 7016,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle contrainte désigne la clé primaire qui identifie chaque ligne d'une table ?",
+    "options": [
+      "`UNIQUE`",
+      "`FOREIGN KEY`",
+      "`CHECK`",
+      "`PRIMARY KEY`"
+    ],
+    "reponse": [
+      "`PRIMARY KEY`"
+    ],
+    "explication": "La contrainte `PRIMARY KEY` désigne la clé primaire. Une contrainte `UNIQUE` impose aussi l’unicité, mais elle ne désigne pas la clé primaire."
+  },
+  {
+    "id": 7017,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quel opérateur de comparaison est utilisé pour tester l'égalité ?",
+    "options": [
+      "`<>`",
+      "`=`",
+      "`>=`",
+      "`<=`"
+    ],
+    "reponse": [
+      "`=`"
+    ],
+    "explication": "En SQL, l'opérateur d'égalité utilisé dans les conditions `WHERE` est le simple signe égal (`=`)."
+  },
+  {
+    "id": 7018,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "En SQL, selon l’annexe du référentiel, quel opérateur de comparaison signifie « différent de » ?",
+    "options": [
+      "`=`",
+      "`<>`",
+      "`>=`",
+      "`<=`"
+    ],
+    "reponse": [
+      "`<>`"
+    ],
+    "explication": "Dans l’annexe du référentiel, l’opérateur « différent de » s’écrit `<>`."
+  },
+  {
+    "id": 7019,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Dans une clause `ORDER BY`, quel mot-clé est utilisé pour un tri décroissant ?",
+    "options": [
+      "`DESC`",
+      "`ASC`",
+      "`DOWN`",
+      "`REVERSE`"
+    ],
+    "reponse": [
+      "`DESC`"
+    ],
+    "explication": "`DESC` indique un tri décroissant."
+  },
+  {
+    "id": 7020,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Dans une clause `ORDER BY`, quel mot-clé est utilisé pour un tri croissant ?",
+    "options": [
+      "`ASC`",
+      "`DESC`",
+      "`UP`",
+      "`DEFAULT`"
+    ],
+    "reponse": [
+      "`ASC`"
+    ],
+    "explication": "`ASC` indique un tri croissant. C’est aussi le sens de tri par défaut."
+  },
+  {
+    "id": 7021,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelles commandes appartiennent au LDD (Langage de Définition de Données) ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`CREATE TABLE`",
+      "`ALTER TABLE`",
+      "`DROP TABLE`",
+      "`SELECT`"
+    ],
+    "reponse": [
+      "`CREATE TABLE`",
+      "`ALTER TABLE`",
+      "`DROP TABLE`"
+    ],
+    "explication": "Le LDD concerne la structure des tables. `SELECT` sert à lire les données."
+  },
+  {
+    "id": 7022,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelles commandes appartiennent au LMD (Langage de Manipulation de Données) ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`INSERT INTO`",
+      "`UPDATE`",
+      "`DELETE FROM`",
+      "`CREATE TABLE`"
+    ],
+    "reponse": [
+      "`INSERT INTO`",
+      "`UPDATE`",
+      "`DELETE FROM`"
+    ],
+    "explication": "Le LMD agit sur les enregistrements. `CREATE TABLE` appartient au LDD."
+  },
+  {
+    "id": 7023,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Dans la requête suivante, quelles clauses sont utilisées ?\n```sql\nSELECT classe, COUNT(*) FROM etudiant WHERE classe <> '4SI3' GROUP BY classe HAVING COUNT(*) > 20 ORDER BY classe;\n```\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`WHERE`",
+      "`GROUP BY`",
+      "`HAVING`",
+      "`ORDER BY`",
+      "`SET`"
+    ],
+    "reponse": [
+      "`WHERE`",
+      "`GROUP BY`",
+      "`HAVING`",
+      "`ORDER BY`"
+    ],
+    "explication": "`WHERE` filtre les lignes, `GROUP BY` forme les groupes, `HAVING` filtre les groupes et `ORDER BY` trie le résultat. `SET` appartient à `UPDATE`."
+  },
+  {
+    "id": 7024,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Pour une table `produit(codeProd, libelle, prix, dateAjout)`, en supposant que `codeProd` est un code numérique, `libelle` un texte court et `prix` un montant décimal, quels choix de types sont adaptés ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`codeProd INT`",
+      "`libelle VARCHAR(50)`",
+      "`prix DECIMAL(10,2)`",
+      "`dateAjout PRIMARY KEY`"
+    ],
+    "reponse": [
+      "`codeProd INT`",
+      "`libelle VARCHAR(50)`",
+      "`prix DECIMAL(10,2)`"
+    ],
+    "explication": "`INT`, `VARCHAR` et `DECIMAL` sont des types du référentiel. `PRIMARY KEY` est une contrainte, pas un type de données."
+  },
+  {
+    "id": 7025,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Quelles conditions sélectionnent des notes comprises entre 10 et 20 inclus ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`note >= 10 AND note <= 20`",
+      "`note BETWEEN 10 AND 20`",
+      "`note > 10 AND note < 20`",
+      "`note = 10 OR note = 20`"
+    ],
+    "reponse": [
+      "`note >= 10 AND note <= 20`",
+      "`note BETWEEN 10 AND 20`"
+    ],
+    "explication": "`BETWEEN` inclut les deux bornes, comme la combinaison `>=` et `<=` reliée par `AND`."
+  },
+  {
+    "id": 7026,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Dans `SELECT classe, COUNT(*), AVG(note) FROM etudiant, evaluation WHERE etudiant.idEtu = evaluation.idEtu GROUP BY classe;`, quelles fonctions d’agrégation sont utilisées ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`COUNT()`",
+      "`AVG()`",
+      "`SUM()`",
+      "`MAX()`"
+    ],
+    "reponse": [
+      "`COUNT()`",
+      "`AVG()`"
+    ],
+    "explication": "La requête compte les lignes de chaque classe avec `COUNT(*)` et calcule la moyenne des notes avec `AVG(note)`."
+  },
+  {
+    "id": 7027,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LDD est utilisée pour créer une table ? `... TABLE nomTable (...)`",
+    "options": [],
+    "reponse": [
+      "CREATE"
+    ],
+    "explication": "La commande pour créer des objets de base de données est `CREATE`."
+  },
+  {
+    "id": 7028,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LMD est utilisée pour ajouter des données ? `... INTO nomTable VALUES (...)`",
+    "options": [],
+    "reponse": [
+      "INSERT"
+    ],
+    "explication": "La commande pour insérer de nouvelles lignes est `INSERT`."
+  },
+  {
+    "id": 7029,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle est la commande principale pour lire des données ? `... * FROM nomTable`",
+    "options": [],
+    "reponse": [
+      "SELECT"
+    ],
+    "explication": "La commande pour interroger (lire) des données est `SELECT`."
+  },
+  {
+    "id": 7030,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle clause vient après `SELECT ...` pour spécifier la table ? `SELECT * ... nomTable`",
+    "options": [],
+    "reponse": [
+      "FROM"
+    ],
+    "explication": "La clause `FROM` indique la source des données à sélectionner."
+  },
+  {
+    "id": 7031,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle clause est utilisée pour filtrer les résultats ? `SELECT * FROM nomTable ... condition`",
+    "options": [],
+    "reponse": [
+      "WHERE"
+    ],
+    "explication": "La clause `WHERE` est utilisée pour appliquer des conditions de filtrage sur les lignes."
+  },
+  {
+    "id": 7032,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle clause est utilisée pour trier les résultats ? `SELECT * FROM nomTable ... nomColonne`",
+    "options": [],
+    "reponse": [
+      "ORDER BY"
+    ],
+    "explication": "La clause `ORDER BY` est utilisée pour classer le jeu de résultats."
+  },
+  {
+    "id": 7033,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat est utilisée pour compter les lignes ? `SELECT ...( *) FROM nomTable`",
+    "options": [],
+    "reponse": [
+      "COUNT"
+    ],
+    "explication": "La fonction `COUNT(*)` est utilisée pour compter le nombre total de lignes."
+  },
+  {
+    "id": 7034,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LDD supprime une table ? `... TABLE nomTable`",
+    "options": [],
+    "reponse": [
+      "DROP"
+    ],
+    "explication": "La commande `DROP TABLE` supprime une table et toutes ses données."
+  },
+  {
+    "id": 7035,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LMD met à jour des données ? `... nomTable SET colonne = valeur`",
+    "options": [],
+    "reponse": [
+      "UPDATE"
+    ],
+    "explication": "La commande `UPDATE` est utilisée pour modifier des enregistrements existants."
+  },
+  {
+    "id": 7036,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande du LMD supprime des données ? `... FROM nomTable WHERE condition`",
+    "options": [],
+    "reponse": [
+      "DELETE"
+    ],
+    "explication": "La commande `DELETE` est utilisée pour supprimer des enregistrements spécifiques."
+  },
+  {
+    "id": 7037,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la définition pour faire de `idEtu` la clé primaire :\n```sql\nCREATE TABLE etudiant (idEtu INT ______, nomEtu VARCHAR(40));\n```",
+    "options": [],
+    "reponse": [
+      "PRIMARY KEY"
+    ],
+    "explication": "La contrainte `PRIMARY KEY` fait de `idEtu` la clé primaire de la table."
+  },
+  {
+    "id": 7038,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quel mot-clé est utilisé pour un tri décroissant ? `ORDER BY nomColonne ...`",
+    "options": [],
+    "reponse": [
+      "DESC"
+    ],
+    "explication": "Le mot-clé `DESC` après une colonne dans `ORDER BY` trie les résultats en ordre descendant."
+  },
+  {
+    "id": 7039,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quel opérateur signifie « strictement supérieur à » ? `WHERE age ... 18`",
+    "options": [],
+    "reponse": [
+      ">"
+    ],
+    "explication": "L'opérateur `>` est utilisé pour filtrer les valeurs strictement supérieures."
+  },
+  {
+    "id": 7040,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle fonction d'agrégat calcule la somme ? `SELECT ...(salaire) FROM employe`",
+    "options": [],
+    "reponse": [
+      "SUM"
+    ],
+    "explication": "La fonction `SUM()` est utilisée pour additionner les valeurs d'une colonne."
+  },
+  {
+    "id": 7041,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Soit la table `etudiant(idEtu, nomEtu, classe)`. Quelle requête sélectionne les étudiants de la classe '4SI1' ?",
+    "options": [
+      "`SELECT * FROM etudiant WHERE classe = '4SI1';`",
+      "`SELECT etudiant FROM * WHERE classe = '4SI1';`",
+      "`SELECT * FROM etudiant FILTER BY classe = '4SI1';`",
+      "`GET * FROM etudiant WHERE classe = '4SI1';`"
+    ],
+    "reponse": [
+      "`SELECT * FROM etudiant WHERE classe = '4SI1';`"
+    ],
+    "explication": "La clause `WHERE` filtre les lignes. La valeur textuelle `'4SI1'` est entourée d’apostrophes."
+  },
+  {
+    "id": 7042,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nSELECT nomEtu FROM etudiant ORDER BY classe ASC, nomEtu DESC;\n```\nComment le résultat sera-t-il trié ?",
+    "options": [
+      "D’abord par nom décroissant, puis par classe croissante",
+      "Seulement par nom décroissant",
+      "D’abord par classe croissante, puis, pour une même classe, par nom décroissant",
+      "La requête est invalide"
+    ],
+    "reponse": [
+      "D’abord par classe croissante, puis, pour une même classe, par nom décroissant"
+    ],
+    "explication": "`ORDER BY` peut prendre plusieurs colonnes. Le tri se fait selon la première colonne, puis la seconde est utilisée pour départager les égalités de la première, et ainsi de suite."
+  },
+  {
+    "id": 7043,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nUPDATE etudiant SET classe = '4SI2' WHERE classe = '4SI1';\n```\nQuel est l'effet de cette commande ?",
+    "options": [
+      "Elle ajoute de nouveaux étudiants à la classe '4SI2'",
+      "Elle change la classe de tous les étudiants de '4SI1' en '4SI2'",
+      "Elle supprime les étudiants de la classe '4SI1'",
+      "Elle sélectionne les étudiants des deux classes"
+    ],
+    "reponse": [
+      "Elle change la classe de tous les étudiants de '4SI1' en '4SI2'"
+    ],
+    "explication": "La commande `UPDATE` modifie les enregistrements. La clause `SET` définit la nouvelle valeur et la clause `WHERE` spécifie quelles lignes sont concernées."
+  },
+  {
+    "id": 7044,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Soit la table `evaluation(idEtu#, idMat#, note)`. Quelle requête calcule la note moyenne pour la matière avec l'ID 3 ?",
+    "options": [
+      "`SELECT AVG(note) FROM evaluation WHERE idMat = 3;`",
+      "`SELECT SUM(note) FROM evaluation WHERE idMat = 3;`",
+      "`SELECT COUNT(note) FROM evaluation WHERE idMat = 3;`",
+      "`SELECT AVG(note) FROM evaluation GROUP BY idEtu;`"
+    ],
+    "reponse": [
+      "`SELECT AVG(note) FROM evaluation WHERE idMat = 3;`"
+    ],
+    "explication": "La fonction d'agrégat `AVG()` est utilisée sur la colonne `note`, et la clause `WHERE` filtre pour ne considérer que la matière avec `idMat = 3`."
+  },
+  {
+    "id": 7045,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nSELECT COUNT(DISTINCT classe) FROM etudiant;\n```\nQue retourne cette requête ?",
+    "options": [
+      "Le nombre total d'étudiants",
+      "Le nombre de valeurs différentes et non nulles de `classe`",
+      "La liste de toutes les classes",
+      "Une erreur de syntaxe"
+    ],
+    "reponse": [
+      "Le nombre de valeurs différentes et non nulles de `classe`"
+    ],
+    "explication": "`COUNT(DISTINCT classe)` compte les valeurs différentes et non nulles de la colonne `classe`."
+  },
+  {
+    "id": 7046,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nSELECT classe, AVG(note) FROM etudiant, evaluation WHERE etudiant.idEtu = evaluation.idEtu GROUP BY classe;\n```\nQuelles affirmations sont correctes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "Elle retourne une ligne pour chaque classe représentée dans les évaluations reliées",
+      "Elle calcule la moyenne des notes de chaque classe",
+      "Elle affiche la note de chaque élève",
+      "Elle trie obligatoirement les classes"
+    ],
+    "reponse": [
+      "Elle retourne une ligne pour chaque classe représentée dans les évaluations reliées",
+      "Elle calcule la moyenne des notes de chaque classe"
+    ],
+    "explication": "La condition dans `WHERE` relie les deux tables, `GROUP BY classe` forme un groupe par classe et `AVG(note)` calcule la moyenne de chaque groupe."
+  },
+  {
+    "id": 7047,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Quelle commande ajoute une nouvelle colonne `age` de type `INT` à la table `etudiant` ?",
+    "options": [
+      "`CREATE COLUMN age INT IN etudiant;`",
+      "`INSERT COLUMN age INT INTO etudiant;`",
+      "`ALTER TABLE etudiant ADD age INT;`",
+      "`UPDATE TABLE etudiant ADD age INT;`"
+    ],
+    "reponse": [
+      "`ALTER TABLE etudiant ADD age INT;`"
+    ],
+    "explication": "`ALTER TABLE` modifie la structure d’une table et `ADD` ajoute une colonne."
+  },
+  {
+    "id": 7048,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nDELETE FROM evaluation;\n```\nQuel est l'effet de cette commande si elle est exécutée sans clause `WHERE` ?",
+    "options": [
+      "Elle supprime la table `evaluation`",
+      "Elle génère une erreur de syntaxe",
+      "Elle supprime TOUTES les lignes de la table `evaluation`",
+      "Elle ne fait rien par mesure de sécurité"
+    ],
+    "reponse": [
+      "Elle supprime TOUTES les lignes de la table `evaluation`"
+    ],
+    "explication": "Une commande `DELETE` sans clause `WHERE` est très dangereuse car elle s'applique à tous les enregistrements de la table, la vidant complètement."
+  },
+  {
+    "id": 7049,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour sélectionner les noms des étudiants dont la classe n’est pas `'4SI1'`.\n```sql\nSELECT nomEtu FROM etudiant ______ classe <> '4SI1';\n```",
+    "options": [],
+    "reponse": [
+      "WHERE"
+    ],
+    "explication": "La clause `WHERE` est utilisée pour introduire les conditions de filtrage des lignes."
+  },
+  {
+    "id": 7050,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Complétez la requête pour trier les étudiants par nom, par ordre alphabétique croissant.\n```sql\nSELECT * FROM etudiant ______ nomEtu ASC;\n```",
+    "options": [],
+    "reponse": [
+      "ORDER BY"
+    ],
+    "explication": "La clause `ORDER BY` est utilisée pour spécifier le critère de tri des résultats."
+  },
+  {
+    "id": 7051,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Que fait cette requête ?\n```sql\nSELECT classe, AVG(note)\nFROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu\nGROUP BY classe\nHAVING AVG(note) > 12;\n```",
+    "options": [
+      "Elle affiche les étudiants dont chaque note est supérieure à 12",
+      "Elle affiche les classes dont la moyenne des notes est supérieure à 12",
+      "Elle génère une erreur car `WHERE` et `HAVING` sont incompatibles",
+      "Elle affiche uniquement la classe '12'"
+    ],
+    "reponse": [
+      "Elle affiche les classes dont la moyenne des notes est supérieure à 12"
+    ],
+    "explication": "La requête calcule d'abord la moyenne par classe (`GROUP BY`), puis la clause `HAVING` filtre ces groupes pour ne garder que ceux dont la moyenne calculée est supérieure à 12."
+  },
+  {
+    "id": 7052,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Dans `FROM tableA, tableB`, si la condition reliant les deux tables est oubliée dans `WHERE`, quel est le résultat ?",
+    "options": [
+      "Une erreur de syntaxe",
+      "Chaque ligne de A est combinée avec chaque ligne de B",
+      "Uniquement les lignes de la table A",
+      "Un résultat vide"
+    ],
+    "reponse": [
+      "Chaque ligne de A est combinée avec chaque ligne de B"
+    ],
+    "explication": "Sans condition reliant les clés, toutes les combinaisons de lignes des deux tables sont produites."
+  },
+  {
+    "id": 7053,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour trouver les classes ayant plus de 30 étudiants.\n```sql\nSELECT classe FROM etudiant GROUP BY classe ... COUNT(*) > 30;\n```",
+    "options": [],
+    "reponse": [
+      "HAVING"
+    ],
+    "explication": "La condition `COUNT(*) > 30` porte sur un résultat d'agrégation, elle doit donc être placée dans une clause `HAVING`, et non dans un `WHERE`."
+  },
+  {
+    "id": 7054,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre une clé primaire (`PRIMARY KEY`) et une clé étrangère (`FOREIGN KEY`) ?",
+    "options": [
+      "Il n’y en a pas",
+      "Une clé primaire identifie une ligne dans sa propre table, une clé étrangère référence une clé d’une autre table",
+      "Une clé étrangère doit toujours être unique, une clé primaire non",
+      "Une table ne peut avoir qu’une seule clé étrangère"
+    ],
+    "reponse": [
+      "Une clé primaire identifie une ligne dans sa propre table, une clé étrangère référence une clé d’une autre table"
+    ],
+    "explication": "La clé étrangère référence en général la clé primaire d’une autre table et garantit l’intégrité des relations entre les tables."
+  },
+  {
+    "id": 7055,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Écrivez la commande du LDD pour supprimer la colonne `dateNaissance` de la table `etudiant`.",
+    "options": [],
+    "reponse": [
+      "ALTER TABLE etudiant DROP dateNaissance;",
+      "ALTER TABLE etudiant DROP dateNaissance",
+      "ALTER TABLE etudiant DROP COLUMN dateNaissance;",
+      "ALTER TABLE etudiant DROP COLUMN dateNaissance"
+    ],
+    "explication": "Dans `ALTER TABLE`, `DROP` supprime la colonne indiquée."
+  },
+  {
+    "id": 7056,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nUPDATE evaluation SET note = note + 1 WHERE idEtu = 8;\n```\nQue fait cette commande ?",
+    "options": [
+      "Elle ajoute une nouvelle note pour l'étudiant 8",
+      "Elle augmente de 1 point toutes les notes de l'étudiant 8",
+      "Elle met à jour la structure de la table",
+      "Elle supprime les notes de l'étudiant 8"
+    ],
+    "reponse": [
+      "Elle augmente de 1 point toutes les notes de l'étudiant 8"
+    ],
+    "explication": "La commande `UPDATE` modifie les valeurs existantes. La clause `SET note = note + 1` augmente la valeur de la colonne `note` de 1 pour toutes les lignes où `idEtu = 8`."
+  },
+  {
+    "id": 7057,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour afficher, pour chaque matière, la note la plus haute et la plus basse.\n```sql\nSELECT matiere.idMat, libelleMat, ...(note), MIN(note)\nFROM matiere, evaluation\nWHERE matiere.idMat = evaluation.idMat\nGROUP BY matiere.idMat, libelleMat;\n```",
+    "options": [],
+    "reponse": [
+      "MAX"
+    ],
+    "explication": "Les fonctions d'agrégat `MAX()` et `MIN()` peuvent être utilisées dans la même requête pour obtenir les valeurs extrêmes pour chaque groupe."
+  },
+  {
+    "id": 7058,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Une table `etudiant` contient 100 lignes et une table `classe` en contient 5. Sans condition reliant les deux tables, combien de lignes retourne `SELECT * FROM etudiant, classe;` ?",
+    "options": [
+      "`100`",
+      "`5`",
+      "`105`",
+      "`500`"
+    ],
+    "reponse": [
+      "`500`"
+    ],
+    "explication": "Chaque ligne de `etudiant` est combinée avec les 5 lignes de `classe` : 100 × 5 = 500 lignes."
+  },
+  {
+    "id": 7059,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Quelle distinction est correcte ?",
+    "options": [
+      "`UPDATE` modifie des valeurs, `ALTER TABLE` modifie la structure",
+      "`UPDATE` modifie la structure, `ALTER TABLE` modifie des valeurs",
+      "`UPDATE` et `ALTER TABLE` suppriment une table",
+      "`UPDATE` crée une table, `ALTER TABLE` lit des données"
+    ],
+    "reponse": [
+      "`UPDATE` modifie des valeurs, `ALTER TABLE` modifie la structure"
+    ],
+    "explication": "`UPDATE` appartient au LMD et agit sur les enregistrements ; `ALTER TABLE` appartient au LDD et agit sur la structure."
+  },
+  {
+    "id": 7060,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelles contraintes peuvent figurer dans une commande `CREATE TABLE` ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`NOT NULL`",
+      "`DEFAULT`",
+      "`CHECK`",
+      "`SELECT`"
+    ],
+    "reponse": [
+      "`NOT NULL`",
+      "`DEFAULT`",
+      "`CHECK`"
+    ],
+    "explication": "`NOT NULL`, `DEFAULT` et `CHECK` sont des contraintes d’intégrité du référentiel."
+  },
+  {
+    "id": 7061,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quels types de données figurent dans le référentiel SQL ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`DATE`",
+      "`DATETIME`",
+      "`TEXT`",
+      "`PRIMARY KEY`"
+    ],
+    "reponse": [
+      "`DATE`",
+      "`DATETIME`",
+      "`TEXT`"
+    ],
+    "explication": "`DATE`, `DATETIME` et `TEXT` sont des types. `PRIMARY KEY` est une contrainte."
+  },
+  {
+    "id": 7062,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelles fonctions permettent d’extraire une partie d’une date ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`YEAR()`",
+      "`MONTH()`",
+      "`DAY()`",
+      "`AVG()`"
+    ],
+    "reponse": [
+      "`YEAR()`",
+      "`MONTH()`",
+      "`DAY()`"
+    ],
+    "explication": "`YEAR()`, `MONTH()` et `DAY()` extraient respectivement l’année, le mois et le jour. `AVG()` est une fonction d’agrégation."
+  },
+  {
+    "id": 7063,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quels opérateurs peuvent être utilisés dans une condition `WHERE` ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`IN`",
+      "`BETWEEN`",
+      "`LIKE`",
+      "`ORDER BY`"
+    ],
+    "reponse": [
+      "`IN`",
+      "`BETWEEN`",
+      "`LIKE`"
+    ],
+    "explication": "`IN`, `BETWEEN` et `LIKE` sont des opérateurs de comparaison. `ORDER BY` est une clause de tri."
+  },
+  {
+    "id": 7064,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quels sont les opérateurs logiques du référentiel SQL ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`AND`",
+      "`OR`",
+      "`NOT`",
+      "`IN`"
+    ],
+    "reponse": [
+      "`AND`",
+      "`OR`",
+      "`NOT`"
+    ],
+    "explication": "Les opérateurs logiques sont `AND`, `OR` et `NOT`. `IN` est un opérateur de comparaison."
+  },
+  {
+    "id": 7065,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle est la principale différence entre les fonctions d’agrégat `SUM()` et `COUNT()` en SQL ?",
+    "options": [
+      "`SUM()` additionne les valeurs numériques, tandis que `COUNT()` compte des lignes ou des valeurs non nulles.",
+      "`SUM()` compte le nombre d’enregistrements, tandis que `COUNT()` additionne les valeurs numériques.",
+      "Les deux fonctions effectuent exactement la même opération.",
+      "Aucune de ces réponses n’est correcte."
+    ],
+    "reponse": [
+      "`SUM()` additionne les valeurs numériques, tandis que `COUNT()` compte des lignes ou des valeurs non nulles."
+    ],
+    "explication": "`SUM()` additionne les valeurs numériques d’une colonne, tandis que `COUNT()` compte des lignes ou des valeurs non nulles selon son argument."
+  },
+  {
+    "id": 7066,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Dans une commande `CREATE TABLE`, quels types de données peut-on utiliser pour les colonnes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`DECIMAL`",
+      "`CHAR`",
+      "`TEXT`",
+      "`UNIQUE`"
+    ],
+    "reponse": [
+      "`DECIMAL`",
+      "`CHAR`",
+      "`TEXT`"
+    ],
+    "explication": "`DECIMAL`, `CHAR` et `TEXT` sont des types du référentiel. `UNIQUE` est une contrainte."
+  },
+  {
+    "id": 7067,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Soit le schéma `Categorie(codeCat, libelleCat)` et `Produit(codeProd, libelleProd, codeCat#)`, où `codeCat` et `codeProd` sont les clés primaires. Quelle affirmation est correcte ?",
+    "options": [
+      "`Produit` est la table fille et `codeCat#` est une clé étrangère",
+      "`Categorie` est la table fille et `codeProd` est une clé étrangère",
+      "`codeCat#` est la clé primaire de `Categorie`",
+      "Les deux tables n’ont aucun lien"
+    ],
+    "reponse": [
+      "`Produit` est la table fille et `codeCat#` est une clé étrangère"
+    ],
+    "explication": "Le signe `#` signale une clé étrangère : chaque produit référence une catégorie existante."
+  },
+  {
+    "id": 7068,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "```sql\nSELECT classe, COUNT(*) FROM etudiant GROUP BY classe HAVING COUNT(*) >= 2 ORDER BY classe;\n```\nQuelles affirmations sont correctes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "Une ligne est retournée par classe comptant au moins 2 étudiants",
+      "Les classes sont triées par ordre croissant",
+      "`HAVING` filtre les étudiants avant le regroupement",
+      "Toutes les classes sont affichées, même celles de 1 étudiant"
+    ],
+    "reponse": [
+      "Une ligne est retournée par classe comptant au moins 2 étudiants",
+      "Les classes sont triées par ordre croissant"
+    ],
+    "explication": "`GROUP BY` forme les classes, `HAVING COUNT(*) >= 2` garde les groupes d’au moins 2 étudiants, puis `ORDER BY classe` trie le résultat."
+  },
+  {
+    "id": 7069,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Que fait cette requête ?\n```sql\nSELECT ville, MAX(temperature), MIN(temperature)\nFROM mesures\nGROUP BY ville\nHAVING MAX(temperature) > 35;\n```",
+    "options": [
+      "Elle affiche toutes les températures enregistrées dans chaque ville",
+      "Elle affiche uniquement les villes où la température minimale est > 35",
+      "Elle affiche les villes où la température maximale a dépassé 35",
+      "Elle génère une erreur car `MAX()` et `MIN()` ne peuvent pas être utilisés ensemble"
+    ],
+    "reponse": [
+      "Elle affiche les villes où la température maximale a dépassé 35"
+    ],
+    "explication": "La requête regroupe les mesures par ville (`GROUP BY`). Pour chaque ville, elle calcule la température maximale et minimale. La clause `HAVING` filtre pour ne conserver que les villes dont la température maximale est supérieure à 35."
+  },
+  {
+    "id": 7070,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour afficher, pour chaque matière, la note moyenne.\n```sql\nSELECT matiere.idMat, libelleMat, ...(note)\nFROM matiere, evaluation\nWHERE matiere.idMat = evaluation.idMat\nGROUP BY matiere.idMat, libelleMat;\n```",
+    "options": [],
+    "reponse": [
+      "AVG"
+    ],
+    "explication": "La fonction d'agrégat `AVG()` permet de calculer la moyenne des notes pour chaque matière regroupée avec `GROUP BY`."
+  },
+  {
+    "id": 7071,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête pour afficher, pour chaque matière, la moyenne des notes, triée par identifiant de matière croissant.\n```sql\nSELECT idMat, AVG(note) FROM evaluation ______ ORDER BY idMat ASC;\n```",
+    "options": [],
+    "reponse": [
+      "GROUP BY idMat"
+    ],
+    "explication": "La clause `GROUP BY idMat` est nécessaire pour regrouper les notes par matière avant d’appliquer la fonction d’agrégat `AVG()`."
+  },
+  {
+    "id": 7072,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête en ajoutant la clause manquante pour trier les résultats par classe croissante :\n```sql\nSELECT classe, AVG(note)\nFROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu\nGROUP BY classe\n______;\n```",
+    "options": [],
+    "reponse": [
+      "ORDER BY classe ASC",
+      "ORDER BY classe"
+    ],
+    "explication": "`ORDER BY classe ASC` trie les groupes par classe croissante ; `ASC` peut être omis car c’est le sens par défaut."
+  },
+  {
+    "id": 7073,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête en ajoutant la clause manquante pour ne garder que les matières ayant au moins 3 notes :\n```sql\nSELECT idMat, COUNT(*) FROM evaluation\nGROUP BY idMat\n______\nORDER BY idMat;\n```",
+    "options": [],
+    "reponse": [
+      "HAVING COUNT(*) >= 3",
+      "HAVING COUNT(*) > 2",
+      "HAVING COUNT(idMat) >= 3",
+      "HAVING COUNT(idMat) > 2",
+      "HAVING COUNT(note) >= 3",
+      "HAVING COUNT(note) > 2"
+    ],
+    "explication": "La clause `HAVING` permet de filtrer les groupes après le `GROUP BY`. On utilise la condition sur la fonction d'agrégat `COUNT(*)` pour ne garder que les groupes avec au moins 3 enregistrements."
+  },
+  {
+    "id": 7074,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête SQL pour afficher la liste des clients (toutes les colonnes) dont l'adresse contient le mot 'TUNIS' :\n```sql\nSELECT *\nFROM clients\n WHERE adresse ______;\n```",
+    "options": [],
+    "reponse": [
+      "LIKE '%TUNIS%'",
+      "LIKE \"%TUNIS%\""
+    ],
+    "explication": "L’opérateur `LIKE` avec `%` des deux côtés recherche `TUNIS` n’importe où dans l’adresse."
+  },
+  {
+    "id": 7075,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Écrivez la commande SQL pour supprimer la table `ArchivesNotes`.",
+    "options": [],
+    "reponse": [
+      "DROP TABLE ArchivesNotes;",
+      "DROP TABLE ArchivesNotes",
+      "DROP TABLE IF EXISTS ArchivesNotes;",
+      "DROP TABLE IF EXISTS ArchivesNotes"
+    ],
+    "explication": "`DROP TABLE` supprime la table et toutes ses données."
+  },
+  {
+    "id": 7076,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête SQL pour augmenter de 50% le prix de tous les produits :\n```sql\nUPDATE produits\nSET prix = prix * ___\n```",
+    "options": [],
+    "reponse": [
+      "1.5",
+      "1.50",
+      "1.500",
+      "(1.5)"
+    ],
+    "explication": "Multiplier par 1.5 équivaut à une augmentation de 50% du prix original."
+  },
+  {
+    "id": 7077,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Soit `Client(codeClient, nom, email, ville)` avec `codeClient` clé primaire, `nom NOT NULL`, `email UNIQUE` et `ville DEFAULT 'Tunis'`. En supposant la table vide et chaque insertion exécutée indépendamment, quelles insertions respectent ces contraintes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`INSERT INTO Client (codeClient, nom) VALUES (1, 'Ali');`",
+      "`INSERT INTO Client (codeClient, email) VALUES (2, 'ali@exemple.tn');`",
+      "`INSERT INTO Client (codeClient, nom, ville) VALUES (3, 'Sara', 'Sfax');`",
+      "`INSERT INTO Client (nom, email) VALUES ('Mona', 'mona@exemple.tn');`"
+    ],
+    "reponse": [
+      "`INSERT INTO Client (codeClient, nom) VALUES (1, 'Ali');`",
+      "`INSERT INTO Client (codeClient, nom, ville) VALUES (3, 'Sara', 'Sfax');`"
+    ],
+    "explication": "La clé primaire et le nom obligatoire doivent être fournis. La ville peut être omise grâce à `DEFAULT`."
+  },
+  {
+    "id": 7078,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Complétez la requête pour trouver la note la plus élevée dans la table `evaluation`.\n```sql\nSELECT ...(note) FROM evaluation;\n```",
+    "options": [],
+    "reponse": [
+      "MAX"
+    ],
+    "explication": "La fonction d'agrégat `MAX()` retourne la valeur maximale dans un ensemble de valeurs."
+  },
+  {
+    "id": 7079,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la commande SQL pour modifier le type de la colonne `age` en `INT` dans la table `etudiant`.\n```sql\nALTER TABLE etudiant ______ age INT;\n```",
+    "options": [],
+    "reponse": [
+      "MODIFY",
+      "ALTER",
+      "MODIFY COLUMN",
+      "ALTER COLUMN"
+    ],
+    "explication": "Dans `ALTER TABLE`, `MODIFY` change le type d’une colonne existante."
+  },
+  {
+    "id": 7080,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la commande SQL pour ajouter une contrainte garantissant que le prix soit toujours strictement positif :\n```sql\nALTER TABLE produits ADD CONSTRAINT chk_prix ______;\n```",
+    "options": [],
+    "reponse": [
+      "CHECK (prix > 0)"
+    ],
+    "explication": "La contrainte `CHECK (prix > 0)` impose un prix strictement positif."
+  },
+  {
+    "id": 7081,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "```sql\nSELECT nomEtu, prenomEtu FROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu AND evaluation.note >= 10;\n```\nQue fait cette requête ?",
+    "options": [
+      "Elle liste tous les étudiants et toutes les notes",
+      "Elle retourne une ligne par évaluation ≥ 10, avec le nom et le prénom de l’étudiant concerné",
+      "Elle liste les étudiants qui n'ont aucune note",
+      "Elle génère une erreur à cause de la virgule"
+    ],
+    "reponse": [
+      "Elle retourne une ligne par évaluation ≥ 10, avec le nom et le prénom de l’étudiant concerné"
+    ],
+    "explication": "La condition `etudiant.idEtu = evaluation.idEtu` relie les deux tables, puis `note >= 10` filtre les évaluations. Un même étudiant peut donc apparaître plusieurs fois."
+  },
+  {
+    "id": 7082,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre `VARCHAR` et `INT` ?",
+    "options": [
+      "Aucune, ils stockent tous les deux du texte",
+      "`VARCHAR` stocke des chaînes de caractères, `INT` stocke des nombres entiers",
+      "`INT` est pour les petits nombres, `VARCHAR` pour les grands",
+      "`VARCHAR` est une contrainte, `INT` est un type"
+    ],
+    "reponse": [
+      "`VARCHAR` stocke des chaînes de caractères, `INT` stocke des nombres entiers"
+    ],
+    "explication": "`VARCHAR` stocke une chaîne de caractères de longueur variable, tandis que `INT` stocke un nombre entier."
+  },
+  {
+    "id": 7083,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour afficher, pour chaque classe, le nombre d'étudiants.\n```sql\nSELECT classe, ...(*)\nFROM etudiant\nGROUP BY classe;\n```",
+    "options": [],
+    "reponse": [
+      "COUNT"
+    ],
+    "explication": "La fonction d'agrégat `COUNT(*)` compte le nombre de lignes (étudiants) dans chaque groupe de classe."
+  },
+  {
+    "id": 7084,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Dans la requête suivante, quel est le rôle de `HAVING` ?\n```sql\nSELECT classe, AVG(note)\nFROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu\nGROUP BY classe\nHAVING AVG(note) >= 10;\n```\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "Elle filtre les classes selon leur moyenne",
+      "Elle s’applique après le regroupement par classe",
+      "Elle trie les classes",
+      "Elle crée une table"
+    ],
+    "reponse": [
+      "Elle filtre les classes selon leur moyenne",
+      "Elle s’applique après le regroupement par classe"
+    ],
+    "explication": "`HAVING` filtre les groupes formés par `GROUP BY` à l’aide d’une condition sur `AVG(note)`."
+  },
+  {
+    "id": 7085,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Dans la table `evaluation(idEtu, idMat, note)`, de clé primaire `(idEtu, idMat)`, que modifie cette requête ?\n```sql\nUPDATE evaluation SET note = 20 WHERE idEtu = 8 AND idMat = 3;\n```",
+    "options": [
+      "La note de la matière 3 de l’étudiant 8",
+      "Toutes les notes de la matière 3",
+      "La structure de la table",
+      "Toutes les notes de l’étudiant 8"
+    ],
+    "reponse": [
+      "La note de la matière 3 de l’étudiant 8"
+    ],
+    "explication": "Les deux conditions reliées par `AND` ciblent l’évaluation de l’étudiant 8 dans la matière 3."
+  },
+  {
+    "id": 7086,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête pour afficher les étudiants dont l’email se termine par `@exemple.tn` :\n```sql\nSELECT * FROM etudiant WHERE email ______;\n```",
+    "options": [],
+    "reponse": [
+      "LIKE '%@exemple.tn'",
+      "LIKE \"%@exemple.tn\""
+    ],
+    "explication": "Avec `LIKE`, le symbole `%` au début représente les caractères précédant `@exemple.tn`."
+  },
+  {
+    "id": 7087,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête pour afficher le minimum et le maximum des notes de chaque étudiant, `idEtu` étant la clé primaire de `etudiant` :\n```sql\nSELECT etudiant.idEtu, nomEtu, MIN(note), MAX(note)\nFROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu\n______;\n```",
+    "options": [],
+    "reponse": [
+      "GROUP BY etudiant.idEtu, nomEtu",
+      "GROUP BY nomEtu, etudiant.idEtu",
+      "GROUP BY etudiant.idEtu"
+    ],
+    "explication": "Le regroupement par identifiant distingue deux étudiants portant le même nom ; `MIN()` et `MAX()` sont calculés pour chaque groupe."
+  },
+  {
+    "id": 7088,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la commande pour augmenter de 1 point les notes de la matière 2 qui sont inférieures à 20 :\n```sql\nUPDATE evaluation SET note = note + 1 WHERE idMat = 2 ______ note < 20;\n```",
+    "options": [],
+    "reponse": [
+      "AND"
+    ],
+    "explication": "`AND` combine la condition sur la matière et celle qui évite de dépasser 20."
+  },
+  {
+    "id": 7089,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la commande pour supprimer les évaluations de la matière 3 dont la note est comprise entre 0 et 5 inclus :\n```sql\nDELETE FROM evaluation WHERE idMat = 3 AND note ______ 0 AND 5;\n```",
+    "options": [],
+    "reponse": [
+      "BETWEEN"
+    ],
+    "explication": "`BETWEEN 0 AND 5` inclut les notes 0 et 5."
+  },
+  {
+    "id": 7090,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Complétez la commande SQL pour créer une table de notes :\n```sql\nCREATE ______ Notes (idEtu INT, idMat INT, note DECIMAL);\n```",
+    "options": [],
+    "reponse": [
+      "TABLE"
+    ],
+    "explication": "Le mot-clé TABLE est nécessaire après CREATE pour définir la création d'une nouvelle table."
+  },
+  {
+    "id": 7091,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Selon l’annexe du référentiel, complétez la commande SQL pour renommer la colonne `adresse` en `adresse_postale` dans la table `etudiant` :\n```sql\nALTER TABLE etudiant ______ adresse TO adresse_postale;\n```",
+    "options": [],
+    "reponse": [
+      "RENAME",
+      "CHANGE"
+    ],
+    "explication": "Selon l’annexe, `RENAME ... TO ...` (ou la forme `CHANGE ... TO ...` qui y figure) renomme une colonne existante."
+  },
+  {
+    "id": 7092,
+    "type": "saisie_libre",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Selon l’annexe du référentiel, complétez la commande SQL pour activer la contrainte `chk_solde_positif` de la table `compte` :\n```sql\nALTER TABLE compte ______ CONSTRAINT chk_solde_positif;\n```",
+    "options": [],
+    "reponse": [
+      "ENABLE"
+    ],
+    "explication": "`ENABLE CONSTRAINT` réactive une contrainte précédemment désactivée."
+  },
+  {
+    "id": 7093,
+    "type": "saisie_libre",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Selon l’annexe du référentiel, complétez la commande SQL pour désactiver temporairement la contrainte `fk_client` de la table `commande` :\n```sql\nALTER TABLE commande ______ CONSTRAINT fk_client;\n```",
+    "options": [],
+    "reponse": [
+      "DISABLE"
+    ],
+    "explication": "`DISABLE CONSTRAINT` désactive une contrainte sans la supprimer."
+  },
+  {
+    "id": 7094,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour calculer la moyenne des notes par classe :\n```sql\nSELECT classe, AVG(note)\nFROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu\n______ classe;\n```",
+    "options": [],
+    "reponse": [
+      "GROUP BY"
+    ],
+    "explication": "La clause GROUP BY permet de regrouper les résultats par classe pour calculer la moyenne de chaque groupe."
+  },
+  {
+    "id": 7095,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête pour ne garder que les étudiants dont la moyenne est supérieure à 15 :\n```sql\nSELECT etudiant.idEtu, nomEtu, AVG(note)\nFROM etudiant, evaluation\nWHERE etudiant.idEtu = evaluation.idEtu\nGROUP BY etudiant.idEtu, nomEtu\n______ AVG(note) > 15;\n```",
+    "options": [],
+    "reponse": [
+      "HAVING"
+    ],
+    "explication": "`HAVING` filtre les groupes après le calcul de `AVG(note)` par étudiant."
+  },
+  {
+    "id": 7096,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Soit `Auteur(codeAut, nomAut)` et `Livre(codeLivre, titre, codeAut#)`, où `codeAut` et `codeLivre` sont les clés primaires. Quelle table est la table mère ?",
+    "options": [
+      "`Auteur`",
+      "`Livre`",
+      "Les deux",
+      "Aucune"
+    ],
+    "reponse": [
+      "`Auteur`"
+    ],
+    "explication": "`Livre` contient la clé étrangère `codeAut#` qui référence la clé primaire de `Auteur`, table mère."
+  },
+  {
+    "id": 7097,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Dans `CREATE TABLE Produit (codeProd INT PRIMARY KEY, prix DECIMAL(10,2) CHECK (prix > 0), stock INT DEFAULT 0, libelle VARCHAR(50) NOT NULL);`, quelles affirmations sont correctes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "Deux produits ne peuvent pas avoir le même `codeProd`",
+      "Un prix négatif est refusé",
+      "Si `stock` est omis à l’insertion, il vaut 0",
+      "`libelle` peut contenir NULL"
+    ],
+    "reponse": [
+      "Deux produits ne peuvent pas avoir le même `codeProd`",
+      "Un prix négatif est refusé",
+      "Si `stock` est omis à l’insertion, il vaut 0"
+    ],
+    "explication": "La clé primaire assure l’unicité, `CHECK` refuse un prix négatif ou nul, `DEFAULT` fournit 0 si `stock` est omis et `NOT NULL` interdit l’absence de libellé."
+  },
+  {
+    "id": 7098,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la création de la table pour relier chaque livre à un auteur existant :\n```sql\nCREATE TABLE Livre (codeLivre INT PRIMARY KEY, titre VARCHAR(80), codeAut INT, FOREIGN KEY (codeAut) ______ Auteur(codeAut));\n```",
+    "options": [],
+    "reponse": [
+      "REFERENCES"
+    ],
+    "explication": "`REFERENCES Auteur(codeAut)` indique la table et la clé primaire référencées par la clé étrangère."
+  },
+  {
+    "id": 7099,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Une clé étrangère est définie avec `ON DELETE CASCADE`. Que se passe-t-il si la ligne référencée de la table mère est supprimée ?",
+    "options": [
+      "Les lignes filles correspondantes sont supprimées",
+      "La suppression est toujours interdite",
+      "La clé étrangère devient NULL",
+      "La table fille est supprimée"
+    ],
+    "reponse": [
+      "Les lignes filles correspondantes sont supprimées"
+    ],
+    "explication": "`ON DELETE CASCADE` propage la suppression de la table mère vers les lignes filles concernées."
+  },
+  {
+    "id": 7100,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Quelles affirmations distinguent correctement les actions en cascade ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`ON DELETE CASCADE` supprime les lignes filles liées",
+      "`ON UPDATE CASCADE` propage la modification de la clé référencée",
+      "`ON UPDATE CASCADE` supprime la table fille",
+      "`ON DELETE CASCADE` modifie le type de la clé étrangère"
+    ],
+    "reponse": [
+      "`ON DELETE CASCADE` supprime les lignes filles liées",
+      "`ON UPDATE CASCADE` propage la modification de la clé référencée"
+    ],
+    "explication": "`DELETE` concerne la suppression et `UPDATE` la modification de la valeur référencée."
+  },
+  {
+    "id": 7101,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Selon l’annexe du référentiel, soit `Inscription(codeEtu, codeAct, dateIns DATETIME DEFAULT NOW(), PRIMARY KEY (codeEtu, codeAct))`. Quelles affirmations sont correctes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "La clé primaire est composée de deux colonnes",
+      "Le même étudiant ne peut pas être inscrit deux fois à la même activité",
+      "`dateIns` peut recevoir la date et l’heure courantes par défaut",
+      "`codeEtu` seul est nécessairement unique"
+    ],
+    "reponse": [
+      "La clé primaire est composée de deux colonnes",
+      "Le même étudiant ne peut pas être inscrit deux fois à la même activité",
+      "`dateIns` peut recevoir la date et l’heure courantes par défaut"
+    ],
+    "explication": "L’unicité porte sur le couple (`codeEtu`, `codeAct`), pas sur chaque colonne séparément."
+  },
+  {
+    "id": 7102,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quel type dédié convient pour stocker à la fois une date et une heure ?",
+    "options": [
+      "`DATE`",
+      "`TIME`",
+      "`DATETIME`",
+      "`TEXT`"
+    ],
+    "reponse": [
+      "`DATETIME`"
+    ],
+    "explication": "`DATETIME` stocke une date accompagnée d’une heure."
+  },
+  {
+    "id": 7103,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quel type convient le mieux pour un prix pouvant contenir une partie décimale ?",
+    "options": [
+      "`INT`",
+      "`DECIMAL`",
+      "`CHAR`",
+      "`DATE`"
+    ],
+    "reponse": [
+      "`DECIMAL`"
+    ],
+    "explication": "`DECIMAL` stocke un nombre décimal, adapté à un prix."
+  },
+  {
+    "id": 7104,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle différence principale oppose `CHAR` et `VARCHAR` ?",
+    "options": [
+      "`CHAR` a une longueur fixe, `VARCHAR` une longueur variable",
+      "`CHAR` stocke des nombres, `VARCHAR` des dates",
+      "`VARCHAR` est une contrainte",
+      "Il n’y a aucune différence"
+    ],
+    "reponse": [
+      "`CHAR` a une longueur fixe, `VARCHAR` une longueur variable"
+    ],
+    "explication": "`CHAR` réserve une longueur fixe, tandis que `VARCHAR` s’adapte à la longueur du texte dans la limite déclarée."
+  },
+  {
+    "id": 7105,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Écrivez la commande pour ajouter l’étudiant numéro 15, nommé `'Amine'`, dans la classe `'4SI1'` de la table `etudiant(idEtu, nomEtu, classe)`, en donnant les valeurs dans l’ordre `idEtu`, `nomEtu`, `classe`.",
+    "options": [],
+    "reponse": [
+      "INSERT INTO etudiant (idEtu, nomEtu, classe) VALUES (15, 'Amine', '4SI1');",
+      "INSERT INTO etudiant (idEtu, nomEtu, classe) VALUES (15, 'Amine', '4SI1')",
+      "INSERT INTO etudiant VALUES (15, 'Amine', '4SI1');",
+      "INSERT INTO etudiant VALUES (15, 'Amine', '4SI1')",
+      "INSERT INTO etudiant (idEtu, nomEtu, classe) VALUES (15, \"Amine\", \"4SI1\");",
+      "INSERT INTO etudiant (idEtu, nomEtu, classe) VALUES (15, \"Amine\", \"4SI1\")",
+      "INSERT INTO etudiant VALUES (15, \"Amine\", \"4SI1\");",
+      "INSERT INTO etudiant VALUES (15, \"Amine\", \"4SI1\")"
+    ],
+    "explication": "Les valeurs sont fournies dans l’ordre des colonnes déclarées, avec des apostrophes autour des textes."
+  },
+  {
+    "id": 7106,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Dans `Produit(codeProd, libelle, stock DEFAULT 0)`, on exécute `INSERT INTO Produit (codeProd, libelle) VALUES (7, 'Clavier');`. Que vaut `stock` ?",
+    "options": [
+      "0",
+      "NULL obligatoirement",
+      "7",
+      "La commande est toujours invalide"
+    ],
+    "reponse": [
+      "0"
+    ],
+    "explication": "La colonne omise reçoit sa valeur par défaut définie par `DEFAULT 0`."
+  },
+  {
+    "id": 7107,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la commande pour passer le prix du produit 12 à 90 et son stock à 25 :\n```sql\nUPDATE Produit SET prix = 90, ______ WHERE codeProd = 12;\n```",
+    "options": [],
+    "reponse": [
+      "stock = 25"
+    ],
+    "explication": "Dans `SET`, les affectations de colonnes sont séparées par des virgules."
+  },
+  {
+    "id": 7108,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la commande pour supprimer les évaluations des matières 2, 4 et 6 :\n```sql\nDELETE FROM evaluation WHERE idMat ______ (2, 4, 6);\n```",
+    "options": [],
+    "reponse": [
+      "IN"
+    ],
+    "explication": "`IN` teste l’appartenance de `idMat` à la liste de valeurs."
+  },
+  {
+    "id": 7109,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "La colonne `classe` contient : 4SI1, 4SI1, 4SI2, 4SI3, 4SI2. Que retourne `SELECT DISTINCT classe FROM etudiant;` ?",
+    "options": [
+      "5 lignes",
+      "3 lignes",
+      "1 ligne",
+      "0 ligne"
+    ],
+    "reponse": [
+      "3 lignes"
+    ],
+    "explication": "`DISTINCT` élimine les doublons : il reste 4SI1, 4SI2 et 4SI3."
+  },
+  {
+    "id": 7110,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Pour un étudiant de 4SI2 ayant la note 20, la condition `note >= 10 AND classe = '4SI1' OR note = 20` est-elle vraie ?",
+    "options": [
+      "La ligne est sélectionnée",
+      "La ligne est rejetée",
+      "La condition est invalide",
+      "Seule la classe est testée"
+    ],
+    "reponse": [
+      "La ligne est sélectionnée"
+    ],
+    "explication": "`AND` est évalué avant `OR` : la première partie est fausse, mais `note = 20` est vraie."
+  },
+  {
+    "id": 7111,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "En supposant que `classe` n’est jamais NULL, quelles conditions sélectionnent les étudiants qui ne sont ni en 4SI1 ni en 4SI2 ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`classe NOT IN ('4SI1', '4SI2')`",
+      "`classe <> '4SI1' AND classe <> '4SI2'`",
+      "`classe <> '4SI1' OR classe <> '4SI2'`",
+      "`classe IN ('4SI1', '4SI2')`"
+    ],
+    "reponse": [
+      "`classe NOT IN ('4SI1', '4SI2')`",
+      "`classe <> '4SI1' AND classe <> '4SI2'`"
+    ],
+    "explication": "Il faut exclure les deux valeurs ; avec `OR`, une des deux différences serait toujours vraie."
+  },
+  {
+    "id": 7112,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Quelle condition teste correctement que l’email a la valeur NULL ?",
+    "options": [
+      "`email = NULL`",
+      "`email IS NULL`",
+      "`email <> NULL`",
+      "`email LIKE NULL`"
+    ],
+    "reponse": [
+      "`email IS NULL`"
+    ],
+    "explication": "L’absence de valeur se teste avec `IS NULL`."
+  },
+  {
+    "id": 7113,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Quelles conditions correspondent respectivement à un nom commençant par `Ben` et à un nom se terminant par `ali` ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`nom LIKE 'Ben%'`",
+      "`nom LIKE '%ali'`",
+      "`nom LIKE '%Ben%'`",
+      "`nom = 'Ben%'`"
+    ],
+    "reponse": [
+      "`nom LIKE 'Ben%'`",
+      "`nom LIKE '%ali'`"
+    ],
+    "explication": "Le `%` après `Ben` autorise la suite du nom, tandis que le `%` avant `ali` autorise les caractères qui le précèdent. Pour combiner les deux recherches dans une même condition, on les relie par `OR`."
+  },
+  {
+    "id": 7114,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "La condition `note BETWEEN 10 AND 15` accepte-t-elle les notes 10 et 15 ?",
+    "options": [
+      "Oui, les deux bornes sont incluses",
+      "Non, aucune borne n’est incluse",
+      "Seulement 10",
+      "Seulement 15"
+    ],
+    "reponse": [
+      "Oui, les deux bornes sont incluses"
+    ],
+    "explication": "`BETWEEN` inclut ses deux bornes."
+  },
+  {
+    "id": 7115,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Après `ORDER BY classe ASC, note DESC`, quel ordre obtient-on pour (4SI1,12), (4SI1,18), (4SI2,20) ?",
+    "options": [
+      "(4SI1,18), (4SI1,12), (4SI2,20)",
+      "(4SI2,20), (4SI1,18), (4SI1,12)",
+      "(4SI1,12), (4SI1,18), (4SI2,20)",
+      "(4SI1,18), (4SI2,20), (4SI1,12)"
+    ],
+    "reponse": [
+      "(4SI1,18), (4SI1,12), (4SI2,20)"
+    ],
+    "explication": "Le tri se fait d’abord par classe croissante, puis par note décroissante dans chaque classe."
+  },
+  {
+    "id": 7116,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Une colonne `email` contient 10 lignes, dont 3 valeurs NULL. Quelles affirmations sont correctes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`COUNT(*)` retourne 10",
+      "`COUNT(email)` retourne 7",
+      "`COUNT(email)` retourne 10",
+      "`COUNT(*)` retourne 7"
+    ],
+    "reponse": [
+      "`COUNT(*)` retourne 10",
+      "`COUNT(email)` retourne 7"
+    ],
+    "explication": "`COUNT(*)` compte toutes les lignes, tandis que `COUNT(email)` ignore les valeurs NULL."
+  },
+  {
+    "id": 7117,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête pour afficher les matières dont la moyenne dépasse 12, triées par matière :\n```sql\nSELECT idMat, AVG(note) FROM evaluation GROUP BY idMat ______ AVG(note) > 12 ORDER BY idMat;\n```",
+    "options": [],
+    "reponse": [
+      "HAVING"
+    ],
+    "explication": "La condition porte sur la moyenne calculée pour chaque groupe, donc elle appartient à `HAVING`."
+  },
+  {
+    "id": 7118,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Dans une requête avec `GROUP BY`, quelles affirmations distinguent `WHERE` et `HAVING` ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`WHERE` filtre les lignes avant le regroupement",
+      "`HAVING` filtre les groupes après `GROUP BY`",
+      "`WHERE` remplace toujours `HAVING` pour `AVG()`",
+      "`HAVING` trie le résultat"
+    ],
+    "reponse": [
+      "`WHERE` filtre les lignes avant le regroupement",
+      "`HAVING` filtre les groupes après `GROUP BY`"
+    ],
+    "explication": "`WHERE` agit avant la formation des groupes et `HAVING` après."
+  },
+  {
+    "id": 7119,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "`etudiant` contient 30 lignes, avec `idEtu` comme clé primaire, et `evaluation` en contient 90. Si chaque évaluation correspond à un étudiant existant, combien de lignes produit la condition `etudiant.idEtu = evaluation.idEtu` ?",
+    "options": [
+      "90",
+      "120",
+      "2700",
+      "30"
+    ],
+    "reponse": [
+      "90"
+    ],
+    "explication": "Chaque évaluation est associée à exactement un étudiant, donc les 90 évaluations produisent 90 lignes."
+  },
+  {
+    "id": 7120,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la requête pour afficher les noms et notes des étudiants de 4SI1, triés par note décroissante :\n```sql\nSELECT nomEtu, note FROM etudiant, evaluation WHERE etudiant.idEtu = evaluation.idEtu AND classe = '4SI1' ______ note DESC;\n```",
+    "options": [],
+    "reponse": [
+      "ORDER BY"
+    ],
+    "explication": "`ORDER BY note DESC` trie les lignes retenues de la plus grande note à la plus petite."
+  },
+  {
+    "id": 7121,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la création pour imposer une note entre 0 et 20 avec une contrainte nommée `chk_note` :\n```sql\nCREATE TABLE evaluation (idEtu INT, idMat INT, note DECIMAL(4,2), PRIMARY KEY (idEtu, idMat), ______ (note >= 0 AND note <= 20));\n```",
+    "options": [],
+    "reponse": [
+      "CHECK",
+      "CONSTRAINT chk_note CHECK"
+    ],
+    "explication": "La contrainte `CHECK` impose la condition sur chaque note insérée ou modifiée."
+  },
+  {
+    "id": 7122,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez la commande pour ajouter une colonne `ville` valant `'Tunis'` par défaut :\n```sql\nALTER TABLE etudiant ADD ville VARCHAR(30) ______ 'Tunis';\n```",
+    "options": [],
+    "reponse": [
+      "DEFAULT"
+    ],
+    "explication": "`DEFAULT 'Tunis'` définit la valeur utilisée lorsque la ville n’est pas fournie."
+  },
+  {
+    "id": 7123,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Selon l’annexe du référentiel, complétez la commande pour supprimer la contrainte nommée `chk_prix` de la table `Produit` :\n```sql\nALTER TABLE Produit ______ CONSTRAINT chk_prix;\n```",
+    "options": [],
+    "reponse": [
+      "DROP"
+    ],
+    "explication": "`DROP CONSTRAINT` supprime définitivement la contrainte nommée."
+  },
+  {
+    "id": 7124,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Selon l’annexe du référentiel, complétez la commande pour changer le type de `libelle` en `VARCHAR(80)` :\n```sql\nALTER TABLE Produit ______ libelle VARCHAR(80);\n```",
+    "options": [],
+    "reponse": [
+      "MODIFY",
+      "ALTER",
+      "MODIFY COLUMN",
+      "ALTER COLUMN"
+    ],
+    "explication": "`MODIFY` change le type d’une colonne existante dans `ALTER TABLE`."
+  },
+  {
+    "id": 7125,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Selon l’annexe du référentiel, complétez la commande pour renommer `nom` en `nomClient` :\n```sql\nALTER TABLE Client ______ nom TO nomClient;\n```",
+    "options": [],
+    "reponse": [
+      "RENAME",
+      "CHANGE"
+    ],
+    "explication": "Selon l’annexe, `RENAME ... TO ...` (ou la forme `CHANGE ... TO ...` qui y figure) renomme une colonne existante."
+  },
+  {
+    "id": 7126,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Complétez la requête pour afficher l’année et le mois de chaque inscription :\n```sql\nSELECT ______(dateIns), MONTH(dateIns) FROM Inscription;\n```",
+    "options": [],
+    "reponse": [
+      "YEAR"
+    ],
+    "explication": "`YEAR()` extrait l’année d’une date et `MONTH()` son mois."
+  },
+  {
+    "id": 7127,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "intermediaire",
+    "question": "Que calcule `DATEDIFF(dateFin, dateDebut)` ?",
+    "options": [
+      "L’écart en jours `dateFin - dateDebut`",
+      "La somme des deux dates",
+      "Le jour du mois de `dateFin`",
+      "L’heure actuelle"
+    ],
+    "reponse": [
+      "L’écart en jours `dateFin - dateDebut`"
+    ],
+    "explication": "`DATEDIFF(dateFin, dateDebut)` retourne l’écart signé, en jours, entre les deux dates."
+  },
+  {
+    "id": 7128,
+    "type": "zone_saisie",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Complétez l’expression pour obtenir la date située 15 jours après `dateDebut` :\n```sql\n______(dateDebut, INTERVAL 15 DAY)\n```",
+    "options": [],
+    "reponse": [
+      "ADDDATE",
+      "DATE_ADD"
+    ],
+    "explication": "`ADDDATE` ajoute un intervalle à une date ; `DATE_ADD` est une forme équivalente acceptée."
+  },
+  {
+    "id": 7129,
+    "type": "choix_multiple",
+    "theme": "Bases de données",
+    "niveau": "avance",
+    "question": "Quelles affirmations sur les fonctions de date sont correctes ?\nChoisissez toutes les réponses correctes.",
+    "options": [
+      "`NOW()` retourne la date et l’heure courantes",
+      "`DATE()` extrait la partie date d’une valeur date-heure",
+      "`DAY()` extrait le jour du mois",
+      "`YEAR()` retourne le nombre de jours entre deux dates"
+    ],
+    "reponse": [
+      "`NOW()` retourne la date et l’heure courantes",
+      "`DATE()` extrait la partie date d’une valeur date-heure",
+      "`DAY()` extrait le jour du mois"
+    ],
+    "explication": "`DATEDIFF()`, et non `YEAR()`, calcule un écart entre deux dates."
+  },
+  {
+    "id": 7130,
+    "type": "choix_simple",
+    "theme": "Bases de données",
+    "niveau": "debutant",
+    "question": "Quelle commande supprime une base de données entière ?",
+    "options": [
+      "`DROP DATABASE`",
+      "`DROP TABLE`",
+      "`DELETE FROM`",
+      "`ALTER TABLE`"
+    ],
+    "reponse": [
+      "`DROP DATABASE`"
+    ],
+    "explication": "`DROP DATABASE` supprime la base, tandis que `DROP TABLE` ne supprime qu’une table."
+  }
+]

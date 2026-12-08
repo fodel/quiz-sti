@@ -1,0 +1,3537 @@
+[
+  {
+    "id": 1001,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise représente la racine d'un document HTML ?",
+    "options": [
+      "`<body>`",
+      "`<html>`",
+      "`<head>`",
+      "`<main>`"
+    ],
+    "reponse": [
+      "`<html>`"
+    ],
+    "explication": "La balise `<html>` est l'élément racine qui englobe tout le contenu d'une page HTML."
+  },
+  {
+    "id": 1002,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit le corps principal du document, visible par l'utilisateur ?",
+    "options": [
+      "`<head>`",
+      "`<div>`",
+      "`<body>`",
+      "`<main>`"
+    ],
+    "reponse": [
+      "`<body>`"
+    ],
+    "explication": "La balise `<body>` contient tout le contenu visible d'une page web, comme le texte, les images, et les liens."
+  },
+  {
+    "id": 1003,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir un paragraphe ?",
+    "options": [
+      "`<span>`",
+      "`<p>`",
+      "`<div>`",
+      "`<section>`"
+    ],
+    "reponse": [
+      "`<p>`"
+    ],
+    "explication": "La balise `<p>` est utilisée pour structurer le texte en paragraphes."
+  },
+  {
+    "id": 1004,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Pour insérer une image, quelle balise utilise-t-on ?",
+    "options": [
+      "`<figure>`",
+      "`<img>`",
+      "`<source>`",
+      "`<video>`"
+    ],
+    "reponse": [
+      "`<img>`"
+    ],
+    "explication": "La balise `<img>` est utilisée pour intégrer une image dans une page HTML."
+  },
+  {
+    "id": 1005,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut de la balise `<img>` spécifie le chemin vers le fichier image ?",
+    "options": [
+      "`href`",
+      "`title`",
+      "`alt`",
+      "`src`"
+    ],
+    "reponse": [
+      "`src`"
+    ],
+    "explication": "L'attribut `src` (source) est obligatoire pour la balise `<img>` et contient l'URL de l'image."
+  },
+  {
+    "id": 1006,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit un lien hypertexte ?",
+    "options": [
+      "`<link>`",
+      "`<a>`",
+      "`<nav>`",
+      "`<span>`"
+    ],
+    "reponse": [
+      "`<a>`"
+    ],
+    "explication": "La balise `<a>` (anchor) est utilisée pour créer des liens hypertextes vers d'autres pages ou ressources."
+  },
+  {
+    "id": 1007,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut de la balise `<a>` définit l'URL de destination du lien ?",
+    "options": [
+      "`src`",
+      "`target`",
+      "`href`",
+      "`title`"
+    ],
+    "reponse": [
+      "`href`"
+    ],
+    "explication": "L'attribut `href` est essentiel pour la balise `<a>` car il spécifie l'URL de la page vers laquelle le lien pointe."
+  },
+  {
+    "id": 1008,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour créer une liste à puces (non ordonnée) ?",
+    "options": [
+      "`<ol>`",
+      "`<li>`",
+      "`<div>`",
+      "`<ul>`"
+    ],
+    "reponse": [
+      "`<ul>`"
+    ],
+    "explication": "La balise `<ul>` (Unordered List) est le conteneur pour une liste dont les éléments sont marqués par des puces."
+  },
+  {
+    "id": 1009,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour créer une liste numérotée (ordonnée) ?",
+    "options": [
+      "`<ul>`",
+      "`<li>`",
+      "`<ol>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<ol>`"
+    ],
+    "explication": "La balise `<ol>` (Ordered List) est le conteneur pour une liste dont les éléments sont numérotés."
+  },
+  {
+    "id": 1010,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit un élément dans une liste (ordonnée ou non) ?",
+    "options": [
+      "`<ul>`",
+      "`<li>`",
+      "`<ol>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<li>`"
+    ],
+    "explication": "Chaque élément d'une liste, qu'elle soit `<ul>` ou `<ol>`, est défini par une balise `<li>` (List Item)."
+  },
+  {
+    "id": 1011,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour créer un tableau ?",
+    "options": [
+      "`<div>`",
+      "`<table>`",
+      "`<section>`",
+      "`<figure>`"
+    ],
+    "reponse": [
+      "`<table>`"
+    ],
+    "explication": "La balise `<table>` est le conteneur principal pour toutes les données d'un tableau HTML."
+  },
+  {
+    "id": 1012,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit une ligne dans un tableau ?",
+    "options": [
+      "`<caption>`",
+      "`<tr>`",
+      "`<td>`",
+      "`<th>`"
+    ],
+    "reponse": [
+      "`<tr>`"
+    ],
+    "explication": "La balise `<tr>` (Table Row) est utilisée pour créer une nouvelle ligne à l'intérieur d'un tableau."
+  },
+  {
+    "id": 1013,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit une cellule de données standard dans un tableau ?",
+    "options": [
+      "`<th>`",
+      "`<td>`",
+      "`<tr>`",
+      "`<caption>`"
+    ],
+    "reponse": [
+      "`<td>`"
+    ],
+    "explication": "La balise `<td>` (Table Data) est utilisée pour définir une cellule contenant des données dans une ligne de tableau."
+  },
+  {
+    "id": 1014,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour les titres de niveau 3 ?",
+    "options": [
+      "`<title>`",
+      "`<header>`",
+      "`<h3>`",
+      "`<head>`"
+    ],
+    "reponse": [
+      "`<h3>`"
+    ],
+    "explication": "Les balises de `<h1>` à `<h6>` définissent les titres ; `<h3>` correspond au niveau 3."
+  },
+  {
+    "id": 1015,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise permet de créer un formulaire ?",
+    "options": [
+      "`<input>`",
+      "`<form>`",
+      "`<fieldset>`",
+      "`<label>`"
+    ],
+    "reponse": [
+      "`<form>`"
+    ],
+    "explication": "La balise `<form>` est le conteneur de tous les champs de saisie d'un formulaire."
+  },
+  {
+    "id": 1016,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise crée un champ dont le type détermine la saisie (texte, nombre, date, case à cocher…) ?",
+    "options": [
+      "`<input>`",
+      "`<textarea>`",
+      "`<label>`",
+      "`<select>`"
+    ],
+    "reponse": [
+      "`<input>`"
+    ],
+    "explication": "La balise `<input>` crée différents champs selon la valeur de son attribut `type`."
+  },
+  {
+    "id": 1017,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut global est utilisé pour spécifier un identifiant unique pour un élément ?",
+    "options": [
+      "`class`",
+      "`name`",
+      "`id`",
+      "`title`"
+    ],
+    "reponse": [
+      "`id`"
+    ],
+    "explication": "L'attribut `id` fournit un identifiant unique à un élément, qui ne doit pas être répété dans la page."
+  },
+  {
+    "id": 1018,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut global permet de regrouper plusieurs éléments sous un même nom ?",
+    "options": [
+      "`id`",
+      "`style`",
+      "`class`",
+      "`title`"
+    ],
+    "reponse": [
+      "`class`"
+    ],
+    "explication": "L’attribut `class` peut avoir la même valeur sur plusieurs éléments, contrairement à `id`, qui doit rester unique."
+  },
+  {
+    "id": 1019,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir le titre du document affiché dans l'onglet du navigateur ?",
+    "options": [
+      "`<h1>`",
+      "`<head>`",
+      "`<title>`",
+      "`<header>`"
+    ],
+    "reponse": [
+      "`<title>`"
+    ],
+    "explication": "La balise `<title>`, placée dans le `<head>`, définit le titre de la page."
+  },
+  {
+    "id": 1020,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Pour insérer un simple retour à la ligne, quelle balise faut-il utiliser ?",
+    "options": [
+      "`<span>`",
+      "`<br>`",
+      "`<p>`",
+      "`<hr>`"
+    ],
+    "reponse": [
+      "`<br>`"
+    ],
+    "explication": "La balise `<br>` (line break) force un retour à la ligne à l'endroit où elle est placée."
+  },
+  {
+    "id": 1021,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelles balises forment la structure de base enseignée d’un document HTML ?",
+    "options": [
+      "`<html>`",
+      "`<body>`",
+      "`<head>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<html>`",
+      "`<body>`",
+      "`<head>`"
+    ],
+    "explication": "La structure de base comprend `<html>`, qui contient `<head>` puis `<body>`."
+  },
+  {
+    "id": 1022,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelles balises sont utilisées pour construire un tableau simple ?",
+    "options": [
+      "`<table>`",
+      "`<tr>`",
+      "`<td>`",
+      "`<ul>`"
+    ],
+    "reponse": [
+      "`<table>`",
+      "`<tr>`",
+      "`<td>`"
+    ],
+    "explication": "Un tableau est défini par `<table>`, ses lignes par `<tr>` et ses cellules par `<td>`."
+  },
+  {
+    "id": 1023,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelles balises créent respectivement une liste ordonnée et une liste non ordonnée ?",
+    "options": [
+      "`<ol>`",
+      "`<li>`",
+      "`<ul>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<ol>`",
+      "`<ul>`"
+    ],
+    "explication": "`<ol>` crée une liste ordonnée et `<ul>` une liste non ordonnée. `<li>` définit chaque élément de ces listes."
+  },
+  {
+    "id": 1024,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est un conteneur générique de type bloc ?",
+    "options": [
+      "`<span>`",
+      "`<div>`",
+      "`<section>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<div>`"
+    ],
+    "explication": "La balise `<div>` est un conteneur de type bloc utilisé pour grouper d'autres éléments, souvent pour des raisons de style ou de script."
+  },
+  {
+    "id": 1025,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est un conteneur générique de type en ligne ?",
+    "options": [
+      "`<div>`",
+      "`<p>`",
+      "`<span>`",
+      "`<section>`"
+    ],
+    "reponse": [
+      "`<span>`"
+    ],
+    "explication": "La balise `<span>` est un conteneur en ligne utilisé pour grouper des éléments, généralement du texte, pour les styliser."
+  },
+  {
+    "id": 1026,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise sémantique est utilisée pour le pied de page d'un document ?",
+    "options": [
+      "`<header>`",
+      "`<footer>`",
+      "`<main>`",
+      "`<section>`"
+    ],
+    "reponse": [
+      "`<footer>`"
+    ],
+    "explication": "La balise `<footer>` est utilisée pour définir le pied de page d'une section ou du document entier."
+  },
+  {
+    "id": 1027,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise sémantique est utilisée pour l'en-tête d'une page ou d'une section ?",
+    "options": [
+      "`<head>`",
+      "`<footer>`",
+      "`<header>`",
+      "`<h1>`"
+    ],
+    "reponse": [
+      "`<header>`"
+    ],
+    "explication": "La balise `<header>` est utilisée pour le contenu d'introduction, comme le logo ou le titre principal."
+  },
+  {
+    "id": 1028,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir un ensemble de liens de navigation ?",
+    "options": [
+      "`<section>`",
+      "`<div>`",
+      "`<nav>`",
+      "`<span>`"
+    ],
+    "reponse": [
+      "`<nav>`"
+    ],
+    "explication": "La balise `<nav>` est sémantiquement correcte pour regrouper les liens de navigation principaux."
+  },
+  {
+    "id": 1029,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Pour créer une zone de saisie de texte sur plusieurs lignes, quelle balise utiliser ?",
+    "options": [
+      "`<select>`",
+      "`<input type='text'>`",
+      "`<textarea>`",
+      "`<label>`"
+    ],
+    "reponse": [
+      "`<textarea>`"
+    ],
+    "explication": "La balise `<textarea>` est spécifiquement conçue pour la saisie de texte sur plusieurs lignes."
+  },
+  {
+    "id": 1030,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel type d’input est utilisé pour un bouton qui soumet un formulaire ?",
+    "options": [
+      "`button`",
+      "`submit`",
+      "`reset`",
+      "`text`"
+    ],
+    "reponse": [
+      "`submit`"
+    ],
+    "explication": "Un `<input type='submit'>` crée un bouton qui, lorsqu'il est cliqué, envoie les données du formulaire."
+  },
+  {
+    "id": 1031,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour associer un texte (libellé) à un champ de formulaire ?",
+    "options": [
+      "`<legend>`",
+      "`<title>`",
+      "`<label>`",
+      "`<span>`"
+    ],
+    "reponse": [
+      "`<label>`"
+    ],
+    "explication": "La balise `<label>` améliore l'accessibilité en liant un texte descriptif à un champ `<input>`."
+  },
+  {
+    "id": 1032,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise sémantique regroupe des champs liés dans un formulaire, souvent avec une bordure ?",
+    "options": [
+      "`<div>`",
+      "`<section>`",
+      "`<fieldset>`",
+      "`<form>`"
+    ],
+    "reponse": [
+      "`<fieldset>`"
+    ],
+    "explication": "La balise `<fieldset>` permet de grouper visuellement et sémantiquement des champs apparentés dans un formulaire."
+  },
+  {
+    "id": 1033,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit le titre (légende) d'un `<fieldset>` ?",
+    "options": [
+      "`<caption>`",
+      "`<title>`",
+      "`<legend>`",
+      "`<header>`"
+    ],
+    "reponse": [
+      "`<legend>`"
+    ],
+    "explication": "La balise `<legend>` est placée à l'intérieur d'un `<fieldset>` pour lui donner un titre."
+  },
+  {
+    "id": 1034,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut spécifie le texte alternatif pour une image si elle ne peut pas être affichée ?",
+    "options": [
+      "`alt`",
+      "`title`",
+      "`name`",
+      "`class`"
+    ],
+    "reponse": [
+      "`alt`"
+    ],
+    "explication": "L'attribut `alt` (alternative text) est crucial pour l'accessibilité ; il décrit l'image pour les lecteurs d'écran ou en cas d'échec de chargement."
+  },
+  {
+    "id": 1035,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche lors d'un clic sur un élément ?",
+    "options": [
+      "`onmouseover`",
+      "`onchange`",
+      "`onclick`",
+      "`onfocus`"
+    ],
+    "reponse": [
+      "`onclick`"
+    ],
+    "explication": "L'événement `onclick` est l'un des plus courants pour déclencher une action JavaScript suite à un clic de souris."
+  },
+  {
+    "id": 1036,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise sémantique est utilisée pour le contenu principal et unique d'une page ?",
+    "options": [
+      "`<section>`",
+      "`<body>`",
+      "`<article>`",
+      "`<main>`"
+    ],
+    "reponse": [
+      "`<main>`"
+    ],
+    "explication": "La balise `<main>` doit contenir le contenu dominant du document, et il ne doit y en avoir qu'une par page."
+  },
+  {
+    "id": 1037,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel type d'input est utilisé pour un champ de mot de passe où les caractères sont masqués ?",
+    "options": [
+      "`text`",
+      "`tel`",
+      "`password`",
+      "`number`"
+    ],
+    "reponse": [
+      "`password`"
+    ],
+    "explication": "Un `<input type='password'>` affiche des points ou des astérisques à la place des caractères saisis."
+  },
+  {
+    "id": 1038,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel type d'input permet à l'utilisateur de cocher une ou plusieurs options ?",
+    "options": [
+      "`radio`",
+      "`text`",
+      "`checkbox`",
+      "`number`"
+    ],
+    "reponse": [
+      "`checkbox`"
+    ],
+    "explication": "Le type `checkbox` est utilisé pour les sélections multiples où l'utilisateur peut cocher plusieurs cases."
+  },
+  {
+    "id": 1039,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel type d'input permet, dans un groupe portant le même `name`, de ne sélectionner qu'une seule option ?",
+    "options": [
+      "`checkbox`",
+      "`radio`",
+      "`text`",
+      "`number`"
+    ],
+    "reponse": [
+      "`radio`"
+    ],
+    "explication": "Les boutons `radio` sont utilisés en groupe (avec le même attribut `name`) pour permettre une sélection unique."
+  },
+  {
+    "id": 1040,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise crée une liste déroulante ?",
+    "options": [
+      "`<ul>`",
+      "`<datalist>`",
+      "`<select>`",
+      "`<option>`"
+    ],
+    "reponse": [
+      "`<select>`"
+    ],
+    "explication": "La balise `<select>` est le conteneur d'une liste déroulante, et les `<option>` sont les items de la liste."
+  },
+  {
+    "id": 1041,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit une option dans une liste déroulante `<select>` ?",
+    "options": [
+      "`<li>`",
+      "`<option>`",
+      "`<span>`",
+      "`<label>`"
+    ],
+    "reponse": [
+      "`<option>`"
+    ],
+    "explication": "Chaque élément sélectionnable dans une balise `<select>` est défini par une balise `<option>`."
+  },
+  {
+    "id": 1042,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour lier une feuille de style CSS externe ?",
+    "options": [
+      "`<style>`",
+      "`<script>`",
+      "`<meta>`",
+      "`<link>`"
+    ],
+    "reponse": [
+      "`<link>`"
+    ],
+    "explication": "La balise `<link>` avec l'attribut `rel='stylesheet'` est placée dans le `<head>` pour lier un fichier CSS."
+  },
+  {
+    "id": 1043,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour inclure du code JavaScript directement dans le HTML ?",
+    "options": [
+      "`<link>`",
+      "`<script>`",
+      "`<style>`",
+      "`<meta>`"
+    ],
+    "reponse": [
+      "`<script>`"
+    ],
+    "explication": "La balise `<script>` peut contenir du code JavaScript ou pointer vers un fichier externe via son attribut `src`."
+  },
+  {
+    "id": 1044,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir une cellule d'en-tête dans un tableau, généralement affichée en gras ?",
+    "options": [
+      "`<td>`",
+      "`<th>`",
+      "`<caption>`",
+      "`<thead>`"
+    ],
+    "reponse": [
+      "`<th>`"
+    ],
+    "explication": "La balise `<th>` (Table Header) est utilisée pour les cellules de titre dans un tableau."
+  },
+  {
+    "id": 1045,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise sémantique est la plus appropriée pour un contenu indépendant et autonome comme un article de blog ?",
+    "options": [
+      "`<section>`",
+      "`<article>`",
+      "`<aside>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<article>`"
+    ],
+    "explication": "La balise `<article>` est conçue pour des contenus qui pourraient être distribués ou réutilisés indépendamment."
+  },
+  {
+    "id": 1046,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise sémantique définit une section thématique dans un document ?",
+    "options": [
+      "`<section>`",
+      "`<div>`",
+      "`<span>`",
+      "`<article>`"
+    ],
+    "reponse": [
+      "`<section>`"
+    ],
+    "explication": "La balise `<section>` est utilisée pour regrouper des contenus ayant un lien thématique commun."
+  },
+  {
+    "id": 1047,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour du contenu secondaire, comme une barre latérale ?",
+    "options": [
+      "`<section>`",
+      "`<aside>`",
+      "`<article>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<aside>`"
+    ],
+    "explication": "La balise `<aside>` est destinée à du contenu tangentiellement lié au contenu principal."
+  },
+  {
+    "id": 1048,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour intégrer du contenu sonore ?",
+    "options": [
+      "`<video>`",
+      "`<source>`",
+      "`<audio>`",
+      "`<figure>`"
+    ],
+    "reponse": [
+      "`<audio>`"
+    ],
+    "explication": "La balise `<audio>` permet d'intégrer un lecteur audio dans la page."
+  },
+  {
+    "id": 1049,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour intégrer du contenu vidéo ?",
+    "options": [
+      "`<audio>`",
+      "`<video>`",
+      "`<source>`",
+      "`<figure>`"
+    ],
+    "reponse": [
+      "`<video>`"
+    ],
+    "explication": "La balise `<video>` permet d'intégrer un lecteur vidéo dans la page."
+  },
+  {
+    "id": 1050,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut faut-il ajouter aux balises `<audio>` et `<video>` pour afficher les contrôles de lecture ?",
+    "options": [
+      "`src`",
+      "`controls`",
+      "`name`",
+      "`title`"
+    ],
+    "reponse": [
+      "`controls`"
+    ],
+    "explication": "L'attribut booléen `controls` fait apparaître l'interface de contrôle du lecteur (lecture, pause, volume)."
+  },
+  {
+    "id": 1051,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs sont valides pour la balise `<form>` ?",
+    "options": [
+      "`action`",
+      "`method`",
+      "`src`",
+      "`target`"
+    ],
+    "reponse": [
+      "`action`",
+      "`method`",
+      "`target`"
+    ],
+    "explication": "Un formulaire utilise `action` pour l'URL de destination, `method` pour la méthode HTTP (get/post), et `target` pour définir où afficher la réponse."
+  },
+  {
+    "id": 1052,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quels types d'input sont des boutons ?",
+    "options": [
+      "`submit`",
+      "`button`",
+      "`reset`",
+      "`text`"
+    ],
+    "reponse": [
+      "`submit`",
+      "`button`",
+      "`reset`"
+    ],
+    "explication": "Les types `submit`, `button` et `reset` créent tous des boutons cliquables avec des comportements différents."
+  },
+  {
+    "id": 1053,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelles balises permettent de grouper respectivement l'en-tête, le corps et le pied d'un tableau ?",
+    "options": [
+      "`<thead>`",
+      "`<tbody>`",
+      "`<tfoot>`",
+      "`<caption>`"
+    ],
+    "reponse": [
+      "`<thead>`",
+      "`<tbody>`",
+      "`<tfoot>`"
+    ],
+    "explication": "Les balises `<thead>`, `<tbody>`, et `<tfoot>` permettent de grouper sémantiquement les parties en-tête, corps et pied d'un tableau."
+  },
+  {
+    "id": 1054,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quels attributs de cette liste sont des attributs globaux ?",
+    "options": [
+      "`id`",
+      "`class`",
+      "`checked`",
+      "`min`"
+    ],
+    "reponse": [
+      "`id`",
+      "`class`"
+    ],
+    "explication": "`id` et `class` sont des attributs globaux. `checked` et `min` concernent certains champs de formulaire."
+  },
+  {
+    "id": 1055,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir une légende pour un tableau ?",
+    "options": [
+      "`<legend>`",
+      "`<caption>`",
+      "`<title>`",
+      "`<th>`"
+    ],
+    "reponse": [
+      "`<caption>`"
+    ],
+    "explication": "La balise `<caption>` doit être placée juste après la balise `<table>` pour donner un titre au tableau."
+  },
+  {
+    "id": 1056,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour intégrer un autre document HTML dans la page actuelle ?",
+    "options": [
+      "`<img>`",
+      "`<audio>`",
+      "`<video>`",
+      "`<iframe>`"
+    ],
+    "reponse": [
+      "`<iframe>`"
+    ],
+    "explication": "La balise `<iframe>` permet d’afficher un autre document HTML dans la page, avec les attributs `src` et `name`."
+  },
+  {
+    "id": 1057,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelles balises servent respectivement à créer un formulaire, un champ de saisie et le libellé d’un champ ?",
+    "options": [
+      "`<form>`",
+      "`<input>`",
+      "`<label>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<form>`",
+      "`<input>`",
+      "`<label>`"
+    ],
+    "explication": "`<form>` contient le formulaire, `<input>` crée un champ et `<label>` donne son libellé."
+  },
+  {
+    "id": 1058,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir les métadonnées de la page, comme l'encodage des caractères ?",
+    "options": [
+      "`<meta>`",
+      "`<head>`",
+      "`<title>`",
+      "`<link>`"
+    ],
+    "reponse": [
+      "`<meta>`"
+    ],
+    "explication": "La balise `<meta>` est utilisée dans le `<head>` pour fournir des métadonnées, par exemple `<meta charset='UTF-8'>`."
+  },
+  {
+    "id": 1059,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelles balises sont des conteneurs sémantiques pour la structure d'une page ?",
+    "options": [
+      "`<header>`",
+      "`<footer>`",
+      "`<div>`",
+      "`<span>`"
+    ],
+    "reponse": [
+      "`<header>`",
+      "`<footer>`"
+    ],
+    "explication": "`<header>` et `<footer>` ont une signification sémantique, tandis que `<div>` et `<span>` sont des conteneurs génériques."
+  },
+  {
+    "id": 1060,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche quand la page a fini de charger ?",
+    "options": [
+      "`onclick`",
+      "`onfocus`",
+      "`onload`",
+      "`onblur`"
+    ],
+    "reponse": [
+      "`onload`"
+    ],
+    "explication": "L'événement `onload` sur la balise `<body>` est déclenché une fois que tout le contenu de la page est chargé."
+  },
+  {
+    "id": 1061,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs sont utilisés avec la balise `<link>` ?",
+    "options": [
+      "`href`",
+      "`rel`",
+      "`src`",
+      "`type`"
+    ],
+    "reponse": [
+      "`href`",
+      "`rel`",
+      "`type`"
+    ],
+    "explication": "Pour lier un CSS, on utilise `href` (chemin), `rel` (relation, 'stylesheet') et `type` ('text/css'). `src` est pour les scripts ou images."
+  },
+  {
+    "id": 1062,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelles balises peuvent être trouvées à l'intérieur de `<head>` ?",
+    "options": [
+      "`<title>`",
+      "`<meta>`",
+      "`<link>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<title>`",
+      "`<meta>`",
+      "`<link>`"
+    ],
+    "explication": "Le `<head>` contient des métadonnées comme `<title>`, `<meta>`, `<link>`, `<style>`, `<script>`, mais pas des éléments de contenu visible comme `<p>`."
+  },
+  {
+    "id": 1063,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour surligner du texte ?",
+    "options": [
+      "`<span>`",
+      "`<cite>`",
+      "`<p>`",
+      "`<mark>`"
+    ],
+    "reponse": [
+      "`<mark>`"
+    ],
+    "explication": "La balise `<mark>` est sémantiquement utilisée pour marquer ou surligner du texte pertinent."
+  },
+  {
+    "id": 1064,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour définir le titre d'une œuvre (par exemple : un livre) ?",
+    "options": [
+      "`<cite>`",
+      "`<title>`",
+      "`<p>`",
+      "`<summary>`"
+    ],
+    "reponse": [
+      "`<cite>`"
+    ],
+    "explication": "La balise `<cite>` est utilisée pour citer le titre d'une œuvre créative."
+  },
+  {
+    "id": 1065,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise définit les informations de contact de l'auteur ?",
+    "options": [
+      "`<footer>`",
+      "`<p>`",
+      "`<address>`",
+      "`<span>`"
+    ],
+    "reponse": [
+      "`<address>`"
+    ],
+    "explication": "La balise `<address>` est utilisée pour encapsuler des informations de contact."
+  },
+  {
+    "id": 1066,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quels types d'input sont dédiés à la saisie d'une date ou d'une heure ?",
+    "options": [
+      "`date`",
+      "`time`",
+      "`number`",
+      "`text`"
+    ],
+    "reponse": [
+      "`date`",
+      "`time`"
+    ],
+    "explication": "Le référentiel retient les types `date` pour une date et `time` pour une heure."
+  },
+  {
+    "id": 1067,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quels événements sont liés aux actions de la souris ?",
+    "options": [
+      "`onclick`",
+      "`onmouseover`",
+      "`onkeydown`",
+      "`onmouseout`"
+    ],
+    "reponse": [
+      "`onclick`",
+      "`onmouseover`",
+      "`onmouseout`"
+    ],
+    "explication": "`onclick`, `onmouseover` (survol) et `onmouseout` (sortie) sont des événements de la souris. `onkeydown` est un événement du clavier."
+  },
+  {
+    "id": 1068,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée avec `<details>` pour fournir un résumé visible ?",
+    "options": [
+      "`<legend>`",
+      "`<caption>`",
+      "`<summary>`",
+      "`<title>`"
+    ],
+    "reponse": [
+      "`<summary>`"
+    ],
+    "explication": "La balise `<summary>` fournit le titre cliquable pour une section `<details>`."
+  },
+  {
+    "id": 1069,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise dessine une ligne horizontale ?",
+    "options": [
+      "`<br>`",
+      "`<p>`",
+      "`<hr>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<hr>`"
+    ],
+    "explication": "La balise `<hr>` (horizontal rule) représente une rupture thématique et est affichée comme une ligne."
+  },
+  {
+    "id": 1070,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche lorsqu'une touche du clavier est pressée ?",
+    "options": [
+      "`onchange`",
+      "`onkeyup`",
+      "`onkeydown`",
+      "`oninput`"
+    ],
+    "reponse": [
+      "`onkeydown`"
+    ],
+    "explication": "L'événement `onkeydown` est déclenché au moment précis où une touche est enfoncée."
+  },
+  {
+    "id": 1071,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelles balises sont associées à l'intégration de médias ?",
+    "options": [
+      "`<audio>`",
+      "`<video>`",
+      "`<img>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<audio>`",
+      "`<video>`",
+      "`<img>`"
+    ],
+    "explication": "Les balises `<audio>`, `<video>` et `<img>` sont toutes utilisées pour intégrer différents types de médias."
+  },
+  {
+    "id": 1072,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs s'appliquent à presque tous les types d'input ?",
+    "options": [
+      "`name`",
+      "`value`",
+      "`checked`",
+      "`disabled`"
+    ],
+    "reponse": [
+      "`name`",
+      "`value`",
+      "`disabled`"
+    ],
+    "explication": "`name`, `value` et `disabled` s'appliquent à presque tous les champs de formulaire. `checked` est spécifique aux cases à cocher et boutons radio."
+  },
+  {
+    "id": 1073,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche quand un utilisateur quitte un champ de saisie (perd le focus) ?",
+    "options": [
+      "`onfocus`",
+      "`onblur`",
+      "`onmouseout`",
+      "`onchange`"
+    ],
+    "reponse": [
+      "`onblur`"
+    ],
+    "explication": "L'événement `onblur` est le contraire de `onfocus`, il se déclenche lorsque l'élément n'est plus actif."
+  },
+  {
+    "id": 1074,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut global permet de masquer un élément ?",
+    "options": [
+      "`hidden`",
+      "`title`",
+      "`id`",
+      "`class`"
+    ],
+    "reponse": [
+      "`hidden`"
+    ],
+    "explication": "L'attribut booléen `hidden` est une manière simple et sémantique de cacher un élément."
+  },
+  {
+    "id": 1075,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quels événements sont liés au clavier ?",
+    "options": [
+      "`onkeydown`",
+      "`onclick`",
+      "`onkeyup`",
+      "`oninput`"
+    ],
+    "reponse": [
+      "`onkeydown`",
+      "`onkeyup`"
+    ],
+    "explication": "`onkeydown` (touche pressée) et `onkeyup` (touche relâchée) sont des événements du clavier. `onclick` est pour la souris et `oninput` pour le changement de valeur."
+  },
+  {
+    "id": 1076,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut est utilisé pour spécifier un style CSS directement sur un élément ?",
+    "options": [
+      "`id`",
+      "`class`",
+      "`style`",
+      "`title`"
+    ],
+    "reponse": [
+      "`style`"
+    ],
+    "explication": "L'attribut `style` permet d'appliquer des règles CSS en ligne, par exemple `style='color: red;'`."
+  },
+  {
+    "id": 1077,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche lorsque le pointeur de la souris survole un élément ?",
+    "options": [
+      "`onfocus`",
+      "`onmouseout`",
+      "`onmouseover`",
+      "`onblur`"
+    ],
+    "reponse": [
+      "`onmouseover`"
+    ],
+    "explication": "L'événement `onmouseover` se déclenche dès que le curseur entre dans la zone de l'élément."
+  },
+  {
+    "id": 1078,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel type d'input est utilisé pour la saisie d'une adresse email ?",
+    "options": [
+      "`text`",
+      "`email`",
+      "`tel`",
+      "`number`"
+    ],
+    "reponse": [
+      "`email`"
+    ],
+    "explication": "Utiliser `<input type='email'>` permet au navigateur de valider que le texte saisi a le format d'une adresse e-mail."
+  },
+  {
+    "id": 1079,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel type d'input est utilisé pour la saisie d'un numéro de téléphone ?",
+    "options": [
+      "`number`",
+      "`text`",
+      "`tel`",
+      "`email`"
+    ],
+    "reponse": [
+      "`tel`"
+    ],
+    "explication": "L'input de type `tel` est sémantiquement correct pour les numéros de téléphone et peut afficher un clavier numérique sur mobile."
+  },
+  {
+    "id": 1080,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est un conteneur pour une image et sa légende ?",
+    "options": [
+      "`<div>`",
+      "`<figure>`",
+      "`<img>`",
+      "`<section>`"
+    ],
+    "reponse": [
+      "`<figure>`"
+    ],
+    "explication": "La balise `<figure>` est utilisée pour encapsuler un média (comme une image) et sa légende `<figcaption>`."
+  },
+  {
+    "id": 1081,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise est utilisée pour la légende d'une balise `<figure>` ?",
+    "options": [
+      "`<legend>`",
+      "`<caption>`",
+      "`<label>`",
+      "`<figcaption>`"
+    ],
+    "reponse": [
+      "`<figcaption>`"
+    ],
+    "explication": "`<figcaption>` est la balise sémantique correcte pour la légende d'un élément `<figure>`."
+  },
+  {
+    "id": 1082,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche lorsqu'une vidéo ou un son commence à jouer ?",
+    "options": [
+      "`onpause`",
+      "`onplay`",
+      "`onload`",
+      "`onblur`"
+    ],
+    "reponse": [
+      "`onplay`"
+    ],
+    "explication": "L'événement `onplay` est spécifique aux éléments média et se déclenche au début de la lecture."
+  },
+  {
+    "id": 1083,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche lorsqu'une vidéo ou un son est mis en pause ?",
+    "options": [
+      "`onplay`",
+      "`onload`",
+      "`onpause`",
+      "`onblur`"
+    ],
+    "reponse": [
+      "`onpause`"
+    ],
+    "explication": "L'événement `onpause` est le complément de `onplay` et se déclenche lorsque la lecture est interrompue."
+  },
+  {
+    "id": 1084,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Selon l’annexe, quels attributs sont prévus pour la balise `<textarea>` ?",
+    "options": [
+      "`cols`",
+      "`rows`",
+      "`value`",
+      "`maxlength`"
+    ],
+    "reponse": [
+      "`cols`",
+      "`rows`",
+      "`maxlength`"
+    ],
+    "explication": "L’annexe prévoit notamment `cols` et `rows` pour la taille visible et `maxlength` pour limiter le nombre de caractères. Le contenu initial se met entre les balises, pas dans un attribut `value`."
+  },
+  {
+    "id": 1085,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Selon le référentiel, quelles balises sont des conteneurs génériques ?",
+    "options": [
+      "`<div>`",
+      "`<span>`",
+      "`<iframe>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<div>`",
+      "`<span>`",
+      "`<iframe>`"
+    ],
+    "explication": "`<div>`, `<span>` et `<iframe>` sont les conteneurs génériques du référentiel ; `<p>` définit un paragraphe."
+  },
+  {
+    "id": 1086,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut global spécifie la langue du contenu d'un élément ?",
+    "options": [
+      "`title`",
+      "`lang`",
+      "`id`",
+      "`class`"
+    ],
+    "reponse": [
+      "`lang`"
+    ],
+    "explication": "L'attribut `lang` (par exemple : `lang='fr'`) aide les navigateurs et les moteurs de recherche à comprendre la langue du contenu."
+  },
+  {
+    "id": 1087,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche à chaque modification de la valeur d'un champ, sans attendre la perte du focus ?",
+    "options": [
+      "`onchange`",
+      "`onkeyup`",
+      "`oninput`",
+      "`onblur`"
+    ],
+    "reponse": [
+      "`oninput`"
+    ],
+    "explication": "L'événement `oninput` se déclenche immédiatement à chaque modification, alors que `onchange` attend souvent la perte de focus."
+  },
+  {
+    "id": 1088,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel événement se déclenche lorsqu'une touche du clavier est relâchée ?",
+    "options": [
+      "`onkeydown`",
+      "`onkeyup`",
+      "`oninput`",
+      "`onchange`"
+    ],
+    "reponse": [
+      "`onkeyup`"
+    ],
+    "explication": "`onkeyup` est l'événement qui se produit après `onkeydown`, au moment où la touche remonte."
+  },
+  {
+    "id": 1089,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quelle balise permet d’afficher le résultat d’un calcul ou d’une action ?",
+    "options": [
+      "`<output>`",
+      "`<p>`",
+      "`<span>`",
+      "`<label>`"
+    ],
+    "reponse": [
+      "`<output>`"
+    ],
+    "explication": "La balise `<output>` sert à afficher un résultat, par exemple la valeur choisie avec un curseur."
+  },
+  {
+    "id": 1090,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "debutant",
+    "question": "Quel attribut global peut fournir des informations supplémentaires sur un élément, souvent affichées dans une infobulle ?",
+    "options": [
+      "`name`",
+      "`alt`",
+      "`class`",
+      "`title`"
+    ],
+    "reponse": [
+      "`title`"
+    ],
+    "explication": "L'attribut `title` est utilisé pour donner un titre ou une information complémentaire à n'importe quel élément."
+  },
+  {
+    "id": 1091,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle est la principale différence entre `<div>` et `<span>` ?",
+    "options": [
+      "`<div>` est pour le texte, `<span>` pour les images",
+      "`<div>` est de type bloc, `<span>` est de type inline",
+      "`<div>` est sémantique, `<span>` ne l'est pas",
+      "`<div>` ne peut pas avoir de classe, `<span>` si"
+    ],
+    "reponse": [
+      "`<div>` est de type bloc, `<span>` est de type inline"
+    ],
+    "explication": "Un `<div>` occupe toute la largeur disponible (bloc), créant un retour à la ligne. Un `<span>` n'occupe que la place de son contenu (en ligne)."
+  },
+  {
+    "id": 1092,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre les balises `<th>` et `<td>` ?",
+    "options": [
+      "`<th>` est pour les lignes, `<td>` pour les colonnes",
+      "`<th>` est pour l'en-tête, `<td>` pour les données",
+      "`<th>` ne peut contenir que du texte, `<td>` des images",
+      "`<th>` est obligatoire, `<td>` est optionnel"
+    ],
+    "reponse": [
+      "`<th>` est pour l'en-tête, `<td>` pour les données"
+    ],
+    "explication": "`<th>` (Table Header) définit une cellule d'en-tête (gras et centré par défaut), tandis que `<td>` (Table Data) définit une cellule de données standard."
+  },
+  {
+    "id": 1093,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle valeur de l'attribut `target` de la balise `<a>` permet d'ouvrir le lien dans un nouvel onglet ?",
+    "options": [
+      "`_new`",
+      "`_blank`",
+      "`_tab`",
+      "`_top`"
+    ],
+    "reponse": [
+      "`_blank`"
+    ],
+    "explication": "La valeur `_blank` indique au navigateur d'ouvrir la ressource liée dans un nouveau contexte de navigation (généralement un onglet)."
+  },
+  {
+    "id": 1094,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans un formulaire, quelle est la différence entre les méthodes `get` et `post` ?",
+    "options": [
+      "`get` est plus sécurisé que `post`",
+      "`post` envoie les données dans l'URL, `get` dans le corps de la requête",
+      "`get` envoie les données dans l'URL, `post` dans le corps de la requête",
+      "`get` est pour les fichiers, `post` pour le texte"
+    ],
+    "reponse": [
+      "`get` envoie les données dans l'URL, `post` dans le corps de la requête"
+    ],
+    "explication": "Avec `get`, les données sont ajoutées à l’URL. Avec `post`, elles sont transmises dans le corps de la requête."
+  },
+  {
+    "id": 1095,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Pour un champ de texte, quelle est la différence entre `onchange` et `oninput` ?",
+    "options": [
+      "Ils sont identiques",
+      "`oninput` se déclenche lorsque la valeur est validée, `onchange` immédiatement",
+      "`onchange` se déclenche lorsque la valeur est validée, souvent à la perte du focus, `oninput` immédiatement",
+      "`oninput` est pour le texte, `onchange` pour les listes"
+    ],
+    "reponse": [
+      "`onchange` se déclenche lorsque la valeur est validée, souvent à la perte du focus, `oninput` immédiatement"
+    ],
+    "explication": "`oninput` se déclenche à chaque modification. `onchange` se déclenche lorsque la valeur est validée, souvent en quittant le champ."
+  },
+  {
+    "id": 1096,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "À quoi sert la balise `<datalist>` ?",
+    "options": [
+      "À créer un tableau de données",
+      "À créer une liste déroulante simple",
+      "À fournir une liste de suggestions pour un champ `<input>`",
+      "À valider les données d’un formulaire"
+    ],
+    "reponse": [
+      "À fournir une liste de suggestions pour un champ `<input>`"
+    ],
+    "explication": "Une `<datalist>` est liée à un `<input>` via l'attribut `list` et son `id`, fournissant des options d'autocomplétion."
+  },
+  {
+    "id": 1097,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles affirmations sont vraies concernant les balises sémantiques comme `<article>` et `<section>` ?",
+    "options": [
+      "Elles remplacent complètement la balise `<div>`",
+      "Un `<article>` peut contenir plusieurs `<section>`",
+      "Une `<section>` peut contenir plusieurs `<article>`",
+      "Elles rendent la structure du document plus claire"
+    ],
+    "reponse": [
+      "Un `<article>` peut contenir plusieurs `<section>`",
+      "Une `<section>` peut contenir plusieurs `<article>`",
+      "Elles rendent la structure du document plus claire"
+    ],
+    "explication": "Les balises sémantiques décrivent le rôle du contenu et peuvent être imbriquées selon l’organisation du document."
+  },
+  {
+    "id": 1098,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<input type='text' readonly>`, que signifie l'attribut `readonly` ?",
+    "options": [
+      "Le champ est invisible",
+      "Le champ ne peut pas être modifié par l'utilisateur",
+      "Le champ n'est pas envoyé avec le formulaire",
+      "Le champ est obligatoire"
+    ],
+    "reponse": [
+      "Le champ ne peut pas être modifié par l'utilisateur"
+    ],
+    "explication": "L'attribut `readonly` indique que la valeur du champ ne peut pas être modifiée, mais elle est tout de même envoyée lors de la soumission."
+  },
+  {
+    "id": 1099,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre les attributs `readonly` et `disabled` pour un champ de saisie ?",
+    "options": [
+      "Il n'y a pas de différence",
+      "Un champ `readonly` n'est pas envoyé avec le formulaire, un champ `disabled` l'est",
+      "Un champ `readonly` est envoyé avec le formulaire, un champ `disabled` ne l'est pas",
+      "Un champ `disabled` peut recevoir le focus, un champ `readonly` non"
+    ],
+    "reponse": [
+      "Un champ `readonly` est envoyé avec le formulaire, un champ `disabled` ne l'est pas"
+    ],
+    "explication": "C'est la différence fonctionnelle clé : la valeur d'un champ désactivé (`disabled`) n'est pas incluse dans les données soumises."
+  },
+  {
+    "id": 1100,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quels attributs de la balise `<ol>` permettent de modifier la numérotation ?",
+    "options": [
+      "`reversed`",
+      "`start`",
+      "`type`",
+      "`title`"
+    ],
+    "reponse": [
+      "`reversed`",
+      "`start`",
+      "`type`"
+    ],
+    "explication": "`reversed` inverse l'ordre, `start` définit le premier numéro, et `type` change le style de numérotation (par exemple : 'A', 'i')."
+  },
+  {
+    "id": 1101,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "À quoi sert l'attribut `open` de la balise `<details>` ?",
+    "options": [
+      "Il ouvre un lien dans un nouvel onglet",
+      "Il indique que les détails sont visibles par défaut au chargement de la page",
+      "Il permet d'ouvrir un fichier",
+      "Il n'a aucun effet"
+    ],
+    "reponse": [
+      "Il indique que les détails sont visibles par défaut au chargement de la page"
+    ],
+    "explication": "Sans l'attribut `open`, le contenu de `<details>` est caché jusqu'à ce que l'utilisateur clique sur le `<summary>`."
+  },
+  {
+    "id": 1102,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le contexte des formulaires, à quoi sert l'attribut `required` ?",
+    "options": [
+      "Il indique qu’un champ doit être rempli avant la soumission",
+      "Il ne fonctionne que sur les champs de type `text`",
+      "Il remplace le libellé du champ",
+      "Il rend le champ invisible"
+    ],
+    "reponse": [
+      "Il indique qu’un champ doit être rempli avant la soumission"
+    ],
+    "explication": "`required` empêche la soumission si le champ concerné est vide. C’est un attribut booléen : sa présence suffit, sans valeur à préciser."
+  },
+  {
+    "id": 1103,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel est le rôle de la balise `<source>` à l'intérieur de `<audio>` ou `<video>` ?",
+    "options": [
+      "Elle définit le titre du média",
+      "Elle fournit plusieurs formats de fichier pour le même média",
+      "Elle lie une feuille de style pour le lecteur",
+      "Elle affiche le code source du média"
+    ],
+    "reponse": [
+      "Elle fournit plusieurs formats de fichier pour le même média"
+    ],
+    "explication": "La balise `<source>` permet au navigateur de choisir le premier format de fichier qu'il supporte, améliorant la compatibilité."
+  },
+  {
+    "id": 1104,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles affirmations concernant l'attribut `id` sont correctes ?",
+    "options": [
+      "Sa valeur doit être unique dans tout le document HTML",
+      "Plusieurs éléments peuvent avoir le même `id`",
+      "Il peut être utilisé comme sélecteur en CSS (avec `#`)",
+      "Il peut être utilisé pour les ancres de lien dans une page"
+    ],
+    "reponse": [
+      "Sa valeur doit être unique dans tout le document HTML",
+      "Il peut être utilisé comme sélecteur en CSS (avec `#`)",
+      "Il peut être utilisé pour les ancres de lien dans une page"
+    ],
+    "explication": "L'unicité de l'ID est sa règle la plus importante. Il est essentiel pour le ciblage par CSS, JavaScript et les liens internes."
+  },
+  {
+    "id": 1105,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs sont valides pour un `<input type='number'>` ?",
+    "options": [
+      "`min`",
+      "`max`",
+      "`placeholder`",
+      "`maxlength`"
+    ],
+    "reponse": [
+      "`min`",
+      "`max`",
+      "`placeholder`"
+    ],
+    "explication": "`min` et `max` définissent la plage de nombres autorisés et `placeholder` affiche une indication. `maxlength` ne s’applique pas à un champ `number`."
+  },
+  {
+    "id": 1106,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<label>Nom <input type='text' name='nom'></label>`, quel est le libellé du champ ?",
+    "options": [
+      "`nom`",
+      "`Nom`",
+      "`text`",
+      "Aucun libellé"
+    ],
+    "reponse": [
+      "`Nom`"
+    ],
+    "explication": "Le texte « Nom » est le libellé ; le champ est imbriqué dans la balise `<label>`."
+  },
+  {
+    "id": 1107,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs sont utilisés pour définir les métadonnées d'une page avec `<meta>` ?",
+    "options": [
+      "`charset`",
+      "`name`",
+      "`content`",
+      "`href`"
+    ],
+    "reponse": [
+      "`charset`",
+      "`name`",
+      "`content`"
+    ],
+    "explication": "`charset` définit l'encodage. `name` et `content` fonctionnent ensemble pour définir des métadonnées comme la description ou les mots-clés. `href` est pour les liens."
+  },
+  {
+    "id": 1108,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre `<span>` et `<mark>` ?",
+    "options": [
+      "Il n’y en a aucune",
+      "`<span>` surligne toujours le texte",
+      "`<mark>` signale un texte pertinent, `<span>` est un conteneur générique",
+      "`<mark>` crée un paragraphe"
+    ],
+    "reponse": [
+      "`<mark>` signale un texte pertinent, `<span>` est un conteneur générique"
+    ],
+    "explication": "`<mark>` a un rôle de mise en évidence sémantique, alors que `<span>` regroupe du contenu sans signification particulière."
+  },
+  {
+    "id": 1109,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans quel ordre les balises `<thead>`, `<tbody>`, et `<tfoot>` doivent-elles apparaître dans le code d'un tableau ?",
+    "options": [
+      "`<thead>`, `<tfoot>`, `<tbody>`",
+      "`<thead>`, `<tbody>`, `<tfoot>`",
+      "L'ordre n'a pas d'importance",
+      "`<tbody>`, `<thead>`, `<tfoot>`"
+    ],
+    "reponse": [
+      "`<thead>`, `<tbody>`, `<tfoot>`"
+    ],
+    "explication": "L'ordre sémantique et standard dans le code est en-tête, puis corps, puis pied, même si le navigateur peut afficher le pied à la fin."
+  },
+  {
+    "id": 1110,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "À quoi sert l'attribut `selected` sur une balise `<option>` ?",
+    "options": [
+      "Il colore l'option en bleu",
+      "Il désactive l'option",
+      "Il pré-sélectionne cette option au chargement de la page",
+      "Il supprime l'option de la liste"
+    ],
+    "reponse": [
+      "Il pré-sélectionne cette option au chargement de la page"
+    ],
+    "explication": "L'attribut booléen `selected` permet de définir la valeur par défaut d'une liste déroulante."
+  },
+  {
+    "id": 1111,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Considérez le code `<input type='radio' name='q1'> A <input type='radio' name='q1'> B`. Quelles sont les deux conditions qui regroupent ces boutons radio ?",
+    "options": [
+      "Parce qu'ils sont l'un après l'autre",
+      "Parce qu'ils ont le même attribut `name`",
+      "Parce qu'ils sont du type `radio`",
+      "Parce qu'ils sont dans le même `<form>`"
+    ],
+    "reponse": [
+      "Parce qu'ils ont le même attribut `name`",
+      "Parce qu'ils sont du type `radio`"
+    ],
+    "explication": "Le fait d'être de type `radio` et de partager le même `name` est ce qui les lie en un groupe où une seule option peut être sélectionnée."
+  },
+  {
+    "id": 1112,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs sont valides pour la balise `<script>` ?",
+    "options": [
+      "`src`",
+      "`type`",
+      "`href`",
+      "`media`"
+    ],
+    "reponse": [
+      "`src`",
+      "`type`"
+    ],
+    "explication": "Le référentiel retient `src` pour le fichier JavaScript externe et `type` pour le type du script."
+  },
+  {
+    "id": 1113,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel est le but de l'attribut `placeholder` sur un champ de saisie ?",
+    "options": [
+      "Définir une valeur par défaut",
+      "Afficher une indication textuelle qui disparaît à la saisie",
+      "Valider le champ",
+      "Associer un libellé"
+    ],
+    "reponse": [
+      "Afficher une indication textuelle qui disparaît à la saisie"
+    ],
+    "explication": "Le `placeholder` est une aide visuelle pour l'utilisateur, indiquant le type de contenu attendu. Ce n'est pas une valeur réelle."
+  },
+  {
+    "id": 1114,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<nav><a href='accueil.html'>Accueil</a> <a href='cours.html'>Cours</a></nav>`, quel est le rôle de `<nav>` ?",
+    "options": [
+      "Créer les deux liens",
+      "Regrouper des liens de navigation",
+      "Afficher le titre de la page",
+      "Créer un formulaire"
+    ],
+    "reponse": [
+      "Regrouper des liens de navigation"
+    ],
+    "explication": "`<nav>` regroupe un ensemble de liens de navigation ; chaque lien est créé par `<a>`."
+  },
+  {
+    "id": 1115,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelles balises sont considérées comme sémantiques pour la structuration de page ?",
+    "options": [
+      "`<header>`",
+      "`<main>`",
+      "`<div>`",
+      "`<footer>`"
+    ],
+    "reponse": [
+      "`<header>`",
+      "`<main>`",
+      "`<footer>`"
+    ],
+    "explication": "Les balises `<header>`, `<main>`, et `<footer>` décrivent la nature de leur contenu, contrairement à `<div>` qui est un conteneur non sémantique."
+  },
+  {
+    "id": 1116,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel est l'attribut `method` par défaut pour un formulaire si aucun n'est spécifié ?",
+    "options": [
+      "`post`",
+      "`get`",
+      "`target`",
+      "Il n’y a pas de valeur par défaut"
+    ],
+    "reponse": [
+      "`get`"
+    ],
+    "explication": "Si l’attribut `method` est omis, le navigateur utilise par défaut la méthode `get`."
+  },
+  {
+    "id": 1117,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Que fait l'attribut `checked` sur un `<input type='checkbox'>` ?",
+    "options": [
+      "Il valide la case",
+      "Il la coche par défaut",
+      "Il la rend obligatoire",
+      "Il change sa couleur"
+    ],
+    "reponse": [
+      "Il la coche par défaut"
+    ],
+    "explication": "`checked` est un attribut booléen qui spécifie qu'une case à cocher ou un bouton radio doit être sélectionné au chargement de la page."
+  },
+  {
+    "id": 1118,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Sur quelles balises l’attribut `src` est-il utilisé ?",
+    "options": [
+      "`<img>`",
+      "`<a>`",
+      "`<script>`",
+      "`<audio>`"
+    ],
+    "reponse": [
+      "`<img>`",
+      "`<script>`",
+      "`<audio>`"
+    ],
+    "explication": "`src` est utilisé pour spécifier la source pour les images, les scripts externes, et les fichiers audio/vidéo. Pour les liens, on utilise `href`."
+  },
+  {
+    "id": 1119,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels types d'input permettent une validation numérique par le navigateur ?",
+    "options": [
+      "`text`",
+      "`number`",
+      "`tel`",
+      "`range`"
+    ],
+    "reponse": [
+      "`number`",
+      "`range`"
+    ],
+    "explication": "Les types `number` et `range` sont spécifiquement conçus pour les valeurs numériques et peuvent être utilisés avec `min` et `max` pour la validation."
+  },
+  {
+    "id": 1120,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Où doit être placée la balise `<caption>` pour être valide ?",
+    "options": [
+      "N'importe où dans le tableau",
+      "A l'intérieur de `<thead>`",
+      "Juste après la balise `<table>` d'ouverture",
+      "Juste avant la balise `<table>` de fermeture"
+    ],
+    "reponse": [
+      "Juste après la balise `<table>` d'ouverture"
+    ],
+    "explication": "La spécification HTML exige que la balise `<caption>` soit le premier enfant direct d'une balise `<table>`."
+  },
+  {
+    "id": 1121,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel événement est le plus approprié pour valider un champ dès que l'utilisateur quitte ce champ ?",
+    "options": [
+      "`oninput`",
+      "`onkeyup`",
+      "`onblur`",
+      "`onclick`"
+    ],
+    "reponse": [
+      "`onblur`"
+    ],
+    "explication": "L'événement `onblur` se déclenche lorsque l'élément perd le focus, ce qui est le moment idéal pour effectuer une validation après la saisie."
+  },
+  {
+    "id": 1122,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Selon le référentiel, quelles balises appartiennent aux formulaires ?",
+    "options": [
+      "`<form>`",
+      "`<input>`",
+      "`<select>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<form>`",
+      "`<input>`",
+      "`<select>`"
+    ],
+    "explication": "Le document liste `<form>`, `<input>`, `<select>`, `<textarea>`, `<fieldset>`, etc. comme des éléments de formulaire. `<div>` est un conteneur générique."
+  },
+  {
+    "id": 1123,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle est la sémantique correcte de la balise `<address>` ?",
+    "options": [
+      "Elle doit contenir l'adresse postale d'une entreprise",
+      "Elle est utilisée pour n'importe quelle adresse physique",
+      "Elle fournit les informations de contact pour l'auteur du document ou de l'article",
+      "C'est un synonyme de `<footer>`"
+    ],
+    "reponse": [
+      "Elle fournit les informations de contact pour l'auteur du document ou de l'article"
+    ],
+    "explication": "Son but n'est pas pour les adresses postales en général, mais spécifiquement pour les informations de contact liées au contenu."
+  },
+  {
+    "id": 1124,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quels attributs empêchent la modification d’un champ `<input>` ?",
+    "options": [
+      "`readonly`",
+      "`disabled`",
+      "`placeholder`",
+      "`required`"
+    ],
+    "reponse": [
+      "`readonly`",
+      "`disabled`"
+    ],
+    "explication": "`readonly` et `disabled` empêchent la modification. `placeholder` affiche une indication et `required` rend la saisie obligatoire."
+  },
+  {
+    "id": 1125,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Que se passe-t-il lorsqu'on clique sur un `<input type='reset'>` dans un formulaire ?",
+    "options": [
+      "Le formulaire est soumis",
+      "La page est rechargée",
+      "Tous les champs du formulaire sont réinitialisés à leur valeur initiale",
+      "Rien ne se passe"
+    ],
+    "reponse": [
+      "Tous les champs du formulaire sont réinitialisés à leur valeur initiale"
+    ],
+    "explication": "Un bouton de type `reset` a pour fonction native de réinitialiser le formulaire, sans soumettre de données."
+  },
+  {
+    "id": 1126,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Un attribut `id` peut-il contenir des espaces ?",
+    "options": [
+      "Oui, sans problème",
+      "Oui, mais ce n'est pas recommandé",
+      "Non, un id ne doit pas contenir d'espaces",
+      "Seulement si l'id est entre guillemets"
+    ],
+    "reponse": [
+      "Non, un id ne doit pas contenir d'espaces"
+    ],
+    "explication": "Les spécifications HTML indiquent que la valeur d'un ID ne doit pas contenir d'espaces. Utilisez des tirets (-) ou des underscores (_) à la place."
+  },
+  {
+    "id": 1127,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quels sont les rôles de la balise `<head>` ?",
+    "options": [
+      "Contenir la balise `<title>`",
+      "Lier une feuille CSS externe avec `<link>`",
+      "Afficher directement le logo du site",
+      "Contenir une balise `<meta charset>`"
+    ],
+    "reponse": [
+      "Contenir la balise `<title>`",
+      "Lier une feuille CSS externe avec `<link>`",
+      "Contenir une balise `<meta charset>`"
+    ],
+    "explication": "Le `<head>` contient notamment `<title>`, des balises `<meta>` et des liens vers des ressources comme une feuille CSS ; il n’affiche pas directement le contenu principal."
+  },
+  {
+    "id": 1128,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<p>Le titre <cite>Mon livre</cite> est cité.</p>`, quel est le rôle de `<cite>` ?",
+    "options": [
+      "Créer un lien",
+      "Indiquer le titre d’une œuvre",
+      "Surligner le texte",
+      "Créer un paragraphe"
+    ],
+    "reponse": [
+      "Indiquer le titre d’une œuvre"
+    ],
+    "explication": "`<cite>` indique le titre d’une œuvre, ici « Mon livre », à l’intérieur du paragraphe."
+  },
+  {
+    "id": 1129,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Que se passe-t-il si vous avez deux éléments avec le même `id` ?",
+    "options": [
+      "La page ne s'affichera pas",
+      "Seul le premier élément pourra être stylé par le CSS",
+      "Le document sera invalide et `getElementById` ne retournera qu’un des éléments",
+      "Cela n'a aucun impact"
+    ],
+    "reponse": [
+      "Le document sera invalide et `getElementById` ne retournera qu’un des éléments"
+    ],
+    "explication": "Un `id` doit être unique. En cas de doublon, le document est invalide et une recherche par identifiant ne retourne qu’un élément, ce qui peut provoquer des erreurs."
+  },
+  {
+    "id": 1130,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Un lien doit s’afficher dans un `<iframe name='cadre'>`. Quelle valeur faut-il donner à son attribut `target` ?",
+    "options": [
+      "`_blank`",
+      "`cadre`",
+      "`iframe`",
+      "`src`"
+    ],
+    "reponse": [
+      "`cadre`"
+    ],
+    "explication": "La valeur de `target` doit correspondre au nom donné à l’`<iframe>` par son attribut `name`."
+  },
+  {
+    "id": 1131,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "À quoi sert l'attribut `name` sur un `<input>` ?",
+    "options": [
+      "Il sert d'identifiant unique comme 'id'",
+      "Il est affiché à côté du champ",
+      "Il sert de clé pour la valeur du champ lors de la soumission du formulaire",
+      "Il définit le nom de la variable JavaScript"
+    ],
+    "reponse": [
+      "Il sert de clé pour la valeur du champ lors de la soumission du formulaire"
+    ],
+    "explication": "Lorsqu'un formulaire est soumis, les données sont envoyées sous forme de paires clé/valeur, où la clé est l'attribut `name`."
+  },
+  {
+    "id": 1132,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles balises regroupent un contenu en lui donnant un rôle précis ?",
+    "options": [
+      "`<fieldset>`",
+      "`<figure>`",
+      "`<div>`",
+      "`<table>`"
+    ],
+    "reponse": [
+      "`<fieldset>`",
+      "`<figure>`",
+      "`<table>`"
+    ],
+    "explication": "`<fieldset>` regroupe des champs, `<figure>` un média et sa légende, `<table>` des données tabulaires. `<div>` regroupe mais sans sémantique."
+  },
+  {
+    "id": 1133,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Lequel de ces événements est le plus adapté pour créer une barre de recherche avec des résultats instantanés ?",
+    "options": [
+      "`onchange`",
+      "`onblur`",
+      "`onclick`",
+      "`oninput`"
+    ],
+    "reponse": [
+      "`oninput`"
+    ],
+    "explication": "`oninput` se déclenche à chaque frappe, ce qui permet de mettre à jour les résultats de recherche en temps réel."
+  },
+  {
+    "id": 1134,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelles balises sont des éléments vides, sans contenu ni balise de fermeture ?",
+    "options": [
+      "`<img>`",
+      "`<br>`",
+      "`<hr>`",
+      "`<p>`"
+    ],
+    "reponse": [
+      "`<img>`",
+      "`<br>`",
+      "`<hr>`"
+    ],
+    "explication": "`<img>`, `<br>` et `<hr>` sont des éléments vides. `<p>` contient du texte et n’est pas un élément vide."
+  },
+  {
+    "id": 1135,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle balise est la plus sémantique pour une liste d'étapes à suivre dans un tutoriel ?",
+    "options": [
+      "`<ul>`",
+      "`<nav>`",
+      "`<ol>`",
+      "`<section>`"
+    ],
+    "reponse": [
+      "`<ol>`"
+    ],
+    "explication": "Comme les étapes ont un ordre précis, une liste ordonnée (`<ol>`) est le choix le plus sémantique."
+  },
+  {
+    "id": 1136,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelles sont les affirmations correctes sur les attributs `cols` et `rows` de `<textarea>` ?",
+    "options": [
+      "Ils définissent la taille en pixels",
+      "`cols` donne une largeur approximative en caractères",
+      "`rows` donne le nombre de lignes visibles",
+      "Ils sont obligatoires"
+    ],
+    "reponse": [
+      "`cols` donne une largeur approximative en caractères",
+      "`rows` donne le nombre de lignes visibles"
+    ],
+    "explication": "Pour `<textarea>`, `cols` concerne la largeur visible et `rows` le nombre de lignes visibles."
+  },
+  {
+    "id": 1137,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<tr><th>Nom</th><td>Ali</td></tr>`, quel est le rôle de `<th>` ?",
+    "options": [
+      "Définir la ligne",
+      "Définir une cellule d’en-tête",
+      "Définir une cellule de données",
+      "Définir la légende du tableau"
+    ],
+    "reponse": [
+      "Définir une cellule d’en-tête"
+    ],
+    "explication": "`<th>` définit une cellule d’en-tête, alors que `<td>` définit une cellule de données."
+  },
+  {
+    "id": 1138,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Un lien `<a>` peut-il pointer vers une section de la même page ?",
+    "options": [
+      "Non, seulement vers d'autres pages",
+      "Oui, en utilisant l'id de la section dans l'attribut href (par exemple : `#section1`)",
+      "Oui, en utilisant l'attribut 'target'",
+      "Non, il faut utiliser JavaScript"
+    ],
+    "reponse": [
+      "Oui, en utilisant l'id de la section dans l'attribut href (par exemple : `#section1`)"
+    ],
+    "explication": "C'est le principe des ancres de lien. Un href commençant par `#` pointe vers l'élément ayant l'ID correspondant dans la page courante."
+  },
+  {
+    "id": 1139,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelles balises sont spécifiquement conçues pour améliorer la sémantique et la structure d'un document ?",
+    "options": [
+      "`<main>`",
+      "`<span>`",
+      "`<article>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<main>`",
+      "`<article>`"
+    ],
+    "explication": "`<main>` et `<article>` donnent un sens structurel fort à leur contenu. `<span>` et `<div>` sont des conteneurs génériques et non sémantiques."
+  },
+  {
+    "id": 1140,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quand est-il plus approprié d'utiliser `<section>` plutôt que `<article>` ?",
+    "options": [
+      "Jamais, ils sont interchangeables",
+      "Quand le contenu est autonome et distribuable",
+      "Quand on regroupe des contenus liés thématiquement qui ne sont pas forcément autonomes",
+      "Quand on veut créer une barre latérale"
+    ],
+    "reponse": [
+      "Quand on regroupe des contenus liés thématiquement qui ne sont pas forcément autonomes"
+    ],
+    "explication": "`<section>` sert à regrouper. Par exemple, une page d'accueil peut avoir des sections 'Introduction', 'Produits', 'Témoignages'. `<article>` est pour un contenu qui a du sens tout seul."
+  },
+  {
+    "id": 1141,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Sur quelle balise déclare-t-on normalement l'événement `onsubmit` ?",
+    "options": [
+      "Sur le bouton `<input type='submit'>`",
+      "Sur la balise `<body>`",
+      "Sur la balise `<form>`",
+      "Sur chaque champ du formulaire"
+    ],
+    "reponse": [
+      "Sur la balise `<form>`"
+    ],
+    "explication": "L'événement `onsubmit` est lié à la soumission du formulaire dans son ensemble, il doit donc être déclaré sur la balise `<form>` elle-même."
+  },
+  {
+    "id": 1142,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quelle est la principale utilité de l'attribut `lang` sur la balise `<html>` ?",
+    "options": [
+      "Traduire automatiquement la page",
+      "Changer le format des dates",
+      "Aider les lecteurs d'écran et les moteurs de recherche à interpréter la langue de la page",
+      "Charger la bonne version du navigateur"
+    ],
+    "reponse": [
+      "Aider les lecteurs d'écran et les moteurs de recherche à interpréter la langue de la page"
+    ],
+    "explication": "Déclarer la langue aide notamment les lecteurs d’écran et les outils d’interprétation du document."
+  },
+  {
+    "id": 1143,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel code place correctement le titre d’une œuvre dans un paragraphe ?",
+    "options": [
+      "`<p><cite>Mon livre</cite></p>`",
+      "`<cite><p>Mon livre</p></cite>`",
+      "`<p><mark>Mon livre</mark></p>`",
+      "`<article>Mon livre</article>`"
+    ],
+    "reponse": [
+      "`<p><cite>Mon livre</cite></p>`"
+    ],
+    "explication": "Le paragraphe contient le texte et `<cite>` y indique le titre de l’œuvre."
+  },
+  {
+    "id": 1144,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel est le comportement d'un `<input type='button'>` ?",
+    "options": [
+      "Il soumet le formulaire",
+      "Il réinitialise le formulaire",
+      "Il ne fait rien par défaut, il attend un événement JavaScript (onclick)",
+      "Il valide les champs"
+    ],
+    "reponse": [
+      "Il ne fait rien par défaut, il attend un événement JavaScript (onclick)"
+    ],
+    "explication": "Contrairement à `submit` ou `reset`, le type `button` est un bouton générique dont l'action doit être définie par un script."
+  },
+  {
+    "id": 1145,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Un même nom de `class` peut-il être utilisé sur plusieurs éléments ?",
+    "options": [
+      "Non, comme un id, il doit être unique",
+      "Oui, c'est son utilité principale",
+      "Oui, mais seulement sur des balises de même type",
+      "Non, sauf si on utilise du JavaScript"
+    ],
+    "reponse": [
+      "Oui, c'est son utilité principale"
+    ],
+    "explication": "Le but d'une classe est de pouvoir appliquer le même style ou comportement à un groupe d'éléments, elle est donc réutilisable."
+  },
+  {
+    "id": 1146,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<a href='...'><span>Texte</span></a>`, sur quel élément l'utilisateur peut-il cliquer ?",
+    "options": [
+      "Seulement la partie du lien située hors du `<span>`",
+      "Tout le contenu du lien, y compris le `<span>`",
+      "Aucune partie, le lien est invalide",
+      "Seulement si le `<span>` possède un `id`"
+    ],
+    "reponse": [
+      "Tout le contenu du lien, y compris le `<span>`"
+    ],
+    "explication": "Tout le contenu d'une balise `<a>` devient un lien cliquable, y compris les balises imbriquées comme `<span>`."
+  },
+  {
+    "id": 1147,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quels attributs sont communs aux balises `<audio>` et `<video>` ?",
+    "options": [
+      "`src`",
+      "`controls`",
+      "`alt`",
+      "`href`"
+    ],
+    "reponse": [
+      "`src`",
+      "`controls`"
+    ],
+    "explication": "Les deux balises média utilisent `src` pour la source et `controls` pour afficher l'interface. `alt` est pour les images et `href` pour les liens."
+  },
+  {
+    "id": 1148,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel est le but de la balise `<style>` dans le `<head>` ?",
+    "options": [
+      "Lier une feuille de style externe",
+      "Définir des règles CSS directement dans le document HTML",
+      "Appliquer un style à la balise `<head>` uniquement",
+      "Importer une police de caractères"
+    ],
+    "reponse": [
+      "Définir des règles CSS directement dans le document HTML"
+    ],
+    "explication": "La balise `<style>` permet d'écrire du CSS interne, c'est-à-dire directement dans le fichier HTML, pour styliser la page."
+  },
+  {
+    "id": 1149,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Comment s'assurer qu'une seule case radio peut être sélectionnée dans un groupe ?",
+    "options": [
+      "En leur donnant le même id",
+      "En les plaçant dans le même `<fieldset>`",
+      "En leur donnant la même classe",
+      "En leur donnant le même attribut name"
+    ],
+    "reponse": [
+      "En leur donnant le même attribut name"
+    ],
+    "explication": "C'est l'attribut `name` partagé qui lie les boutons radio en un groupe fonctionnel."
+  },
+  {
+    "id": 1150,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles écritures de l’attribut `style` sont syntaxiquement correctes ?",
+    "options": [
+      "`<p style='color: blue;'>Texte</p>`",
+      "`<div style='background-color: yellow;'>Bloc</div>`",
+      "`<style='color: blue;'>Texte</style>`",
+      "`<span style='font-weight: bold;'>Texte</span>`"
+    ],
+    "reponse": [
+      "`<p style='color: blue;'>Texte</p>`",
+      "`<div style='background-color: yellow;'>Bloc</div>`",
+      "`<span style='font-weight: bold;'>Texte</span>`"
+    ],
+    "explication": "`style` est un attribut placé dans la balise ouvrante de l’élément à mettre en forme."
+  },
+  {
+    "id": 1151,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez le code pour lier une feuille de style externe nommée 'main.css' : `<... rel='stylesheet' href='main.css'>`",
+    "options": [],
+    "reponse": [
+      "link"
+    ],
+    "explication": "La balise `<link>` est utilisée dans le `<head>` pour lier des ressources externes, notamment les feuilles de style CSS."
+  },
+  {
+    "id": 1152,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel attribut faut-il ajouter à un `<input>` pour qu'il soit obligatoire de le remplir avant de soumettre le formulaire ?",
+    "options": [],
+    "reponse": [
+      "required"
+    ],
+    "explication": "L'attribut booléen `required` active la validation native du navigateur pour s'assurer que le champ n'est pas vide."
+  },
+  {
+    "id": 1153,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Pour créer un lien qui ouvre `page.html` dans un nouvel onglet, complétez l'attribut manquant : `<a href='page.html'...='_blank'>`",
+    "options": [],
+    "reponse": [
+      "target"
+    ],
+    "explication": "L'attribut `target` avec la valeur `_blank` spécifie que le lien doit s'ouvrir dans un nouveau contexte de navigation."
+  },
+  {
+    "id": 1154,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez le code pour afficher une image `logo.png` avec un texte alternatif 'Logo' : `<img...='logo.png' alt='Logo'>`",
+    "options": [],
+    "reponse": [
+      "src"
+    ],
+    "explication": "L'attribut `src` est obligatoire et doit contenir le chemin d'accès à la ressource image."
+  },
+  {
+    "id": 1155,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Pour créer une liste de suggestions pour un champ de saisie, l'attribut `list` de l'`<input>` doit correspondre à l'`...` de la balise `<datalist>`.",
+    "options": [],
+    "reponse": [
+      "id"
+    ],
+    "explication": "La liaison entre un champ de saisie et sa liste de données se fait en faisant correspondre l'attribut `list` de l'input à l'attribut `id` de la datalist."
+  },
+  {
+    "id": 1156,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel événement se déclenche quand un formulaire est soumis ?",
+    "options": [],
+    "reponse": [
+      "onsubmit",
+      "submit"
+    ],
+    "explication": "L'événement `onsubmit` est déclenché sur la balise `<form>` et peut être utilisé pour valider les données avec JavaScript avant l'envoi."
+  },
+  {
+    "id": 1157,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans le code `<ul> <li>A</li> <li>B</li> </ul>`, si on remplace `<ul>` par `<ol type='A' start='3'>`, quel sera le premier élément affiché ?",
+    "options": [
+      "A. A",
+      "1. C",
+      "C. A",
+      "3. A"
+    ],
+    "reponse": [
+      "C. A"
+    ],
+    "explication": "`type='A'` définit une numérotation alphabétique majuscule. `start='3'` indique de commencer par la 3ème lettre de l'alphabet, qui est C."
+  },
+  {
+    "id": 1158,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Considérant ce code : \n```\n<form action='traitement.php' method='get' target='_blank'>\n <input type='text' name='user'>\n <input type='submit' value='Envoyer'>\n</form>\n```\nQuelles affirmations sont vraies concernant ce formulaire ?",
+    "options": [
+      "Les données seront envoyées via l’URL du navigateur",
+      "Les données seront envoyées dans le corps de la requête HTTP",
+      "Le résultat s’affichera dans un nouvel onglet",
+      "L’attribut `action` est obligatoire pour qu’un formulaire fonctionne"
+    ],
+    "reponse": [
+      "Les données seront envoyées via l’URL du navigateur",
+      "Le résultat s’affichera dans un nouvel onglet"
+    ],
+    "explication": "Avec `method='get'`, les données du formulaire sont transmises dans l’URL. L’attribut `target='_blank'` indique que le résultat sera affiché dans un nouvel onglet. L’attribut `action` n’est pas obligatoire (si omis, la requête est envoyée vers la même page)."
+  },
+  {
+    "id": 1159,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelle balise doit-on utiliser pour fournir plusieurs formats (`.mp4`, `.webm`) pour une balise `<video>` afin d'assurer une compatibilité maximale ?",
+    "options": [],
+    "reponse": [
+      "source",
+      "<source>"
+    ],
+    "explication": "La balise `<source>` est imbriquée dans `<video>` ou `<audio>` et permet au navigateur de choisir le premier format qu'il peut lire."
+  },
+  {
+    "id": 1160,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel attribut faut-il ajouter à une balise `<input type='radio'>` pour qu'elle soit présélectionnée ?",
+    "options": [],
+    "reponse": [
+      "checked"
+    ],
+    "explication": "L'attribut booléen `checked` indique au navigateur que ce bouton radio (ou cette case à cocher) doit être sélectionné par défaut."
+  },
+  {
+    "id": 1161,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Lequel de ces codes est sémantiquement le plus correct pour un titre principal de page ?",
+    "options": [
+      "`<div class='titre'>Mon Site</div>`",
+      "`<p style='font-size:32px; font-weight:bold;'>Mon Site</p>`",
+      "`<h1>Mon Site</h1>`",
+      "`<header>Mon Site</header>`"
+    ],
+    "reponse": [
+      "`<h1>Mon Site</h1>`"
+    ],
+    "explication": "`<h1>` est la balise sémantique spécifiquement conçue pour le titre le plus important de la page. Les autres options sont soit non sémantiques, soit incorrectes."
+  },
+  {
+    "id": 1162,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Pour un champ de saisie numérique qui doit accepter des valeurs entre 10 et 50, quels attributs sont les plus appropriés ?",
+    "options": [
+      "`min='10'` et `max='50'`",
+      "`range='10-50'`",
+      "`placeholder='10 à 50'`",
+      "`value='10-50'`"
+    ],
+    "reponse": [
+      "`min='10'` et `max='50'`"
+    ],
+    "explication": "Pour les `<input type='number'>` ou `<input type='range'>`, les attributs `min` et `max` sont la méthode standard pour définir une plage de valeurs valides."
+  },
+  {
+    "id": 1163,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Pour empêcher un utilisateur de modifier un champ `<textarea>` tout en s'assurant que sa valeur est envoyée avec le formulaire, quel attribut utiliser ?",
+    "options": [],
+    "reponse": [
+      "readonly"
+    ],
+    "explication": "L'attribut `readonly` empêche l'édition mais inclut la valeur lors de la soumission, contrairement à `disabled`."
+  },
+  {
+    "id": 1164,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelle est la meilleure façon de structurer un en-tête de site contenant un logo, un titre et un menu de navigation ?",
+    "options": [
+      "`<div> <img> <h1> <ul>...</ul> </div>`",
+      "`<header> <img> <h1> <nav>...</nav> </header>`",
+      "`<h1> <img> <nav>...</nav> </h1>`",
+      "Uniquement une balise `<nav>`"
+    ],
+    "reponse": [
+      "`<header> <img> <h1> <nav>...</nav> </header>`"
+    ],
+    "explication": "Cette structure est sémantiquement riche : `<header>` pour le bloc d'en-tête, et `<nav>` spécifiquement pour le groupe de liens de navigation."
+  },
+  {
+    "id": 1165,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles affirmations sur `<meta charset='UTF-8'>` sont correctes ?",
+    "options": [
+      "Elle déclare l’encodage des caractères",
+      "Elle se place dans `<head>`",
+      "Elle se place dans `<body>`",
+      "Elle définit le titre affiché dans l’onglet"
+    ],
+    "reponse": [
+      "Elle déclare l’encodage des caractères",
+      "Elle se place dans `<head>`"
+    ],
+    "explication": "`charset` déclare l’encodage du document ; la balise `<meta>` appartient à l’en-tête `<head>`."
+  },
+  {
+    "id": 1166,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez la balise `<input>` pour créer un curseur  : `<input type='...'>`",
+    "options": [],
+    "reponse": [
+      "range"
+    ],
+    "explication": "Le type `range` est spécifiquement conçu pour créer un contrôle de saisie de type curseur."
+  },
+  {
+    "id": 1167,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel attribut doit être ajouté à la balise `<form>` pour spécifier où les données sont envoyées ? `...='script.php'`",
+    "options": [],
+    "reponse": [
+      "action"
+    ],
+    "explication": "L'attribut `action` contient l'URL du script côté serveur qui traitera les données du formulaire."
+  },
+  {
+    "id": 1168,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Observez le formulaire suivant :\n```\n<form action='traitement.php' method='post'>\n <label>Nom <input type='text' name='nom' required></label>\n <input type='submit' value='Envoyer'>\n</form>\n```\nQuelles affirmations sont correctes ?",
+    "options": [
+      "Les données sont envoyées vers `traitement.php`",
+      "La méthode utilisée est `post`",
+      "Le champ du nom peut rester vide",
+      "Le bouton envoie le formulaire"
+    ],
+    "reponse": [
+      "Les données sont envoyées vers `traitement.php`",
+      "La méthode utilisée est `post`",
+      "Le bouton envoie le formulaire"
+    ],
+    "explication": "`action` donne la destination, `method='post'` la méthode d’envoi et `required` rend le champ du nom obligatoire."
+  },
+  {
+    "id": 1169,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Complétez le code suivant pour définir une légende (titre) de tableau :\n```\n<table>\n ____Titre du tableau</caption>\n <tr>\n  <td>Cellule 1</td>\n  <td>Cellule 2</td>\n </tr>\n</table>\n```",
+    "options": [],
+    "reponse": [
+      "<caption>",
+      "caption"
+    ],
+    "explication": "La balise `<caption>` permet d’ajouter une légende ou un titre à un tableau et doit être placée immédiatement après l’ouverture de la balise `<table>`."
+  },
+  {
+    "id": 1170,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel attribut faut-il ajouter à un `<iframe>` pour lui donner un nom, permettant de le cibler avec l'attribut `target` d'un lien ?",
+    "options": [],
+    "reponse": [
+      "name"
+    ],
+    "explication": "L'attribut `name` de l'iframe permet de le désigner comme cible pour l'affichage du résultat d'un formulaire ou d'un lien."
+  },
+  {
+    "id": 1171,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Pour une liste ordonnée qui doit commencer à 'c.', quelle balise faut-il utiliser ? `<... type='a' start='3'>`",
+    "options": [],
+    "reponse": [
+      "ol"
+    ],
+    "explication": "La balise `<ol>` avec `type='a'` pour les lettres minuscules et `start='3'` pour commencer à la troisième lettre."
+  },
+  {
+    "id": 1172,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans le code `<details open><summary>Plus</summary><p>Texte</p></details>`, quel est l’effet de `open` ?",
+    "options": [
+      "Le contenu de `<details>` est visible dès l’affichage",
+      "Le lien s’ouvre dans un nouvel onglet",
+      "Le paragraphe est masqué définitivement",
+      "Le résumé devient un titre de page"
+    ],
+    "reponse": [
+      "Le contenu de `<details>` est visible dès l’affichage"
+    ],
+    "explication": "L’attribut `open` indique que le contenu de `<details>` est affiché sans attendre un clic sur `<summary>`."
+  },
+  {
+    "id": 1173,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans le code `<video>` ci-dessous, quel fichier sera lu par un navigateur qui supporte les deux formats ?\n```\n<video>\n <source src='v.webm'>\n <source src='v.mp4'>\n</video>\n```",
+    "options": [
+      "`v.webm`",
+      "`v.mp4`",
+      "Les deux en même temps",
+      "Aucun, le code est invalide"
+    ],
+    "reponse": [
+      "`v.webm`"
+    ],
+    "explication": "Le navigateur analyse les balises `<source>` dans l'ordre et utilise la première ressource qu'il est capable de lire."
+  },
+  {
+    "id": 1174,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez le code suivant pour rendre le champ obligatoire à la soumission du formulaire :\n```\n<form>\n <input type='email' ____>\n <input type='submit' value='Envoyer'>\n</form>\n```",
+    "options": [],
+    "reponse": [
+      "required",
+      "required=\"\"",
+      "required=\"required\"",
+      "required=''",
+      "required='required'"
+    ],
+    "explication": "L’attribut `required` force la saisie d’une valeur avant la soumission du formulaire. S’il est absent, le champ peut être laissé vide."
+  },
+  {
+    "id": 1175,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles balises donnent un rôle sémantique à une partie du document ?",
+    "options": [
+      "`<article>`",
+      "`<aside>`",
+      "`<nav>`",
+      "`<div>`"
+    ],
+    "reponse": [
+      "`<article>`",
+      "`<aside>`",
+      "`<nav>`"
+    ],
+    "explication": "`<article>`, `<aside>` et `<nav>` décrivent le rôle de leur contenu ; `<div>` est un conteneur générique."
+  },
+  {
+    "id": 1176,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Complétez le code pour empêcher la modification du champ texte par l’utilisateur :\n```\n<input type='text' value='Non modifiable' ____>\n```",
+    "options": [],
+    "reponse": [
+      "readonly",
+      "readonly=\"\"",
+      "readonly=\"readonly\"",
+      "readonly=''",
+      "readonly='readonly'"
+    ],
+    "explication": "L’attribut `readonly` permet d’afficher une valeur dans un champ de saisie sans que l’utilisateur puisse la modifier. Contrairement à `disabled`, la valeur est envoyée lors de la soumission du formulaire."
+  },
+  {
+    "id": 1177,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans un formulaire, deux champs `<input type='radio' name='choix'>` et une case `<input type='checkbox' name='option' checked>` sont présents. Quelles affirmations sont correctes ?",
+    "options": [
+      "Un seul bouton radio du groupe peut être sélectionné",
+      "La case à cocher est cochée au départ",
+      "Les deux boutons radio peuvent être sélectionnés ensemble",
+      "La case à cocher devient obligatoire grâce à `checked`"
+    ],
+    "reponse": [
+      "Un seul bouton radio du groupe peut être sélectionné",
+      "La case à cocher est cochée au départ"
+    ],
+    "explication": "Le même `name` regroupe les boutons radio ; `checked` présélectionne la case à cocher sans la rendre obligatoire."
+  },
+  {
+    "id": 1178,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez le code pour afficher une indication dans un champ vide : `<input type='text'...='Votre nom'>`",
+    "options": [],
+    "reponse": [
+      "placeholder"
+    ],
+    "explication": "L'attribut `placeholder` affiche une indication textuelle dans le champ, qui disparaît lorsque l'utilisateur commence à taper."
+  },
+  {
+    "id": 1179,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel attribut de la balise `<form>` définit la méthode HTTP à utiliser pour envoyer les données ?",
+    "options": [],
+    "reponse": [
+      "method"
+    ],
+    "explication": "L'attribut `method` peut être `get` (par défaut) ou `post`."
+  },
+  {
+    "id": 1180,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel est le rôle de `src` dans `<script src='controle.js'></script>` ?",
+    "options": [
+      "Indiquer le fichier JavaScript externe à charger",
+      "Définir le titre du script",
+      "Lier une feuille de style",
+      "Créer un lien hypertexte"
+    ],
+    "reponse": [
+      "Indiquer le fichier JavaScript externe à charger"
+    ],
+    "explication": "Dans `<script>`, `src` indique le fichier JavaScript externe ; `type` peut préciser le type du script."
+  },
+  {
+    "id": 1181,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel enchaînement de titres respecte le mieux la hiérarchie d’un document ?",
+    "options": [
+      "`<h1>Titre</h1><h2>Partie</h2><h3>Détail</h3>`",
+      "`<h3>Titre</h3><h1>Partie</h1><h2>Détail</h2>`",
+      "`<h1>Titre</h1><h4>Partie</h4><h2>Détail</h2>`",
+      "`<h2>Titre</h2><h2>Partie</h2><h1>Détail</h1>`"
+    ],
+    "reponse": [
+      "`<h1>Titre</h1><h2>Partie</h2><h3>Détail</h3>`"
+    ],
+    "explication": "Les niveaux de titre doivent progresser de façon logique, du titre principal vers les sous-titres."
+  },
+  {
+    "id": 1182,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez le code pour créer une zone de texte de 5 lignes et 30 colonnes : `<textarea...='5' cols='30'></textarea>`",
+    "options": [],
+    "reponse": [
+      "rows"
+    ],
+    "explication": "L'attribut `rows` définit la hauteur visible de la zone de texte en nombre de lignes de texte."
+  },
+  {
+    "id": 1183,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel événement est déclenché lorsqu'un champ de saisie obtient le focus (devient actif) ?",
+    "options": [],
+    "reponse": [
+      "onfocus",
+      "focus"
+    ],
+    "explication": "L'événement `onfocus` est le contraire de `onblur` et se produit lorsqu'un utilisateur clique sur un champ ou y navigue avec le clavier."
+  },
+  {
+    "id": 1184,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelle est la différence entre `<input type='submit'>` et `<input type='button'>` dans un formulaire ?",
+    "options": [
+      "Aucune, ils soumettent tous les deux le formulaire",
+      "`button` est stylisable, `submit` non",
+      "`submit` envoie le formulaire, `button` ne fait rien sans JavaScript",
+      "`submit` est une balise block, `button` est inline"
+    ],
+    "reponse": [
+      "`submit` envoie le formulaire, `button` ne fait rien sans JavaScript"
+    ],
+    "explication": "Le type `submit` a un comportement natif de soumission, tandis que `button` est un bouton générique qui nécessite un script pour effectuer une action."
+  },
+  {
+    "id": 1185,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelles affirmations sur la balise `<br>` sont vraies ?",
+    "options": [
+      "C’est un élément vide",
+      "Il insère un saut de ligne",
+      "Il remplace un paragraphe",
+      "Il crée un élément de liste"
+    ],
+    "reponse": [
+      "C’est un élément vide",
+      "Il insère un saut de ligne"
+    ],
+    "explication": "`<br>` insère un saut de ligne dans un bloc de texte ; il ne remplace pas `<p>` pour créer un paragraphe."
+  },
+  {
+    "id": 1186,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Complétez le code pour lier le champ de saisie à la liste de suggestions.\n```\n<label>Choisissez : <input...='navigateurs'></label>\n<datalist id='navigateurs'>\n <option>Chrome</option>\n <option>Firefox</option>\n</datalist>\n```",
+    "options": [],
+    "reponse": [
+      "list"
+    ],
+    "explication": "L'attribut `list` de l'élément `<input>` doit correspondre à l'`id` de l'élément `<datalist>` pour créer un champ de saisie avec des suggestions prédéfinies."
+  },
+  {
+    "id": 1187,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Lequel de ces éléments ne doit pas être un enfant direct de `<body>` ?",
+    "options": [
+      "`<p>`",
+      "`<div>`",
+      "`<li>`",
+      "`<h1>`"
+    ],
+    "reponse": [
+      "`<li>`"
+    ],
+    "explication": "Un élément de liste `<li>` n'a de sens sémantique qu'à l'intérieur d'un conteneur de liste `<ul>` ou `<ol>`."
+  },
+  {
+    "id": 1188,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel est le nom de la balise utilisée pour spécifier des options pour une `<datalist>` ?",
+    "options": [],
+    "reponse": [
+      "option",
+      "<option>"
+    ],
+    "explication": "La balise `<option>` est réutilisée à l'intérieur de `<datalist>` pour définir chaque suggestion."
+  },
+  {
+    "id": 1189,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Observez ce code HTML. Quelles affirmations sur sa structure sont correctes ?\n```\n<table>\n <caption>Titre du Tableau</caption>\n <thead>\n  <tr><th>Titre1</th><th>Titre2</th></tr>\n </thead>\n <tbody>\n  <tr><td>DataA</td><td>DataB</td></tr>\n </tbody>\n</table>\n```",
+    "options": [
+      "`<caption>` est correctement placé.",
+      "`<thead>` contient les cellules d'en-tête `<th>`.",
+      "Il manque la balise `<tfoot>`, le code est donc invalide.",
+      "`<tbody>` doit être placé avant `<thead>`."
+    ],
+    "reponse": [
+      "`<caption>` est correctement placé.",
+      "`<thead>` contient les cellules d'en-tête `<th>`."
+    ],
+    "explication": "La balise `<caption>` doit être le premier enfant d'une `<table>`. Les en-têtes de colonnes (`<th>`) sont groupés dans `<thead>`, et les données du corps (`<td>`) dans `<tbody>`. La balise `<tfoot>` est optionnelle."
+  },
+  {
+    "id": 1190,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans une balise `<meta>`, pour définir la description de la page pour les moteurs de recherche, quelle valeur doit avoir l'attribut `name` ?",
+    "options": [],
+    "reponse": [
+      "description",
+      "'description'",
+      "\"description\""
+    ],
+    "explication": "La syntaxe `<meta name='description' content='...'>` est un standard utilisé par les moteurs de recherche pour générer l'aperçu de la page."
+  },
+  {
+    "id": 1191,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelle balise est la plus appropriée pour encapsuler une section de commentaires d'utilisateurs, chaque commentaire étant un bloc autonome ?",
+    "options": [
+      "`<section> <p>...</p> <p>...</p> </section>`",
+      "`<section> <article>...</article> <article>...</article> </section>`",
+      "`<div> <p>...</p> <p>...</p> </div>`",
+      "`<aside> <p>...</p> </aside>`"
+    ],
+    "reponse": [
+      "`<section> <article>...</article> <article>...</article> </section>`"
+    ],
+    "explication": "`<section>` pour le bloc de commentaires, et chaque commentaire, étant un contenu autonome, est parfaitement représenté par une balise `<article>`."
+  },
+  {
+    "id": 1192,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Complétez le code pour créer le lien suivant : `<... href='page.html'>Page</a>`",
+    "options": [],
+    "reponse": [
+      "a"
+    ],
+    "explication": "La balise `<a>` est la balise d'ancre (anchor) utilisée pour tous les liens hypertextes."
+  },
+  {
+    "id": 1193,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Un curseur `<input type='range' min='0' max='20' value='10' oninput='afficher()'>` est suivi de `<output>10</output>`. Quelles affirmations sont correctes ?",
+    "options": [
+      "La valeur initiale du curseur est 10",
+      "La valeur maximale autorisée est 20",
+      "`oninput` réagit pendant le déplacement du curseur",
+      "`<output>` crée le curseur"
+    ],
+    "reponse": [
+      "La valeur initiale du curseur est 10",
+      "La valeur maximale autorisée est 20",
+      "`oninput` réagit pendant le déplacement du curseur"
+    ],
+    "explication": "`value` donne la valeur initiale, `max` la borne supérieure et `oninput` se déclenche à chaque changement ; `<output>` affiche un résultat."
+  },
+  {
+    "id": 1194,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel attribut booléen permet d'inverser l'ordre de numérotation d'une liste ordonnée ?",
+    "options": [],
+    "reponse": [
+      "reversed"
+    ],
+    "explication": "L'attribut `reversed` sur une balise `<ol>` fera commencer la numérotation par le plus grand nombre et décrémenter."
+  },
+  {
+    "id": 1195,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel code place correctement les éléments d’une liste ?",
+    "options": [
+      "`<ul><li>Premier</li><li>Deuxième</li></ul>`",
+      "`<li><ul>Premier</ul></li>`",
+      "`<ul><p>Premier</p></ul>`",
+      "`<ol><span>Premier</span></ol>`"
+    ],
+    "reponse": [
+      "`<ul><li>Premier</li><li>Deuxième</li></ul>`"
+    ],
+    "explication": "Chaque élément `<li>` doit être placé dans une liste `<ul>` ou `<ol>`."
+  },
+  {
+    "id": 1196,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Complétez la balise pour créer un bouton qui réinitialise le formulaire : `<input type='...'>`",
+    "options": [],
+    "reponse": [
+      "reset"
+    ],
+    "explication": "Le type `reset` crée un bouton qui, lorsqu'il est cliqué, restaure les valeurs par défaut de tous les champs du formulaire."
+  },
+  {
+    "id": 1197,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel code associe correctement un libellé à une case à cocher en imbriquant le champ ?",
+    "options": [
+      "`<label>Accepter <input type='checkbox' name='accord'></label>`",
+      "`<p>Accepter</p><input type='checkbox' name='accord'>`",
+      "`<label>Accepter</label><p><input type='checkbox' name='accord'></p>`",
+      "`Accepter <span><input type='checkbox' name='accord'></span>`"
+    ],
+    "reponse": [
+      "`<label>Accepter <input type='checkbox' name='accord'></label>`"
+    ],
+    "explication": "Lorsque le champ est imbriqué dans `<label>`, le texte du libellé est associé à ce champ."
+  },
+  {
+    "id": 1198,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quel attribut est manquant pour que ce code soit valide ? `<ol...='i'><li>Item</li></ol>`",
+    "options": [],
+    "reponse": [
+      "type"
+    ],
+    "explication": "L'attribut `type` sur une balise `<ol>` permet de changer le style de numérotation (1, a, A, i, I)."
+  },
+  {
+    "id": 1199,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Quelle est la différence fondamentale entre `<section>` et `<div>` ?",
+    "options": [
+      "Il n’y en a aucune",
+      "`<section>` regroupe un contenu thématique, `<div>` est un conteneur générique",
+      "`<div>` est sémantique, `<section>` ne l’est pas",
+      "`<section>` crée une liste, `<div>` crée un tableau"
+    ],
+    "reponse": [
+      "`<section>` regroupe un contenu thématique, `<div>` est un conteneur générique"
+    ],
+    "explication": "`<section>` a une signification structurelle : elle regroupe un contenu thématique. `<div>` n'a aucune signification et est purement un conteneur pour le style ou le script."
+  },
+  {
+    "id": 1200,
+    "type": "zone_saisie",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans le code `<input name='a' value='1' readonly> <input name='b' value='2' disabled>`, quel champ est envoyé avec le formulaire ? Écrivez son nom.",
+    "options": [],
+    "reponse": [
+      "a",
+      "'a'",
+      "\"a\"",
+      "name='a'",
+      "name=\"a\""
+    ],
+    "explication": "La valeur d’un champ `readonly` est envoyée, alors que celle d’un champ `disabled` ne l’est pas."
+  },
+  {
+    "id": 1201,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Observez ce formulaire :\n```\n<form action='inscription.php' method='post'>\n  <label>Nom <input type='text' name='nom' required></label>\n  <input type='submit' value='Valider'>\n</form>\n```\nQuelles affirmations sont correctes ?",
+    "options": [
+      "Les données sont envoyées vers `inscription.php`",
+      "La méthode d’envoi est `post`",
+      "Le nom est facultatif",
+      "Le bouton affiche « Valider »"
+    ],
+    "reponse": [
+      "Les données sont envoyées vers `inscription.php`",
+      "La méthode d’envoi est `post`",
+      "Le bouton affiche « Valider »"
+    ],
+    "explication": "`action` donne la destination, `method` la méthode, `required` rend le nom obligatoire et `value` donne le texte du bouton."
+  },
+  {
+    "id": 1202,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Observez ce tableau :\n```\n<table>\n  <caption>Notes</caption>\n  <thead><tr><th>Nom</th><th>Note</th></tr></thead>\n  <tbody><tr><td>Ali</td><td>15</td></tr></tbody>\n  <tfoot><tr><td>Moyenne</td><td>15</td></tr></tfoot>\n</table>\n```\nQuelles affirmations sont correctes ?",
+    "options": [
+      "`<caption>` donne le titre du tableau",
+      "`<th>` définit des cellules d’en-tête",
+      "`<tbody>` contient la ligne de données",
+      "`<tfoot>` contient l’en-tête des colonnes"
+    ],
+    "reponse": [
+      "`<caption>` donne le titre du tableau",
+      "`<th>` définit des cellules d’en-tête",
+      "`<tbody>` contient la ligne de données"
+    ],
+    "explication": "`<thead>` regroupe l’en-tête, `<tbody>` les données et `<tfoot>` le pied du tableau."
+  },
+  {
+    "id": 1203,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Dans le code `<label>Ville <select><option>Tunis</option><option selected>Sfax</option></select></label>`, quelle ville est affichée au départ ?",
+    "options": [
+      "Tunis",
+      "Sfax",
+      "Aucune ville",
+      "Le libellé « Ville »"
+    ],
+    "reponse": [
+      "Sfax"
+    ],
+    "explication": "L’attribut `selected` présélectionne l’option « Sfax » dans la liste déroulante."
+  },
+  {
+    "id": 1204,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Observez ce code :\n```\n<video controls onplay='demarrer()' onpause='arreter()'>\n  <source src='cours.mp4' type='video/mp4'>\n  <source src='cours.webm' type='video/webm'>\n</video>\n```\nQuelles affirmations sont correctes ?",
+    "options": [
+      "Les contrôles de lecture sont affichés",
+      "Deux formats de vidéo sont proposés",
+      "`onplay` réagit au début de la lecture",
+      "`onpause` crée les contrôles"
+    ],
+    "reponse": [
+      "Les contrôles de lecture sont affichés",
+      "Deux formats de vidéo sont proposés",
+      "`onplay` réagit au début de la lecture"
+    ],
+    "explication": "`controls` affiche l’interface, chaque `<source>` propose un format et `onpause` réagit à la mise en pause."
+  },
+  {
+    "id": 1205,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel est le premier numéro affiché par `<ol reversed start='5'><li>Premier</li><li>Deuxième</li></ol>` ?",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "0"
+    ],
+    "reponse": [
+      "5"
+    ],
+    "explication": "`start='5'` fixe le premier numéro à 5 et `reversed` fait ensuite décroître la numérotation."
+  },
+  {
+    "id": 1206,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Observez ce code :\n```\n<details open>\n  <summary>Informations</summary>\n  <p>Le mot <mark>important</mark> est signalé.</p>\n  <address>Contact : accueil@lycee.tn</address>\n</details>\n```\nQuelles affirmations sont correctes ?",
+    "options": [
+      "Le contenu de `<details>` est visible au départ",
+      "`<summary>` donne le titre cliquable",
+      "`<mark>` signale un texte pertinent",
+      "`<address>` crée un lien"
+    ],
+    "reponse": [
+      "Le contenu de `<details>` est visible au départ",
+      "`<summary>` donne le titre cliquable",
+      "`<mark>` signale un texte pertinent"
+    ],
+    "explication": "`open` affiche le contenu, `<summary>` le résume, `<mark>` met un texte en évidence et `<address>` donne des informations de contact."
+  },
+  {
+    "id": 1207,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Observez cet en-tête :\n```\n<head>\n  <meta charset='UTF-8'>\n  <title>Cours STI</title>\n  <link rel='stylesheet' href='style.css'>\n  <script src='controle.js'></script>\n</head>\n```\nQuelles affirmations sont correctes ?",
+    "options": [
+      "`<title>` définit le titre du document",
+      "`<link>` lie la feuille de style",
+      "`<script>` charge un fichier JavaScript externe",
+      "`<meta>` affiche le titre dans la page"
+    ],
+    "reponse": [
+      "`<title>` définit le titre du document",
+      "`<link>` lie la feuille de style",
+      "`<script>` charge un fichier JavaScript externe"
+    ],
+    "explication": "Chaque balise de `<head>` fournit une information ou une ressource au document sans afficher directement le contenu principal."
+  },
+  {
+    "id": 1208,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Dans un formulaire, on trouve `<input type='checkbox' name='accord' checked required>` et `<input type='text' name='code' value='A1' disabled>`. Quelles affirmations sont correctes ?",
+    "options": [
+      "La case est cochée au départ",
+      "La case doit rester cochée pour valider le formulaire",
+      "Le champ du code peut être modifié",
+      "La valeur du code est envoyée avec le formulaire"
+    ],
+    "reponse": [
+      "La case est cochée au départ",
+      "La case doit rester cochée pour valider le formulaire"
+    ],
+    "explication": "`checked` présélectionne la case, `required` impose son état coché et `disabled` empêche la modification et l’envoi du champ du code."
+  },
+  {
+    "id": 1209,
+    "type": "choix_simple",
+    "theme": "HTML",
+    "niveau": "intermediaire",
+    "question": "Quel code affiche la page `cours.html` dans le cadre nommé `zone` ?",
+    "options": [
+      "`<a href='cours.html' target='zone'>Cours</a>`",
+      "`<a href='zone' target='cours.html'>Cours</a>`",
+      "`<a href='cours.html' target='_blank'>Cours</a>`",
+      "`<a href='zone' target='_blank'>Cours</a>`"
+    ],
+    "reponse": [
+      "`<a href='cours.html' target='zone'>Cours</a>`"
+    ],
+    "explication": "`href` donne la page à ouvrir et `target` désigne le cadre nommé par l’attribut `name` de l’`<iframe>`."
+  },
+  {
+    "id": 1210,
+    "type": "choix_multiple",
+    "theme": "HTML",
+    "niveau": "avance",
+    "question": "Observez ce code : `<input type='range' min='0' max='100' value='40' oninput='maj()'> <output>40</output>`. Quelles affirmations sont correctes ?",
+    "options": [
+      "La valeur initiale est 40",
+      "La valeur maximale est 100",
+      "`oninput` réagit pendant le changement de valeur",
+      "`<output>` fixe la valeur maximale"
+    ],
+    "reponse": [
+      "La valeur initiale est 40",
+      "La valeur maximale est 100",
+      "`oninput` réagit pendant le changement de valeur"
+    ],
+    "explication": "`min` et `max` bornent le curseur, `value` donne sa valeur initiale et `<output>` sert à afficher un résultat."
+  }
+]
