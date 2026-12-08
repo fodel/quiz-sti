@@ -5,18 +5,18 @@ Quiz STI
 
 
 
-Quiz pour la matière STI destiné aux élèves de 3ᵉ et 4ᵉ années Sciences Informatiques (Tunisie). Projet simple en HTML/CSS/JavaScript pour réviser en autonomie : questions, réponses, score et feedback.
+Quiz pour la matière STI (Systèmes et technologies de l’informatique), destiné aux élèves de 4ᵉ année Sciences de l’informatique (SI) en Tunisie. Ce travail fait partie du projet [Cours STI](https://fodel.github.io/cours-sti/).
 
-Licence : GPL-3.0. 
+Licence : GPL-3.0.
 GitHub
 
 ✨ Fonctionnalités
 
 Quiz côté client (aucun backend requis).
 
-Banque de questions chargée depuis le dossier data/.
+Banque de questions JSON chargée depuis le dossier data/ via un serveur local ou GitHub Pages.
 
-Interface légère et responsive.
+Interface simple, responsive et accessible. Coloration du code avec Prism intégré localement.
 
 Calcul de score et récapitulatif de fin.
 
@@ -25,13 +25,17 @@ Images/brand : logo.png (optionnel pour l’en-tête).
 📦 Structure du projet
 quiz-sti/
 ├─ index.html       # Page principale (ouvre le quiz)
+├─ style.css        # Interface responsive et accessible
 ├─ app.js           # Logique du quiz (chargement questions, navigation, score)
-├─ data/            # Jeux de questions (JSON/…)
+├─ robots.txt       # Référencement
+├─ sitemap.xml      # Plan du site
+├─ data/            # Banques de questions JSON
+├─ vendor/prism/    # Coloration syntaxique Prism
 ├─ logo.png         # Logo du projet (facultatif)
 └─ LICENSE          # GPL-3.0
 
 
-Les fichiers visibles dans le dépôt incluent index.html, app.js, data/, logo.png et LICENSE. 
+Les fichiers visibles dans le dépôt incluent index.html, app.js, data/, logo.png et LICENSE.
 GitHub
 
 🚀 Démarrage rapide
@@ -44,9 +48,7 @@ cd quiz-sti
 
 Lancer localement :
 
-Option 1 : double-clique simplement sur index.html (suffit pour la plupart des navigateurs).
-
-Option 2 (recommandée) : servir en local pour éviter des soucis CORS :
+Servir le projet en local :
 
 # Python 3
 python -m http.server 8000
@@ -58,16 +60,16 @@ Place tes fichiers de questions dans data/.
 
 Tu peux organiser par thème, niveau ou chapitre (ex. sti-reseaux.json, algorithmes-4SI.json, etc.).
 
-Assure-toi que app.js charge les bons fichiers (voir variable/fonction de chargement des données).
+Les fichiers JSON sont chargés par app.js ; la page doit donc être ouverte depuis un serveur local ou GitHub Pages.
 
-Consulte les exemples présents dans data/ et adapte le format de manière cohérente. 
+Consulte les exemples présents dans data/ et adapte le format de manière cohérente.
 GitHub
 
 🖥️ Personnalisation
 
 Logo/Titre : remplace logo.png et mets à jour le titre dans index.html.
 
-Styles : ajoute un fichier CSS ou des styles dans index.html.
+Styles : modifie le fichier `style.css`.
 
 Feedback : dans app.js, tu peux activer/désactiver l’affichage des réponses correctes à la fin du quiz.
 
@@ -130,11 +132,11 @@ d’inclure des exemples de questions et un court README de données si tu ajout
 📄 Licence
 
 Ce projet est sous licence GPL-3.0 – voir le fichier LICENSE
-. 
+.
 GitHub
 
 👤 Auteur
 
-Abidi Mohamed Fadhel — mainteneur du projet.
-L’objectif est d’offrir un outil simple et libre pour réviser la matière STI en 3ᵉ/4ᵉ années sciences informatiques en Tunisie. 
+ABIDI Mohamed Fadhel — auteur et mainteneur du projet.
+L’objectif est d’offrir un outil simple et libre pour réviser la matière STI en 4ᵉ année Sciences de l’informatique (SI) en Tunisie.
 GitHub
