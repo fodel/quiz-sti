@@ -1,0 +1,3635 @@
+[
+  {
+    "id": 3001,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quel sélecteur cible TOUS les éléments d'une page HTML ?",
+    "options": [
+      "`<all>`",
+      "`.`",
+      "`*`",
+      "`#`"
+    ],
+    "reponse": [
+      "`*`"
+    ],
+    "explication": "Le sélecteur universel `*` est utilisé pour sélectionner chaque élément sur la page, sans exception."
+  },
+  {
+    "id": 3002,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Comment cible-t-on un élément unique grâce à son attribut `id='titre'` ?",
+    "options": [
+      "`.titre`",
+      "`titre`",
+      "`*titre`",
+      "`#titre`"
+    ],
+    "reponse": [
+      "`#titre`"
+    ],
+    "explication": "En CSS, le préfixe dièse (`#`) est utilisé pour sélectionner un élément par son `id` unique."
+  },
+  {
+    "id": 3003,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Comment cible-t-on tous les éléments ayant la classe `important` ?",
+    "options": [
+      "`#important`",
+      "`*important`",
+      "`.important`",
+      "`important`"
+    ],
+    "reponse": [
+      "`.important`"
+    ],
+    "explication": "En CSS, le préfixe point (`.`) est utilisé pour sélectionner tous les éléments qui partagent le même nom de classe."
+  },
+  {
+    "id": 3004,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est utilisée pour changer la couleur du texte ?",
+    "options": [
+      "`font-color`",
+      "`text-color`",
+      "`color`",
+      "`font-style`"
+    ],
+    "reponse": [
+      "`color`"
+    ],
+    "explication": "La propriété `color` définit la couleur de premier plan du contenu textuel d'un élément."
+  },
+  {
+    "id": 3005,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit la couleur d'arrière-plan d'un élément ?",
+    "options": [
+      "`color`",
+      "`background-color`",
+      "`bg-color`",
+      "`border-color`"
+    ],
+    "reponse": [
+      "`background-color`"
+    ],
+    "explication": "La propriété `background-color` est utilisée pour appliquer une couleur de fond à n'importe quel élément."
+  },
+  {
+    "id": 3006,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet de définir la largeur d'un élément ?",
+    "options": [
+      "`height`",
+      "`size`",
+      "`width`",
+      "`box-width`"
+    ],
+    "reponse": [
+      "`width`"
+    ],
+    "explication": "La propriété `width` contrôle la largeur de la zone de contenu d'un élément."
+  },
+  {
+    "id": 3007,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet de définir la hauteur d'un élément ?",
+    "options": [
+      "`width`",
+      "`size`",
+      "`height`",
+      "`box-height`"
+    ],
+    "reponse": [
+      "`height`"
+    ],
+    "explication": "La propriété `height` contrôle la hauteur de la zone de contenu d'un élément."
+  },
+  {
+    "id": 3008,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est une super-propriété pour définir les marges extérieures d'un élément ?",
+    "options": [
+      "`padding`",
+      "`border`",
+      "`margin`",
+      "`spacing`"
+    ],
+    "reponse": [
+      "`margin`"
+    ],
+    "explication": "La propriété `margin` est utilisée pour créer de l'espace autour d'un élément, à l'extérieur de ses bordures."
+  },
+  {
+    "id": 3009,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est une super-propriété pour définir la marge intérieure d'un élément ?",
+    "options": [
+      "`margin`",
+      "`padding`",
+      "`inner-space`",
+      "`spacing`"
+    ],
+    "reponse": [
+      "`padding`"
+    ],
+    "explication": "La propriété `padding` est utilisée pour créer de l'espace autour du contenu, à l'intérieur des bordures d'un élément."
+  },
+  {
+    "id": 3010,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est utilisée pour spécifier la famille de police (ex: Arial, Times New Roman) ?",
+    "options": [
+      "`font-style`",
+      "`font-weight`",
+      "`text-font`",
+      "`font-family`"
+    ],
+    "reponse": [
+      "`font-family`"
+    ],
+    "explication": "La propriété `font-family` permet de définir une liste de polices par ordre de préférence."
+  },
+  {
+    "id": 3011,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété contrôle la taille du texte ?",
+    "options": [
+      "`text-size`",
+      "`font-size`",
+      "`font-height`",
+      "`size`"
+    ],
+    "reponse": [
+      "`font-size`"
+    ],
+    "explication": "La propriété `font-size` définit la taille de la police, généralement en pixels (`px`) ou en pourcentages (`%`)."
+  },
+  {
+    "id": 3012,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Pour mettre un texte en gras, quelle propriété utilise-t-on avec la valeur `bold` ?",
+    "options": [
+      "`font-style`",
+      "`text-transform`",
+      "`font-weight`",
+      "`bold`"
+    ],
+    "reponse": [
+      "`font-weight`"
+    ],
+    "explication": "La propriété `font-weight` contrôle l'épaisseur du texte. La valeur `bold` le met en gras."
+  },
+  {
+    "id": 3013,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Pour mettre un texte en italique, quelle propriété utilise-t-on avec la valeur `italic` ?",
+    "options": [
+      "`font-style`",
+      "`font-weight`",
+      "`text-align`",
+      "`italic`"
+    ],
+    "reponse": [
+      "`font-style`"
+    ],
+    "explication": "La propriété `font-style` avec la valeur `italic` permet d'afficher le texte en italique."
+  },
+  {
+    "id": 3014,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété contrôle l'alignement horizontal du texte ?",
+    "options": [
+      "`text-align`",
+      "`horizontal-align`",
+      "`align`",
+      "`position`"
+    ],
+    "reponse": [
+      "`text-align`"
+    ],
+    "explication": "La propriété `text-align` est utilisée pour aligner le contenu textuel (`left`, `center`, `right`, `justify`)."
+  },
+  {
+    "id": 3015,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet de créer des coins arrondis pour un élément ?",
+    "options": [
+      "`corner-radius`",
+      "`border-round`",
+      "`border-radius`",
+      "`round-corners`"
+    ],
+    "reponse": [
+      "`border-radius`"
+    ],
+    "explication": "La propriété `border-radius` est utilisée pour arrondir les coins des bordures d'un élément."
+  },
+  {
+    "id": 3016,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est une super-propriété pour définir la couleur, le style et la largeur des bordures ?",
+    "options": [
+      "`border-style`",
+      "`border-color`",
+      "`border`",
+      "`borders`"
+    ],
+    "reponse": [
+      "`border`"
+    ],
+    "explication": "La propriété `border` est une super-propriété qui permet de définir toutes les propriétés de la bordure en une seule ligne."
+  },
+  {
+    "id": 3017,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit le style d'une bordure (par exemple `solid`) ?",
+    "options": [
+      "`border-type`",
+      "`border-look`",
+      "`border-style`",
+      "`border`"
+    ],
+    "reponse": [
+      "`border-style`"
+    ],
+    "explication": "La propriété `border-style` est essentielle pour qu'une bordure soit visible. Sans style, la bordure n'apparaît pas."
+  },
+  {
+    "id": 3018,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit la couleur d'une bordure ?",
+    "options": [
+      "`color`",
+      "`border-color`",
+      "`outline-color`",
+      "`border`"
+    ],
+    "reponse": [
+      "`border-color`"
+    ],
+    "explication": "La propriété `border-color` permet de spécifier la couleur des quatre bordures d'un élément."
+  },
+  {
+    "id": 3019,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit l'épaisseur d'une bordure ?",
+    "options": [
+      "`border-thickness`",
+      "`border-width`",
+      "`width`",
+      "`border`"
+    ],
+    "reponse": [
+      "`border-width`"
+    ],
+    "explication": "La propriété `border-width` contrôle l'épaisseur des bordures, souvent définie en pixels (`px`)."
+  },
+  {
+    "id": 3020,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Comment sélectionner tous les paragraphes (`<p>`) qui ont la classe `article` ?",
+    "options": [
+      "`p .article`",
+      "`p#article`",
+      "`p, .article`",
+      "`p.article`"
+    ],
+    "reponse": [
+      "`p.article`"
+    ],
+    "explication": "La syntaxe `element.class` permet de sélectionner un élément spécifique qui possède une classe donnée, sans espace entre les deux."
+  },
+  {
+    "id": 3021,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Comment cible-t-on un lien `<a>` qui n'a pas encore été visité ?",
+    "options": [
+      "`a:hover`",
+      "`a:visited`",
+      "`a:link`",
+      "`a:active`"
+    ],
+    "reponse": [
+      "`a:link`"
+    ],
+    "explication": "La pseudo-classe `:link` s'applique spécifiquement aux liens hypertextes qui ne figurent pas dans l'historique de navigation de l'utilisateur."
+  },
+  {
+    "id": 3022,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Comment cible-t-on un lien `<a>` qui a déjà été visité ?",
+    "options": [
+      "`a:hover`",
+      "`a:visited`",
+      "`a:link`",
+      "`a:active`"
+    ],
+    "reponse": [
+      "`a:visited`"
+    ],
+    "explication": "La pseudo-classe `:visited` permet de styliser différemment les liens que l'utilisateur a déjà consultés."
+  },
+  {
+    "id": 3023,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle pseudo-classe s'applique lorsqu'un utilisateur passe le curseur de sa souris sur un élément ?",
+    "options": [
+      "`:hover`",
+      "`:visited`",
+      "`:link`",
+      "`:active`"
+    ],
+    "reponse": [
+      "`:hover`"
+    ],
+    "explication": "La pseudo-classe `:hover` est très couramment utilisée pour créer des effets interactifs au survol de la souris."
+  },
+  {
+    "id": 3024,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle pseudo-classe s'applique au moment où un utilisateur clique sur un lien ?",
+    "options": [
+      "`:hover`",
+      "`:visited`",
+      "`:link`",
+      "`:active`"
+    ],
+    "reponse": [
+      "`:active`"
+    ],
+    "explication": "La pseudo-classe `:active` s'applique pendant la courte période entre le moment où l'utilisateur appuie sur le bouton de la souris et le relâchement."
+  },
+  {
+    "id": 3025,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue contrôle le type de puce pour un `<li>` (par exemple `circle`, `square`) ?",
+    "options": [
+      "`list-style`",
+      "`list-style-position`",
+      "`list-style-type`",
+      "`list-style-image`"
+    ],
+    "reponse": [
+      "`list-style-type`"
+    ],
+    "explication": "La propriété `list-style-type` permet de choisir parmi de nombreux types de marqueurs pour les listes."
+  },
+  {
+    "id": 3026,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue permet d'utiliser une image comme puce pour une liste ?",
+    "options": [
+      "`list-style`",
+      "`list-style-image`",
+      "`list-style-type`",
+      "`background-image`"
+    ],
+    "reponse": [
+      "`list-style-image`"
+    ],
+    "explication": "La propriété `list-style-image` remplace le marqueur par défaut par une image, spécifiée via `url()`."
+  },
+  {
+    "id": 3027,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet de mettre un texte entièrement en majuscules avec la valeur `uppercase` ?",
+    "options": [
+      "`text-transform`",
+      "`font-style`",
+      "`text-align`",
+      "`font-weight`"
+    ],
+    "reponse": [
+      "`text-transform`"
+    ],
+    "explication": "La propriété `text-transform: uppercase;` force l'affichage de tout le texte en majuscules."
+  },
+  {
+    "id": 3028,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet de mettre un texte entièrement en minuscules avec la valeur `lowercase` ?",
+    "options": [
+      "`font-style`",
+      "`text-transform`",
+      "`text-align`",
+      "`case`"
+    ],
+    "reponse": [
+      "`text-transform`"
+    ],
+    "explication": "La propriété `text-transform: lowercase;` force l'affichage de tout le texte en minuscules."
+  },
+  {
+    "id": 3029,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété définit le comportement d'affichage d'un élément (`inline`, `block`, etc.) ?",
+    "options": [
+      "`position`",
+      "`float`",
+      "`display`",
+      "`layout`"
+    ],
+    "reponse": [
+      "`display`"
+    ],
+    "explication": "La propriété `display` est fondamentale en CSS. Elle contrôle la manière dont un élément s'affiche et interagit avec les autres."
+  },
+  {
+    "id": 3030,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est utilisée pour faire 'flotter' un élément à gauche ou à droite ?",
+    "options": [
+      "`position`",
+      "`align`",
+      "`float`",
+      "`display`"
+    ],
+    "reponse": [
+      "`float`"
+    ],
+    "explication": "La propriété `float` permet de sortir un élément du flux normal pour le placer sur le côté, le texte environnant s'enroulant autour."
+  },
+  {
+    "id": 3031,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété définit le type de positionnement (`static`, `relative`, `absolute`, etc.) ?",
+    "options": [
+      "`float`",
+      "`position`",
+      "`display`",
+      "`layout`"
+    ],
+    "reponse": [
+      "`position`"
+    ],
+    "explication": "La propriété `position` détermine comment un élément est placé dans le document, souvent avec `top`, `bottom`, `left`, et `right`."
+  },
+  {
+    "id": 3032,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Pour un élément positionné, quelle propriété contrôle sa distance par rapport au haut ?",
+    "options": [
+      "`top`",
+      "`bottom`",
+      "`left`",
+      "`right`"
+    ],
+    "reponse": [
+      "`top`"
+    ],
+    "explication": "La propriété `top` ne fonctionne que sur les éléments dont la `position` n'est pas `static`."
+  },
+  {
+    "id": 3033,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété contrôle le niveau de transparence d'un élément ?",
+    "options": [
+      "`transparency`",
+      "`overflow`",
+      "`opacity`",
+      "`alpha`"
+    ],
+    "reponse": [
+      "`opacity`"
+    ],
+    "explication": "La propriété `opacity` accepte une valeur entre `0.0` (transparent) et `1.0` (opaque)."
+  },
+  {
+    "id": 3034,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété ajoute une ombre portée à la boîte d'un élément ?",
+    "options": [
+      "`text-shadow`",
+      "`shadow`",
+      "`box-shadow`",
+      "`border-shadow`"
+    ],
+    "reponse": [
+      "`box-shadow`"
+    ],
+    "explication": "La propriété `box-shadow` permet d'appliquer une ou plusieurs ombres à la boîte d'un élément."
+  },
+  {
+    "id": 3035,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété ajoute une ombre portée directement au texte ?",
+    "options": [
+      "`text-shadow`",
+      "`font-shadow`",
+      "`box-shadow`",
+      "`shadow`"
+    ],
+    "reponse": [
+      "`text-shadow`"
+    ],
+    "explication": "La propriété `text-shadow` applique une ombre au contenu textuel d'un élément, pas à sa boîte."
+  },
+  {
+    "id": 3036,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété définit si les bordures d'un tableau sont fusionnées ou séparées ?",
+    "options": [
+      "`border-style`",
+      "`table-layout`",
+      "`border-collapse`",
+      "`border-width`"
+    ],
+    "reponse": [
+      "`border-collapse`"
+    ],
+    "explication": "La propriété `border-collapse` avec la valeur `collapse` permet de fusionner les bordures des cellules adjacentes."
+  },
+  {
+    "id": 3037,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue permet d'appliquer une image en arrière-plan ?",
+    "options": [
+      "`image-background`",
+      "`background`",
+      "`background-image`",
+      "`src`"
+    ],
+    "reponse": [
+      "`background-image`"
+    ],
+    "explication": "La propriété `background-image` est utilisée avec `url()` pour spécifier le chemin vers l'image."
+  },
+  {
+    "id": 3038,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété contrôle la répétition d'une image d'arrière-plan ?",
+    "options": [
+      "`repeat`",
+      "`background-repeat`",
+      "`background-style`",
+      "`image-repeat`"
+    ],
+    "reponse": [
+      "`background-repeat`"
+    ],
+    "explication": "La propriété `background-repeat` peut prendre notamment les valeurs `repeat`, `repeat-x` ou `repeat-y` dans le référentiel."
+  },
+  {
+    "id": 3039,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue contrôle la taille d'une image d'arrière-plan ?",
+    "options": [
+      "`background-size`",
+      "`image-size`",
+      "`size`",
+      "`background`"
+    ],
+    "reponse": [
+      "`background-size`"
+    ],
+    "explication": "La propriété `background-size` permet de contrôler les dimensions de l'image de fond, par exemple en `px` ou en `%`."
+  },
+  {
+    "id": 3040,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet de faire pivoter, incliner ou redimensionner un élément ?",
+    "options": [
+      "`animation`",
+      "`transition`",
+      "`transform`",
+      "`filter`"
+    ],
+    "reponse": [
+      "`transform`"
+    ],
+    "explication": "La propriété `transform` applique une transformation 2D ou 3D avec des fonctions comme `rotate()`, `scale()`, `skew()` ou `translate()`."
+  },
+  {
+    "id": 3041,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété est une super-propriété pour définir une transition animée ?",
+    "options": [
+      "`transition`",
+      "`animation`",
+      "`animate`",
+      "`transform`"
+    ],
+    "reponse": [
+      "`transition`"
+    ],
+    "explication": "La propriété `transition` permet de définir une animation douce lors du changement de l'état d'une propriété CSS."
+  },
+  {
+    "id": 3042,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit la durée d'une transition ?",
+    "options": [
+      "`animation-time`",
+      "`duration`",
+      "`transition-duration`",
+      "`time`"
+    ],
+    "reponse": [
+      "`transition-duration`"
+    ],
+    "explication": "La propriété `transition-duration` spécifie le temps que doit durer la transition, généralement en secondes (s)."
+  },
+  {
+    "id": 3043,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle règle est utilisée pour définir les étapes clés d'une animation ?",
+    "options": [
+      "`@animation`",
+      "`@keyframes`",
+      "`@steps`",
+      "`@animate`"
+    ],
+    "reponse": [
+      "`@keyframes`"
+    ],
+    "explication": "La règle `@keyframes` permet de définir le style d'un élément à différents moments de l'animation, de `0%` (ou `from`) à `100%` (ou `to`)."
+  },
+  {
+    "id": 3044,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue lie une règle `@keyframes` à un sélecteur ?",
+    "options": [
+      "`animation-duration`",
+      "`animation-delay`",
+      "`animation-name`",
+      "`keyframe-name`"
+    ],
+    "reponse": [
+      "`animation-name`"
+    ],
+    "explication": "La propriété `animation-name` doit correspondre au nom que vous avez donné à votre animation dans la règle `@keyframes`."
+  },
+  {
+    "id": 3045,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit le nombre de fois qu'une animation doit se répéter ?",
+    "options": [
+      "`animation-repeat`",
+      "`animation-loop`",
+      "`animation-count`",
+      "`animation-iteration-count`"
+    ],
+    "reponse": [
+      "`animation-iteration-count`"
+    ],
+    "explication": "La propriété `animation-iteration-count` peut être un nombre ou le mot-clé `infinite` pour une répétition sans fin."
+  },
+  {
+    "id": 3046,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété permet d'appliquer un filtre visuel comme un flou ou un niveau de gris ?",
+    "options": [
+      "`transform`",
+      "`effect`",
+      "`filter`",
+      "`image-style`"
+    ],
+    "reponse": [
+      "`filter`"
+    ],
+    "explication": "La propriété `filter` applique des effets graphiques, en utilisant des fonctions comme `blur()`, `grayscale()` ou `invert()`."
+  },
+  {
+    "id": 3047,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété contrôle ce qui se passe lorsque le contenu dépasse la taille de sa boîte ?",
+    "options": [
+      "`overflow`",
+      "`clip`",
+      "`display`",
+      "`container`"
+    ],
+    "reponse": [
+      "`overflow`"
+    ],
+    "explication": "La propriété `overflow` peut prendre des valeurs comme `hidden` (cache le surplus) ou `scroll` (ajoute des barres de défilement)."
+  },
+  {
+    "id": 3048,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quel sélecteur cible uniquement les paragraphes ayant la classe `note` ?",
+    "options": [
+      "`p#note`",
+      "`.note`",
+      "`p.note`",
+      "`note`"
+    ],
+    "reponse": [
+      "`p.note`"
+    ],
+    "explication": "La forme `element.class`, sans espace, cible les éléments `p` qui portent la classe `note`."
+  },
+  {
+    "id": 3049,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelles propriétés sont des super-propriétés ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`font`",
+      "`border`",
+      "`background`",
+      "`color`"
+    ],
+    "reponse": [
+      "`font`",
+      "`border`",
+      "`background`"
+    ],
+    "explication": "Les super-propriétés (`font`, `border`, `background`, etc.) combinent plusieurs propriétés en une seule. `color` n'est pas une super-propriété."
+  },
+  {
+    "id": 3050,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `transform` déplace un élément sans affecter les autres ?",
+    "options": [
+      "`rotate()`",
+      "`scale()`",
+      "`translate()`",
+      "`skew()`"
+    ],
+    "reponse": [
+      "`translate()`"
+    ],
+    "explication": "La fonction `translate()` permet de déplacer un élément sur les axes X et Y par rapport à sa position d'origine."
+  },
+  {
+    "id": 3051,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\np {\n  color: blue;\n}\n.article {\n  color: red;\n}\n```\nQuelle sera la couleur d'un `<p class='article'>` ?",
+    "options": [
+      "Bleu",
+      "Rouge",
+      "Violet (mélange)",
+      "Noir (défaut)"
+    ],
+    "reponse": [
+      "Rouge"
+    ],
+    "explication": "Un sélecteur de classe (`.article`) est plus spécifique (plus prioritaire) qu'un sélecteur de type (`p`). Par conséquent, la règle de la classe l'emporte."
+  },
+  {
+    "id": 3052,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n#titre {\n  color: green;\n}\np.important {\n  color: orange;\n}\n```\nQuelle sera la couleur de `<p id=\"titre\" class=\"important\">` ?",
+    "options": [
+      "Vert",
+      "Orange",
+      "Noir",
+      "Dépend de l'ordre"
+    ],
+    "reponse": [
+      "Vert"
+    ],
+    "explication": "Un sélecteur d'ID (`#titre`) a la plus haute spécificité parmi les sélecteurs simples. Sa règle est donc prioritaire sur toutes les autres."
+  },
+  {
+    "id": 3053,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que signifie la règle `padding: 10px 20px;` ?",
+    "options": [
+      "`10px` en haut/bas, `20px` à gauche/droite",
+      "`10px` à gauche/droite, `20px` en haut/bas",
+      "`10px` pour tous les côtés",
+      "`20px` pour tous les côtés"
+    ],
+    "reponse": [
+      "`10px` en haut/bas, `20px` à gauche/droite"
+    ],
+    "explication": "Lorsque deux valeurs sont fournies, la première s'applique aux marges verticales (haut/bas) et la seconde aux marges horizontales (gauche/droite)."
+  },
+  {
+    "id": 3054,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que signifie `margin: 10px 20px 30px 40px;` ?",
+    "options": [
+      "Haut, Bas, Gauche, Droite",
+      "Haut, Droite, Bas, Gauche",
+      "Gauche, Droite, Haut, Bas",
+      "Haut, Gauche, Bas, Droite"
+    ],
+    "reponse": [
+      "Haut, Droite, Bas, Gauche"
+    ],
+    "explication": "Lorsque quatre valeurs sont fournies, elles s'appliquent dans l'ordre des aiguilles d'une montre : top, right, bottom, left (TRBL)."
+  },
+  {
+    "id": 3055,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Pour un élément `inline` non remplacé (par exemple du texte dans un `span`), quelle est la différence entre `display: inline` et `display: inline-block` ?",
+    "options": [
+      "Aucune, elles sont identiques",
+      "`inline-block` permet de définir `width` et `height`, contrairement à `inline`",
+      "`inline` crée un retour à la ligne, contrairement à `inline-block`",
+      "`inline-block` crée un retour à la ligne"
+    ],
+    "reponse": [
+      "`inline-block` permet de définir `width` et `height`, contrairement à `inline`"
+    ],
+    "explication": "Pour un élément inline non remplacé, `width` et `height` ne le dimensionnent pas. `inline-block` reste dans la ligne tout en acceptant ces dimensions."
+  },
+  {
+    "id": 3056,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Un élément avec `position: absolute;` est positionné par rapport à quoi ?",
+    "options": [
+      "Le haut de la page",
+      "Le coin de l'écran",
+      "Son ancêtre positionné le plus proche (position autre que `static`)",
+      "Son parent direct"
+    ],
+    "reponse": [
+      "Son ancêtre positionné le plus proche (position autre que `static`)"
+    ],
+    "explication": "Un élément absolu se positionne par rapport au bloc conteneur formé par son ancêtre positionné le plus proche ; à défaut, par rapport au bloc conteneur initial."
+  },
+  {
+    "id": 3057,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre `position: absolute` et `position: fixed` ?",
+    "options": [
+      "Il n'y en a pas",
+      "En général, `fixed` est positionné par rapport à la fenêtre et ne bouge pas au défilement",
+      "`absolute` ne bouge pas au défilement",
+      "`fixed` est positionné par rapport à son parent"
+    ],
+    "reponse": [
+      "En général, `fixed` est positionné par rapport à la fenêtre et ne bouge pas au défilement"
+    ],
+    "explication": "En général, un élément `fixed` reste ancré à la fenêtre pendant le défilement ; un élément `absolute` défile avec le document."
+  },
+  {
+    "id": 3058,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Avec le modèle de boîte par défaut, un `div` a `width: 200px; padding: 20px; border: 5px solid;`. Quelle est sa largeur totale hors marges ?",
+    "options": [
+      "`200px`",
+      "`220px`",
+      "`225px`",
+      "`250px`"
+    ],
+    "reponse": [
+      "`250px`"
+    ],
+    "explication": "Par défaut, la largeur totale est la somme de `width` + `padding` gauche/droit + `border` gauche/droit. Soit `200 + (20*2) + (5*2) = 250px`."
+  },
+  {
+    "id": 3059,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.carte:hover {\n  transform: scale(1.1);\n  transition: transform 0.3s;\n}\n```\nQue produit ce code ?",
+    "options": [
+      "La carte grandit de 10% instantanément au survol",
+      "La carte grandit de 10% progressivement en 0.3 secondes au survol",
+      "La carte tourne sur elle-même en 0.3s",
+      "La carte devient 10% plus petite"
+    ],
+    "reponse": [
+      "La carte grandit de 10% progressivement en 0.3 secondes au survol"
+    ],
+    "explication": "`:hover` déclenche le `transform: scale(1.1)` (agrandissement de 10%). La propriété `transition` anime ce changement sur une durée de 0.3s."
+  },
+  {
+    "id": 3060,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\nfont: bold 16px Arial;\n```\nDe quel type de propriété s'agit-il ?",
+    "options": [
+      "Une propriété standard",
+      "Une super-propriété",
+      "Une propriété invalide",
+      "Une pseudo-classe"
+    ],
+    "reponse": [
+      "Une super-propriété"
+    ],
+    "explication": "`font` est une super-propriété qui permet de définir `font-weight`, `font-size` et `font-family` (entre autres) en une seule ligne."
+  },
+  {
+    "id": 3061,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n.parent {\n  position: relative;\n}\n.enfant {\n  position: absolute;\n  top: 50%;\n  left: 50%;\n  transform: translate(-50%, -50%);\n}\n```\nQuel est le résultat de ce code ?",
+    "options": [
+      "L'enfant est centré verticalement",
+      "L'enfant est parfaitement centré (horizontalement et verticalement) dans le parent",
+      "L'enfant est placé au milieu de la page",
+      "L'enfant est décalé de 50%"
+    ],
+    "reponse": [
+      "L'enfant est parfaitement centré (horizontalement et verticalement) dans le parent"
+    ],
+    "explication": "C'est une technique classique de centrage. `top: 50%` et `left: 50%` déplacent l'enfant au centre du parent. `transform: translate(-50%, -50%)` le recale de la moitié de sa propre taille pour un centrage parfait."
+  },
+  {
+    "id": 3062,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.box {\n  transition: background-color 0.5s;\n}\n.box:hover {\n  background-color: red;\n}\n```\nQue se passe-t-il lorsque l'utilisateur survole l'élément `.box` ?",
+    "options": [
+      "La couleur de fond devient rouge de manière progressive en 0.5s",
+      "La couleur de fond devient rouge instantanément",
+      "La couleur du texte change en rouge",
+      "Rien ne se passe"
+    ],
+    "reponse": [
+      "La couleur de fond devient rouge de manière progressive en 0.5s"
+    ],
+    "explication": "La propriété `transition` rend le changement de couleur d'arrière-plan progressif pendant 0,5 seconde au survol."
+  },
+  {
+    "id": 3063,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Écrivez la super-propriété `animation` pour une animation nommée `glisse` qui dure 3 secondes et attend 1 seconde avant de démarrer.",
+    "options": [],
+    "reponse": [
+      "animation: 3s 1s glisse",
+      "animation: 3s 1s glisse;",
+      "animation: glisse 3s 1s",
+      "animation: glisse 3s 1s;",
+      "animation: 3s glisse 1s",
+      "animation: 3s glisse 1s;",
+      "animation: glisse 3000ms 1000ms",
+      "animation: glisse 3000ms 1000ms;"
+    ],
+    "explication": "La super-propriété `animation` permet de définir `animation-name`, `animation-duration`, et `animation-delay` en une seule ligne."
+  },
+  {
+    "id": 3064,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "La zone de positionnement de l’arrière-plan mesure 400px de large. Avec `background-size: 50% 100px;`, quelle largeur occupera l’image de fond ?",
+    "options": [
+      "`50px`",
+      "`100px`",
+      "`200px`",
+      "`400px`"
+    ],
+    "reponse": [
+      "`200px`"
+    ],
+    "explication": "La première valeur de `background-size` est la largeur : 50% de 400px valent 200px. La seconde valeur fixe la hauteur à 100px."
+  },
+  {
+    "id": 3065,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Écrivez la super-propriété `border` pour une bordure de 2 pixels, solide et noire.",
+    "options": [],
+    "reponse": [
+      "border: 2px solid black;",
+      "border: 2px solid black",
+      "border: 2px black solid;",
+      "border: 2px black solid",
+      "border: solid 2px black;",
+      "border: solid 2px black",
+      "border: solid black 2px;",
+      "border: solid black 2px",
+      "border: black 2px solid;",
+      "border: black 2px solid",
+      "border: black solid 2px;",
+      "border: black solid 2px"
+    ],
+    "explication": "La super-propriété `border` permet de définir la largeur (`width`), le style (`style`) et la couleur (`color`) en une seule ligne."
+  },
+  {
+    "id": 3066,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Une boîte a `width: 180px; padding: 10px; border: 5px solid black; margin: 10px;`. Quel espace horizontal total occupe-t-elle ?",
+    "options": [
+      "`200px`",
+      "`210px`",
+      "`220px`",
+      "`230px`"
+    ],
+    "reponse": [
+      "`230px`"
+    ],
+    "explication": "Le calcul est 180 + 2×10 de padding + 2×5 de bordure + 2×10 de margin = 230px."
+  },
+  {
+    "id": 3067,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.element {\n  position: sticky;\n  top: 0;\n}\n```\nQuel sera le comportement de cet élément ?",
+    "options": [
+      "Il sera fixé en haut de la page",
+      "Il défile normalement puis se 'colle' en haut de la fenêtre, dans les limites de son parent",
+      "Il sera positionné en haut de son parent `relative`",
+      "Le code est invalide"
+    ],
+    "reponse": [
+      "Il défile normalement puis se 'colle' en haut de la fenêtre, dans les limites de son parent"
+    ],
+    "explication": "`position: sticky` reste dans le flux jusqu’au seuil `top: 0`, puis se colle pendant le défilement sans sortir des limites de son conteneur."
+  },
+  {
+    "id": 3068,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la syntaxe pour une ombre de boîte (`box-shadow`) décalée de 5px vers la droite, 10px vers le bas, avec un flou de 15px et de couleur noire ?",
+    "options": [],
+    "reponse": [
+      "box-shadow: 5px 10px 15px black",
+      "box-shadow: 5px 10px 15px black;",
+      "box-shadow: black 5px 10px 15px",
+      "box-shadow: black 5px 10px 15px;",
+      "box-shadow: 5px 10px 15px 0 black",
+      "box-shadow: 5px 10px 15px 0 black;",
+      "box-shadow: black 5px 10px 15px 0",
+      "box-shadow: black 5px 10px 15px 0;"
+    ],
+    "explication": "La syntaxe de `box-shadow` est : décalage horizontal, décalage vertical, rayon de flou (optionnel), et couleur."
+  },
+  {
+    "id": 3069,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.box {\n  transform: scale(1.5) rotate(45deg);\n}\n```\nQuel est l’effet produit sur l’élément `.box` ?",
+    "options": [
+      "Il est agrandi de 50% et pivoté de 45°",
+      "Il est uniquement pivoté de 45°",
+      "Il est uniquement agrandi de 50%",
+      "Il est déplacé de 45px vers la droite"
+    ],
+    "reponse": [
+      "Il est agrandi de 50% et pivoté de 45°"
+    ],
+    "explication": "La propriété `transform` permet d’appliquer des transformations 2D ou 3D. Ici, `scale(1.5)` agrandit l’élément de 50% et `rotate(45deg)` l’oriente de 45°."
+  },
+  {
+    "id": 3070,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la syntaxe pour faire tourner un élément de 90 degrés dans le sens anti-horaire ?",
+    "options": [],
+    "reponse": [
+      "transform: rotate(-90deg)",
+      "transform: rotate(-90deg);",
+      "transform: rotate(270deg)",
+      "transform: rotate(270deg);"
+    ],
+    "explication": "La fonction `rotate()` de la propriété `transform` accepte des degrés (`deg`). Une valeur négative indique une rotation dans le sens anti-horaire."
+  },
+  {
+    "id": 3071,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelles sont des propriétés de boîtes (`box`) ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`width`",
+      "`height`",
+      "`padding`",
+      "`color`"
+    ],
+    "reponse": [
+      "`width`",
+      "`height`",
+      "`padding`"
+    ],
+    "explication": "`width`, `height`, `padding` et `margin` sont des propriétés fondamentales du modèle de boîte. `color` est une propriété de texte."
+  },
+  {
+    "id": 3072,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelles sont des valeurs possibles pour la propriété `position` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`static`",
+      "`relative`",
+      "`absolute`",
+      "`block`"
+    ],
+    "reponse": [
+      "`static`",
+      "`relative`",
+      "`absolute`"
+    ],
+    "explication": "`static`, `relative`, `absolute`, `fixed`, et `sticky` sont des valeurs pour la propriété `position`. `block` est une valeur pour `display`."
+  },
+  {
+    "id": 3073,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelles sont des propriétés de texte ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`color`",
+      "`text-align`",
+      "`text-shadow`",
+      "`box-shadow`"
+    ],
+    "reponse": [
+      "`color`",
+      "`text-align`",
+      "`text-shadow`"
+    ],
+    "explication": "`color`, `text-align`, `text-shadow` et `text-transform` sont des propriétés de mise en forme du texte. `box-shadow` s'applique à la boîte de l'élément."
+  },
+  {
+    "id": 3074,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue définit la position des puces d'une liste (à l'intérieur ou à l'extérieur de la boîte) ?",
+    "options": [
+      "`list-style-type`",
+      "`list-style-position`",
+      "`list-style`",
+      "`marker-position`"
+    ],
+    "reponse": [
+      "`list-style-position`"
+    ],
+    "explication": "La propriété `list-style-position` avec les valeurs `inside` ou `outside` contrôle si le marqueur est inclus dans le flux de texte de l'élément."
+  },
+  {
+    "id": 3075,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété de tableau est utilisée pour optimiser l'affichage en définissant comment les colonnes sont calculées ?",
+    "options": [
+      "`border-collapse`",
+      "`table-style`",
+      "`table-layout`",
+      "`display`"
+    ],
+    "reponse": [
+      "`table-layout`"
+    ],
+    "explication": "La propriété `table-layout` définit la méthode de calcul de la largeur des colonnes d'un tableau."
+  },
+  {
+    "id": 3076,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle est la valeur par défaut de la propriété `position` pour tous les éléments ?",
+    "options": [
+      "`relative`",
+      "`absolute`",
+      "`static`",
+      "`fixed`"
+    ],
+    "reponse": [
+      "`static`"
+    ],
+    "explication": "Par défaut, tous les éléments sont en `position: static`, ce qui signifie qu'ils suivent le flux normal de la page. Les propriétés `top`, `left`, etc. n'ont aucun effet sur eux."
+  },
+  {
+    "id": 3077,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelles sont des valeurs valides pour la propriété `text-align` en CSS ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`left`",
+      "`center`",
+      "`justify`",
+      "`top`"
+    ],
+    "reponse": [
+      "`left`",
+      "`center`",
+      "`justify`"
+    ],
+    "explication": "La propriété `text-align` permet de définir l’alignement horizontal du texte. Les valeurs valides incluent `left`, `right`, `center`, `justify`. La valeur `top` n’est pas valide car elle concerne une position verticale."
+  },
+  {
+    "id": 3078,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle valeur de `text-transform` met la première lettre de chaque mot en majuscule ?",
+    "options": [
+      "`uppercase`",
+      "`capitalize`",
+      "`title-case`",
+      "`lowercase`"
+    ],
+    "reponse": [
+      "`capitalize`"
+    ],
+    "explication": "La valeur `capitalize` est utilisée pour styliser un texte comme un titre, en mettant en majuscule l'initiale de chaque mot."
+  },
+  {
+    "id": 3079,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle valeur de `background-repeat` répète l'image uniquement horizontalement ?",
+    "options": [
+      "`repeat`",
+      "`repeat-y`",
+      "`repeat-x`",
+      "`background-repeat`"
+    ],
+    "reponse": [
+      "`repeat-x`"
+    ],
+    "explication": "`repeat-x` répète l'image de fond le long de l'axe X (horizontal), tandis que `repeat-y` le fait le long de l'axe Y (vertical)."
+  },
+  {
+    "id": 3080,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quels sélecteurs ciblent un élément selon son attribut ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`#id`",
+      "`p[title]`",
+      "`input[type=\"text\"]`",
+      "`.class`"
+    ],
+    "reponse": [
+      "`p[title]`",
+      "`input[type=\"text\"]`"
+    ],
+    "explication": "Les formes `element[attr]` et `element[attr=valeur]` sont les sélecteurs d'attribut du référentiel."
+  },
+  {
+    "id": 3081,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle est la super-propriété pour toutes les propriétés `list-style-*` ?",
+    "options": [
+      "`list`",
+      "`marker`",
+      "`list-style`",
+      "`ul-style`"
+    ],
+    "reponse": [
+      "`list-style`"
+    ],
+    "explication": "La super-propriété `list-style` permet de définir le type, l'image et la position des marqueurs de liste en une seule déclaration."
+  },
+  {
+    "id": 3082,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle est la super-propriété pour `background-color`, `background-image`, etc. ?",
+    "options": [
+      "`background`",
+      "`bg`",
+      "`background-all`",
+      "`color`"
+    ],
+    "reponse": [
+      "`background`"
+    ],
+    "explication": "La super-propriété `background` permet de définir toutes les propriétés de l'arrière-plan en une seule ligne de code."
+  },
+  {
+    "id": 3083,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle propriété longue de transition spécifie le délai avant le début de l'animation ?",
+    "options": [
+      "`transition-duration`",
+      "`transition-property`",
+      "`transition-delay`",
+      "`transition-start`"
+    ],
+    "reponse": [
+      "`transition-delay`"
+    ],
+    "explication": "La propriété `transition-delay` est utilisée pour retarder le démarrage d'une transition, créant un effet d'attente."
+  },
+  {
+    "id": 3084,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `filter` applique un effet de flou à un élément ?",
+    "options": [
+      "`grayscale()`",
+      "`blur()`",
+      "`invert()`",
+      "`shadow()`"
+    ],
+    "reponse": [
+      "`blur()`"
+    ],
+    "explication": "La fonction `filter: blur(5px);` applique un flou gaussien à l'élément. Plus la valeur est élevée, plus le flou est important."
+  },
+  {
+    "id": 3085,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `filter` convertit un élément en niveaux de gris ?",
+    "options": [
+      "`grayscale()`",
+      "`blur()`",
+      "`invert()`",
+      "`black-and-white()`"
+    ],
+    "reponse": [
+      "`grayscale()`"
+    ],
+    "explication": "La fonction `filter: grayscale(100%);` retire toutes les couleurs d'un élément, le rendant en noir et blanc."
+  },
+  {
+    "id": 3086,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `transform` fait tourner un élément ?",
+    "options": [
+      "`skew()`",
+      "`scale()`",
+      "`rotate()`",
+      "`translate()`"
+    ],
+    "reponse": [
+      "`rotate()`"
+    ],
+    "explication": "La fonction `transform: rotate(45deg);` fait pivoter un élément de 45 degrés dans le sens des aiguilles d'une montre."
+  },
+  {
+    "id": 3087,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `transform` déplace un élément horizontalement et verticalement ?",
+    "options": [
+      "`skew()`",
+      "`scale()`",
+      "`rotate()`",
+      "`translate()`"
+    ],
+    "reponse": [
+      "`translate()`"
+    ],
+    "explication": "La fonction `transform: translate(50px, 20px);` déplace un élément de 50 pixels vers la droite et de 20 pixels vers le bas."
+  },
+  {
+    "id": 3088,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `transform` change la taille d'un élément ?",
+    "options": [
+      "`skew()`",
+      "`scale()`",
+      "`rotate()`",
+      "`translate()`"
+    ],
+    "reponse": [
+      "`scale()`"
+    ],
+    "explication": "La fonction `transform: scale(1.5);` agrandit un élément de 50%. Une valeur inférieure à 1 le rétrécit."
+  },
+  {
+    "id": 3089,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelle fonction de `transform` incline un élément ?",
+    "options": [
+      "`skew()`",
+      "`scale()`",
+      "`rotate()`",
+      "`translate()`"
+    ],
+    "reponse": [
+      "`skew()`"
+    ],
+    "explication": "La fonction `transform: skew(10deg);` incline un élément le long de l'axe X."
+  },
+  {
+    "id": 3090,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quelles sont les valeurs possibles pour `overflow` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`visible`",
+      "`hidden`",
+      "`clip`",
+      "`scroll`"
+    ],
+    "reponse": [
+      "`visible`",
+      "`hidden`",
+      "`clip`",
+      "`scroll`"
+    ],
+    "explication": "Ces valeurs du référentiel contrôlent le contenu qui dépasse de la boîte : `visible`, `hidden`, `clip` ou `scroll`. La valeur `auto` est aussi prévue."
+  },
+  {
+    "id": 3091,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que signifie la règle `padding: 10px 5%;` ?",
+    "options": [
+      "Un padding de 10px en haut/bas et de 5% de la largeur du parent à gauche/droite",
+      "Un padding de 10px à gauche/droite et 5% en haut/bas",
+      "La syntaxe est invalide car on mélange `px` et `%`",
+      "Un padding de 10px en haut/gauche et 5% en bas/droite"
+    ],
+    "reponse": [
+      "Un padding de 10px en haut/bas et de 5% de la largeur du parent à gauche/droite"
+    ],
+    "explication": "On peut mixer les unités. La première valeur s'applique au `padding` vertical (haut/bas) et la seconde au `padding` horizontal (gauche/droite)."
+  },
+  {
+    "id": 3092,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence principale entre `padding` et `margin` ?",
+    "options": [
+      "`padding` est l'espace extérieur, `margin` l'espace intérieur",
+      "`padding` est l'espace intérieur, `margin` l'espace extérieur",
+      "Les deux sont identiques",
+      "`padding` et `margin` ont toujours la même valeur"
+    ],
+    "reponse": [
+      "`padding` est l'espace intérieur, `margin` l'espace extérieur"
+    ],
+    "explication": "`padding` est l'espace entre le contenu et la bordure. `margin` est l'espace entre la bordure et les éléments voisins."
+  },
+  {
+    "id": 3093,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\np {\n  font-family: Arial, \"Times New Roman\";\n}\n```\nQue signifie cette règle ?\nCochez toutes les affirmations correctes.",
+    "options": [
+      "Le navigateur essaiera d'abord d'utiliser la police Arial",
+      "Si Arial n'est pas disponible, il essaiera \"Times New Roman\"",
+      "Le texte sera obligatoirement en Arial",
+      "Cette règle ne s'applique qu'au premier paragraphe"
+    ],
+    "reponse": [
+      "Le navigateur essaiera d'abord d'utiliser la police Arial",
+      "Si Arial n'est pas disponible, il essaiera \"Times New Roman\""
+    ],
+    "explication": "Les familles de polices sont essayées dans l'ordre indiqué jusqu'à en trouver une disponible."
+  },
+  {
+    "id": 3094,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "En observant ce code, où sera positionné le `div` avec la classe `.enfant` ?\n```html\n<div class=\"parent\">\n  <div class=\"enfant\"></div>\n</div>\n```\n```css\n.parent {\n  position: relative;\n  height: 100px;\n  width: 100px;\n}\n.enfant {\n  position: absolute;\n  top: 10px;\n  left: 10px;\n}\n```",
+    "options": [
+      "À 10px du coin supérieur gauche de la page.",
+      "À 10px du coin supérieur gauche de l'élément `.parent`.",
+      "Au centre de l'élément `.parent`.",
+      "Le code ne fonctionnera pas."
+    ],
+    "reponse": [
+      "À 10px du coin supérieur gauche de l'élément `.parent`."
+    ],
+    "explication": "Un élément avec `position: absolute;` se positionne par rapport à son plus proche ancêtre 'positionné'. Comme `.parent` a `position: relative;`, il sert de référentiel pour le positionnement de son enfant."
+  },
+  {
+    "id": 3095,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Pour `list-style-position`, que signifie la valeur `inside` ?",
+    "options": [
+      "La puce est placée à l'intérieur de la boîte de l'élément de liste",
+      "La liste est affichée à l'intérieur de son conteneur",
+      "Seules les listes imbriquées sont affectées",
+      "La puce est à gauche"
+    ],
+    "reponse": [
+      "La puce est placée à l'intérieur de la boîte de l'élément de liste"
+    ],
+    "explication": "Avec `inside`, le marqueur de liste (puce ou numéro) fait partie du contenu textuel de l'élément `<li>` et sera donc aligné avec le texte s'il passe à la ligne."
+  },
+  {
+    "id": 3096,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelles sont les affirmations correctes concernant le sélecteur `element.class` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "Il ne doit pas y avoir d'espace entre `element` et `.class`",
+      "Il est plus spécifique qu'un sélecteur `element` seul",
+      "Il est moins spécifique qu'un sélecteur `#id`",
+      "Il sélectionne les enfants de `element` qui ont la classe"
+    ],
+    "reponse": [
+      "Il ne doit pas y avoir d'espace entre `element` et `.class`",
+      "Il est plus spécifique qu'un sélecteur `element` seul",
+      "Il est moins spécifique qu'un sélecteur `#id`"
+    ],
+    "explication": "Ce sélecteur combine la spécificité du type d'élément et de la classe. Il est plus fort qu'un simple sélecteur de type ou de classe, mais reste moins prioritaire qu'un ID."
+  },
+  {
+    "id": 3097,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que fait la règle `border-collapse: collapse;` sur un tableau ?",
+    "options": [
+      "Elle cache toutes les bordures",
+      "Elle arrondit les bordures",
+      "Elle fusionne les bordures des cellules adjacentes en une seule",
+      "Elle supprime le tableau"
+    ],
+    "reponse": [
+      "Elle fusionne les bordures des cellules adjacentes en une seule"
+    ],
+    "explication": "C'est la méthode la plus courante pour styliser les tableaux, passant d'un affichage avec des bordures doubles (par défaut, `separate`) à des lignes simples et nettes."
+  },
+  {
+    "id": 3098,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Dans quel cas utiliseriez-vous `overflow: auto;` ?",
+    "options": [
+      "Pour toujours afficher les barres de défilement",
+      "Pour cacher tout contenu qui dépasse",
+      "Pour laisser le navigateur décider d'afficher les barres de défilement uniquement si nécessaire",
+      "Pour agrandir la boîte pour qu'elle contienne tout"
+    ],
+    "reponse": [
+      "Pour laisser le navigateur décider d'afficher les barres de défilement uniquement si nécessaire"
+    ],
+    "explication": "`auto` est une valeur intelligente : les barres de défilement n'apparaissent que si le contenu est effectivement plus grand que le conteneur, ce qui est souvent le comportement souhaité."
+  },
+  {
+    "id": 3099,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.important {\n  font-weight: bold;\n}\np.important {\n  font-weight: lighter;\n}\n```\nComment sera un `<p class='important'>` ?",
+    "options": [
+      "En gras (`bold`)",
+      "La déclaration `lighter` de `p.important` l’emporte",
+      "Encore plus gras (`bolder`)",
+      "Dépend de l'ordre dans le HTML"
+    ],
+    "reponse": [
+      "La déclaration `lighter` de `p.important` l’emporte"
+    ],
+    "explication": "`p.important` est plus spécifique que `.important`, donc `font-weight: lighter` l’emporte ; `lighter` est relatif au poids hérité."
+  },
+  {
+    "id": 3100,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Pour `border-radius: 10px 20px;`, quels coins seront affectés ? Cochez toutes les réponses correctes.",
+    "options": [
+      "Coin supérieur gauche et inférieur droit : 10px",
+      "Coin supérieur droit et inférieur gauche : 20px",
+      "Tous les coins : 10px",
+      "Tous les coins : 20px"
+    ],
+    "reponse": [
+      "Coin supérieur gauche et inférieur droit : 10px",
+      "Coin supérieur droit et inférieur gauche : 20px"
+    ],
+    "explication": "Avec deux valeurs, la première s'applique aux coins haut-gauche/bas-droit et la seconde aux coins haut-droit/bas-gauche."
+  },
+  {
+    "id": 3101,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Un `div` a `position: relative; left: 20px;`. Comment sera-t-il positionné ?",
+    "options": [
+      "Décalé de 20px vers la gauche par rapport à sa position d'origine",
+      "Décalé de 20px vers la droite par rapport à sa position d'origine",
+      "Décalé de 20px par rapport au bord gauche de la page",
+      "Le code n'aura aucun effet"
+    ],
+    "reponse": [
+      "Décalé de 20px vers la droite par rapport à sa position d'origine"
+    ],
+    "explication": "Avec `position: relative`, `left`, `right`, `top` et `bottom` décalent l'élément par rapport à sa position normale dans le flux, sans affecter les autres éléments."
+  },
+  {
+    "id": 3102,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\nimg {\n  filter: grayscale(100%);\n  transition: filter 0.5s;\n}\nimg:hover {\n  filter: grayscale(0%);\n}\n```\nQuel est l'effet produit ?",
+    "options": [
+      "L'image passe du noir et blanc à la couleur au survol",
+      "L'image passe de la couleur au noir et blanc au survol",
+      "L'image devient floue au survol",
+      "L'effet est instantané"
+    ],
+    "reponse": [
+      "L'image passe du noir et blanc à la couleur au survol"
+    ],
+    "explication": "Initialement, l'image est en noir et blanc (`grayscale(100%)`). Au survol, le filtre est retiré (`grayscale(0%)`). La `transition` rend ce changement progressif sur 0.5 seconde."
+  },
+  {
+    "id": 3103,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que signifie `padding: 10px 0;` ?",
+    "options": [
+      "10px en haut et en bas, 0 à gauche et à droite",
+      "10px à gauche et à droite, 0 en haut et en bas",
+      "10px en haut, 0 partout ailleurs",
+      "La syntaxe est invalide"
+    ],
+    "reponse": [
+      "10px en haut et en bas, 0 à gauche et à droite"
+    ],
+    "explication": "C'est un raccourci commun. La première valeur s'applique au vertical (haut/bas), la seconde à l'horizontal (gauche/droite)."
+  },
+  {
+    "id": 3104,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\nh1 {\n  text-shadow: 2px 2px 5px #000;\n}\n```\nQuel effet aura ce code sur le titre `<h1>` ?",
+    "options": [
+      "Le texte sera noir",
+      "Le texte aura une ombre portée noire, décalée en bas à droite et floue",
+      "Le texte aura une bordure de 2px",
+      "Le texte sera en relief"
+    ],
+    "reponse": [
+      "Le texte aura une ombre portée noire, décalée en bas à droite et floue"
+    ],
+    "explication": "Les valeurs de `text-shadow` sont : décalage horizontal, décalage vertical, rayon de flou (optionnel), et couleur."
+  },
+  {
+    "id": 3105,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelles affirmations sont correctes à propos de la spécificité des sélecteurs ? Cochez toutes les réponses correctes.",
+    "options": [
+      "Un `id` est plus fort qu'une `classe`",
+      "Une `classe` est plus forte qu'un `type d'élément`",
+      "Hors `!important`, le style en ligne l’emporte sur les sélecteurs",
+      "L'ordre dans le fichier CSS n'a jamais d'importance"
+    ],
+    "reponse": [
+      "Un `id` est plus fort qu'une `classe`",
+      "Une `classe` est plus forte qu'un `type d'élément`",
+      "Hors `!important`, le style en ligne l’emporte sur les sélecteurs"
+    ],
+    "explication": "Hors `!important`, la hiérarchie usuelle est : style en ligne > ID > classe/attribut/pseudo-classe > type. À spécificité égale, la dernière règle l’emporte."
+  },
+  {
+    "id": 3106,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.box {\n  background-image: url('fond.png');\n  background-repeat: repeat-x;\n  background-size: 50% 100px;\n}\n```\nQuel sera l'effet produit ?",
+    "options": [
+      "L'image se répétera horizontalement avec une largeur de 50% de la boîte",
+      "L'image se répétera verticalement",
+      "L'image occupera obligatoirement toute la boîte sans répétition",
+      "Seule une couleur de fond sera visible"
+    ],
+    "reponse": [
+      "L'image se répétera horizontalement avec une largeur de 50% de la boîte"
+    ],
+    "explication": "`repeat-x` répète l'image horizontalement et `background-size` fixe sa largeur à 50% et sa hauteur à 100px."
+  },
+  {
+    "id": 3107,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant ce code, quel est l'espace total occupé horizontalement par l'élément `.boite`, en incluant ses marges ?\n```css\n.boite {\n  width: 200px;\n  padding: 10px;\n  border: 5px solid black;\n  margin: 15px;\n}\n```",
+    "options": [
+      "`200px`",
+      "`230px`",
+      "`250px`",
+      "`260px`"
+    ],
+    "reponse": [
+      "`260px`"
+    ],
+    "explication": "L'espace total occupé est la somme de la largeur (`width`), des marges intérieures (`padding`), des bordures (`border`), et des marges extérieures (`margin`) des deux côtés. Le calcul est : `200px (width) + 2*10px (padding) + 2*5px (border) + 2*15px (margin) = 260px`."
+  },
+  {
+    "id": 3108,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n.spinner {\n  animation: spin 2s 0s infinite;\n}\n@keyframes spin {\n  from { transform: rotate(0deg); }\n  to { transform: rotate(360deg); }\n}\n```\nQue fait ce code ?",
+    "options": [
+      "Il fait tourner l'élément `.spinner` sur lui-même en continu",
+      "Il fait tourner l'élément une seule fois",
+      "Il agrandit l'élément",
+      "L'animation est statique"
+    ],
+    "reponse": [
+      "Il fait tourner l'élément `.spinner` sur lui-même en continu"
+    ],
+    "explication": "L'animation `spin` applique une rotation complète pendant 2 secondes et se répète indéfiniment grâce à `infinite`."
+  },
+  {
+    "id": 3109,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez le code ci-dessous pour que l’animation `glisse` dure 3 secondes et se répète indéfiniment :\n```css\n.box {\n  animation: glisse 3s ____;\n}\n```",
+    "options": [],
+    "reponse": [
+      "infinite",
+      "infinite;"
+    ],
+    "explication": "La valeur `infinite` appliquée à `animation-iteration-count` permet à l’animation de se répéter sans fin."
+  },
+  {
+    "id": 3110,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Si un élément a `position: absolute; top: 0; left: 0;`, où sera-t-il placé dans son conteneur positionné ?",
+    "options": [
+      "Au centre du conteneur",
+      "Dans le coin supérieur gauche du conteneur",
+      "Dans le coin inférieur droit du conteneur",
+      "Le code est invalide"
+    ],
+    "reponse": [
+      "Dans le coin supérieur gauche du conteneur"
+    ],
+    "explication": "En CSS, avec `position: absolute; top: 0; left: 0;`, l’élément est placé dans le coin supérieur gauche de son ancêtre positionné (c’est-à-dire un parent ayant `position: relative`, `absolute`, `fixed` ou `sticky`)."
+  },
+  {
+    "id": 3111,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez le code pour donner une marge de 10px en haut et à gauche, et 0px ailleurs :\n```css\n.box {\n  margin: ____;\n}\n```",
+    "options": [],
+    "reponse": [
+      "10px 0 0 10px",
+      "10px 0 0 10px;",
+      "10px 0px 0px 10px",
+      "10px 0px 0px 10px;"
+    ],
+    "explication": "Avec la super-propriété `margin`, l’ordre des valeurs est : haut, droite, bas, gauche (TRBL). Ici : `10px` en haut, `0` à droite, `0` en bas, `10px` à gauche."
+  },
+  {
+    "id": 3112,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que fait la propriété `animation-direction: alternate;` ?",
+    "options": [
+      "L'animation se joue normalement",
+      "L'animation se joue à l'envers",
+      "L'animation se joue en avant, puis en arrière, puis en avant, etc.",
+      "L'animation alterne entre deux `@keyframes`"
+    ],
+    "reponse": [
+      "L'animation se joue en avant, puis en arrière, puis en avant, etc."
+    ],
+    "explication": "La direction `alternate` est utile pour créer des effets de pulsation ou de va-et-vient fluides, car elle inverse le sens de l'animation à chaque itération."
+  },
+  {
+    "id": 3113,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle est la syntaxe de la super-propriété `padding` pour avoir 10px en haut, 20px à droite et à gauche, et 30px en bas ?",
+    "options": [],
+    "reponse": [
+      "padding: 10px 20px 30px",
+      "padding: 10px 20px 30px;",
+      "padding: 10px 20px 30px 20px",
+      "padding: 10px 20px 30px 20px;"
+    ],
+    "explication": "Avec trois valeurs, la première est pour le haut, la deuxième pour la gauche et la droite, et la troisième pour le bas."
+  },
+  {
+    "id": 3114,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Complétez le code pour ajouter une ombre rouge décalée de 2px vers la droite, 2px vers le bas, avec un flou de 3px :\n```css\n.box {\n  box-shadow: ____;\n}\n```",
+    "options": [],
+    "reponse": [
+      "2px 2px 3px red",
+      "2px 2px 3px red;",
+      "red 2px 2px 3px",
+      "red 2px 2px 3px;",
+      "2px 2px 3px 0 red",
+      "2px 2px 3px 0 red;",
+      "red 2px 2px 3px 0",
+      "red 2px 2px 3px 0;"
+    ],
+    "explication": "La syntaxe de `box-shadow` est : décalage horizontal (x), décalage vertical (y), rayon de flou, couleur. Ici : `2px 2px 3px red`."
+  },
+  {
+    "id": 3115,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la syntaxe pour faire tourner un élément de 30 degrés dans le sens horaire ?",
+    "options": [],
+    "reponse": [
+      "transform: rotate(30deg)",
+      "transform: rotate(30deg);",
+      "transform: rotate(-330deg)",
+      "transform: rotate(-330deg);"
+    ],
+    "explication": "La fonction `rotate()` de la propriété `transform` accepte des degrés (`deg`). Une valeur négative indique une rotation dans le sens anti-horaire."
+  },
+  {
+    "id": 3116,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez le code pour donner à un élément une bordure pointillée verte de 2px :\n```css\n.box {\n  border: ____;\n}\n```",
+    "options": [],
+    "reponse": [
+      "2px dotted green",
+      "2px dotted green;",
+      "2px green dotted",
+      "2px green dotted;",
+      "dotted 2px green",
+      "dotted 2px green;",
+      "dotted green 2px",
+      "dotted green 2px;",
+      "green 2px dotted",
+      "green 2px dotted;",
+      "green dotted 2px",
+      "green dotted 2px;"
+    ],
+    "explication": "La super-propriété `border` combine largeur, style et couleur. Ici : `2px` (largeur), `dotted` (style pointillé), et `green` (couleur)."
+  },
+  {
+    "id": 3117,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Pourquoi la règle `* { margin: 0; padding: 0; }` est-elle souvent placée au début d’un fichier CSS ?",
+    "options": [
+      "Pour améliorer la performance",
+      "Pour réinitialiser les marges et paddings par défaut des navigateurs",
+      "Pour empêcher tout héritage de styles",
+      "Pour supprimer toutes les bordures"
+    ],
+    "reponse": [
+      "Pour réinitialiser les marges et paddings par défaut des navigateurs"
+    ],
+    "explication": "Cette réinitialisation supprime les marges et paddings par défaut afin de partir d’une base prévisible ; elle ne supprime ni les bordures ni l’héritage."
+  },
+  {
+    "id": 3118,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la super-propriété qui permet de définir en une seule fois la durée, la propriété et le délai d'une transition ?",
+    "options": [],
+    "reponse": [
+      "transition",
+      "`transition`",
+      "transition:"
+    ],
+    "explication": "La super-propriété `transition` regroupe notamment `transition-property`, `transition-duration` et `transition-delay`."
+  },
+  {
+    "id": 3119,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez le code pour appliquer un filtre de flou de 5px à une image :\n```css\nimg {\n  filter: ____;\n}\n```",
+    "options": [],
+    "reponse": [
+      "blur(5px)",
+      "blur(5px);"
+    ],
+    "explication": "La propriété `filter` permet d’appliquer des effets visuels. Ici, `blur(5px)` applique un flou gaussien de 5 pixels sur l’image."
+  },
+  {
+    "id": 3120,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle fonction de `transform` faut-il utiliser pour agrandir un élément de 20% sur l'axe X et le rétrécir de 10% sur l'axe Y ?",
+    "options": [],
+    "reponse": [
+      "scale(1.2, 0.9)",
+      "scale(1.2,0.9)",
+      "scale(120%, 90%)",
+      "scale(120%,90%)"
+    ],
+    "explication": "La fonction `scale()` peut prendre deux valeurs : la première pour le redimensionnement horizontal (1.2 = 120%) et la seconde pour le vertical (0.9 = 90%)."
+  },
+  {
+    "id": 3121,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```html\n<p id=\"texte\" style=\"color: green;\">Bonjour</p>\n```\n```css\n#texte {\n  color: red;\n}\n```\nQuelle sera la couleur du texte affiché ?",
+    "options": [
+      "Rouge",
+      "Vert",
+      "Noir",
+      "Cela dépend de l'ordre des règles"
+    ],
+    "reponse": [
+      "Vert"
+    ],
+    "explication": "Hors `!important`, le style en ligne l’emporte sur la règle liée à l’ID ; le texte s’affiche donc en vert."
+  },
+  {
+    "id": 3122,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que signifie `margin: 5px 15px 25px;` ?",
+    "options": [
+      "Haut 5px, gauche/droite 15px, bas 25px",
+      "Haut/bas 5px, gauche 15px, droite 25px",
+      "Haut 5px, droite 15px, bas/gauche 25px",
+      "Les quatre côtés valent 15px"
+    ],
+    "reponse": [
+      "Haut 5px, gauche/droite 15px, bas 25px"
+    ],
+    "explication": "Avec trois valeurs, l'ordre est : haut, gauche/droite, bas."
+  },
+  {
+    "id": 3123,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Un élément avec `float: left;` est-il toujours dans le flux normal de la page ?",
+    "options": [
+      "Oui, sa position ne change pas",
+      "Non, il est retiré du flux normal et les autres éléments s'enroulent autour de lui",
+      "Oui, mais seulement s'il a une largeur définie",
+      "Non, il se comporte comme un élément en position absolue"
+    ],
+    "reponse": [
+      "Non, il est retiré du flux normal et les autres éléments s'enroulent autour de lui"
+    ],
+    "explication": "Le 'flottement' est une technique de mise en page où un élément est sorti du flux pour se placer à gauche ou à droite, permettant au texte de l'entourer."
+  },
+  {
+    "id": 3124,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelles affirmations distinguent correctement `padding` et `margin` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`padding` est à l'intérieur de la bordure",
+      "`margin` est à l'extérieur de la bordure",
+      "`padding` peut prendre une valeur négative",
+      "`margin` remplace la bordure"
+    ],
+    "reponse": [
+      "`padding` est à l'intérieur de la bordure",
+      "`margin` est à l'extérieur de la bordure"
+    ],
+    "explication": "`padding` sépare le contenu de la bordure, tandis que `margin` sépare la bordure des éléments voisins."
+  },
+  {
+    "id": 3125,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.box {\n  width: 100px;\n  height: 50px;\n  overflow: hidden;\n}\n```\nSi le contenu à l'intérieur de `.box` est plus grand que `100x50px`, que se passera-t-il ?",
+    "options": [
+      "La boîte s'agrandira pour tout contenir",
+      "Des barres de défilement apparaîtront",
+      "Le contenu qui dépasse sera coupé et invisible",
+      "Le contenu qui dépasse sera visible"
+    ],
+    "reponse": [
+      "Le contenu qui dépasse sera coupé et invisible"
+    ],
+    "explication": "La valeur `hidden` pour la propriété `overflow` cache tout contenu qui déborde des dimensions de l'élément."
+  },
+  {
+    "id": 3126,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Pour `border-radius: 10px 20px 30px 40px;`, à quels coins s'applique la valeur `20px` ?",
+    "options": [
+      "Supérieur gauche",
+      "Supérieur droit",
+      "Inférieur droit",
+      "Inférieur gauche"
+    ],
+    "reponse": [
+      "Supérieur droit"
+    ],
+    "explication": "Avec quatre valeurs, l'ordre est `haut-gauche`, `haut-droit`, `bas-droit`, `bas-gauche`."
+  },
+  {
+    "id": 3127,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.element {\n  transform: translate(100%,0);\n}\n```\nComment cet élément sera-t-il déplacé ?",
+    "options": [
+      "De 100% de la largeur de la fenêtre vers la droite",
+      "De 100% de sa propre largeur vers la droite",
+      "De 100 pixels vers la droite",
+      "Vers le centre de la page"
+    ],
+    "reponse": [
+      "De 100% de sa propre largeur vers la droite"
+    ],
+    "explication": "Lorsque `translate` utilise des pourcentages, ils sont relatifs à la taille de l'élément lui-même, pas à celle du parent ou de la fenêtre."
+  },
+  {
+    "id": 3128,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Que fait la règle `list-style-type: square;` ?",
+    "options": [
+      "Elle affiche des puces carrées",
+      "Elle affiche des puces circulaires",
+      "Elle numérote en chiffres romains",
+      "Elle supprime la liste"
+    ],
+    "reponse": [
+      "Elle affiche des puces carrées"
+    ],
+    "explication": "La valeur `square` de `list-style-type` affiche des marqueurs carrés."
+  },
+  {
+    "id": 3129,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelles affirmations sont vraies concernant `position: relative;` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "L'élément est retiré du flux normal du document",
+      "On peut utiliser `top` et `left` pour le décaler de sa position d'origine",
+      "Il peut servir de contexte de positionnement pour un enfant en `position: absolute`",
+      "L'espace d'origine de l'élément est conservé même s'il est décalé"
+    ],
+    "reponse": [
+      "On peut utiliser `top` et `left` pour le décaler de sa position d'origine",
+      "Il peut servir de contexte de positionnement pour un enfant en `position: absolute`",
+      "L'espace d'origine de l'élément est conservé même s'il est décalé"
+    ],
+    "explication": "Un élément en `position: relative` reste dans le flux. Le décalage ne perturbe pas les autres éléments et il peut servir de point de référence pour ses enfants absolus."
+  },
+  {
+    "id": 3130,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelles affirmations sont correctes sur `display: block;` et `display: inline;` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "Un élément `block` commence généralement sur une nouvelle ligne",
+      "Un élément `inline` reste dans le flux du texte",
+      "Un élément `inline` accepte toujours `width` et `height`",
+      "Un élément `block` ne peut pas avoir de `margin`"
+    ],
+    "reponse": [
+      "Un élément `block` commence généralement sur une nouvelle ligne",
+      "Un élément `inline` reste dans le flux du texte"
+    ],
+    "explication": "`block` crée une boîte de bloc, alors que `inline` s'insère dans le texte sans retour à la ligne forcé."
+  },
+  {
+    "id": 3131,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Complétez le sélecteur manquant pour que tous les paragraphes changent de couleur en rouge lorsque la souris les survole.\n```css\n... {\n  color: red;\n}\n```",
+    "options": [],
+    "reponse": [
+      "p:hover",
+      "`p:hover`"
+    ],
+    "explication": "La pseudo-classe `:hover` s'applique à un élément (ici, `p`) uniquement lorsque le curseur de l'utilisateur est dessus. C'est la méthode standard pour créer des effets de survol."
+  },
+  {
+    "id": 3132,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\nimg {\n  float: left;\n  margin: 10px;\n}\n```\nQuel effet principal produit ce code ?",
+    "options": [
+      "L'image se place à gauche et le texte peut l'entourer",
+      "L'image devient un élément de bloc centré",
+      "L'image reste fixe pendant le défilement",
+      "L'image est agrandie de 10px"
+    ],
+    "reponse": [
+      "L'image se place à gauche et le texte peut l'entourer"
+    ],
+    "explication": "`float: left` place l'image à gauche ; `margin: 10px` crée un espace autour d'elle."
+  },
+  {
+    "id": 3133,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle est la syntaxe pour une transition de 0.4 seconde sur la propriété `opacity`, avec un délai de 0.1 seconde ?",
+    "options": [],
+    "reponse": [
+      "transition: opacity 0.4s 0.1s",
+      "transition: opacity 0.4s 0.1s;",
+      "transition: opacity .4s .1s",
+      "transition: opacity .4s .1s;",
+      "transition: 0.4s opacity 0.1s",
+      "transition: 0.4s opacity 0.1s;",
+      "transition: 0.4s 0.1s opacity",
+      "transition: 0.4s 0.1s opacity;",
+      "transition: opacity 400ms 100ms",
+      "transition: opacity 400ms 100ms;"
+    ],
+    "explication": "Dans la super-propriété `transition`, l'ordre est généralement : `propriété`, `durée`, `fonction de temporisation` (optionnel), `délai`."
+  },
+  {
+    "id": 3134,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n.note { color: red; }\n.note { color: blue; }\n```\nQuelle couleur aura un élément de classe `note` ?",
+    "options": [
+      "Rouge",
+      "Bleue",
+      "Violette",
+      "Aucune couleur"
+    ],
+    "reponse": [
+      "Bleue"
+    ],
+    "explication": "À spécificité égale, la dernière règle lue dans la feuille de style l'emporte."
+  },
+  {
+    "id": 3135,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la déclaration pour donner à `.boite` une largeur de 50% et une marge de 10px sur tous les côtés.\n```css\n.boite {\n  width: 50%;\n  margin: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "10px",
+      "10px;",
+      "10px 10px",
+      "10px 10px;",
+      "10px 10px 10px",
+      "10px 10px 10px;",
+      "10px 10px 10px 10px",
+      "10px 10px 10px 10px;"
+    ],
+    "explication": "La super-propriété `margin` avec une seule valeur applique cette marge aux quatre côtés."
+  },
+  {
+    "id": 3136,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Complétez le code CSS manquant pour donner une opacité de `0.5` à un élément lorsque l’utilisateur passe sa souris dessus.\n```css\n.element:hover {\n  ...\n}\n```",
+    "options": [],
+    "reponse": [
+      "opacity: 0.5",
+      "opacity: 0.5;",
+      "opacity: .5",
+      "opacity: .5;",
+      "opacity: 50%",
+      "opacity: 50%;"
+    ],
+    "explication": "La pseudo-classe `:hover` est utilisée pour styliser un élément au survol de la souris. La propriété `opacity` avec une valeur de `0.5` rend l'élément transparent à 50%."
+  },
+  {
+    "id": 3137,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle est la syntaxe pour une ombre de texte (`text-shadow`) décalée de 2px horizontalement, 2px verticalement, avec un flou de 5px et une couleur noire ?",
+    "options": [],
+    "reponse": [
+      "text-shadow: 2px 2px 5px black",
+      "text-shadow: 2px 2px 5px black;",
+      "text-shadow: black 2px 2px 5px",
+      "text-shadow: black 2px 2px 5px;"
+    ],
+    "explication": "La propriété `text-shadow` accepte dans l'ordre le décalage horizontal, le décalage vertical, le rayon du flou (optionnel) et la couleur."
+  },
+  {
+    "id": 3138,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Par défaut, la balise `<span>` est un élément de type `inline`. Quelles affirmations à son sujet sont correctes en CSS ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`width` et `height` ne dimensionnent pas directement ce `span` inline.",
+      "Elle crée un retour à la ligne avant et après elle.",
+      "Elle prend uniquement la largeur de son contenu.",
+      "On peut lui appliquer `float: left` pour la placer à gauche."
+    ],
+    "reponse": [
+      "`width` et `height` ne dimensionnent pas directement ce `span` inline.",
+      "Elle prend uniquement la largeur de son contenu.",
+      "On peut lui appliquer `float: left` pour la placer à gauche."
+    ],
+    "explication": "Un `span` est inline par défaut : il suit le flux du texte et sa largeur dépend de son contenu. `float: left` le fait flotter et le rend de niveau bloc."
+  },
+  {
+    "id": 3139,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Une boîte a `width: 120px; padding: 15px; border: 5px solid black;`. Quelle est sa largeur totale sans compter `margin` ?",
+    "options": [
+      "`135px`",
+      "`145px`",
+      "`155px`",
+      "`160px`"
+    ],
+    "reponse": [
+      "`160px`"
+    ],
+    "explication": "La largeur totale vaut 120 + 2×15 de padding + 2×5 de bordure = 160px."
+  },
+  {
+    "id": 3140,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Écrivez un sélecteur qui cible tous les éléments `<a>` qui ont un attribut `href`.",
+    "options": [],
+    "reponse": [
+      "a[href]",
+      "`a[href]`"
+    ],
+    "explication": "Le sélecteur d'attribut de présence `[attr]` est utile pour cibler des éléments qui ont un attribut spécifique, quelle que soit sa valeur."
+  },
+  {
+    "id": 3141,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la différence entre un sélecteur `#titre` et un sélecteur `.titre` ?",
+    "options": [
+      "`#titre` vise l’identifiant unique `titre`, `.titre` peut cibler plusieurs éléments",
+      "`.titre` est plus prioritaire que `#titre`",
+      "`#titre` est pour le texte, `.titre` pour les boîtes",
+      "Il n'y a pas de différence fonctionnelle"
+    ],
+    "reponse": [
+      "`#titre` vise l’identifiant unique `titre`, `.titre` peut cibler plusieurs éléments"
+    ],
+    "explication": "Un `id` doit être unique dans une page HTML, c'est un identifiant. Une `class` est une étiquette qui peut être appliquée à de multiples éléments pour leur donner un style commun."
+  },
+  {
+    "id": 3142,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.box {\n  width: 100px;\n  height: 50px;\n  overflow: scroll;\n}\n```\nQue se passera-t-il si le contenu est plus petit que la boîte ?",
+    "options": [
+      "La boîte s'adaptera au contenu",
+      "Une zone de défilement est prévue même sans dépassement",
+      "Les barres de défilement n'apparaîtront pas",
+      "Le contenu sera centré"
+    ],
+    "reponse": [
+      "Une zone de défilement est prévue même sans dépassement"
+    ],
+    "explication": "`overflow: scroll` prévoit le défilement dans les deux sens même si le contenu ne dépasse pas ; l’aspect exact des barres dépend du navigateur et du système."
+  },
+  {
+    "id": 3143,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Pour `border-radius: 10px 20px 30px;`, à quels coins s'applique la valeur `20px` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "Supérieur gauche",
+      "Supérieur droit",
+      "Inférieur droit",
+      "Inférieur gauche"
+    ],
+    "reponse": [
+      "Supérieur droit",
+      "Inférieur gauche"
+    ],
+    "explication": "Avec trois valeurs, la première s'applique au coin `haut-gauche`, la seconde aux coins `haut-droit` et `bas-gauche`, et la troisième au coin `bas-droit`."
+  },
+  {
+    "id": 3144,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.element {\n  transform: translate(50px,0);\n}\n```\nComment cet élément sera-t-il déplacé ?",
+    "options": [
+      "De 50% de sa largeur vers la droite",
+      "De 50 pixels vers le haut",
+      "De 50 pixels vers la droite",
+      "De 50 pixels vers la gauche"
+    ],
+    "reponse": [
+      "De 50 pixels vers la droite"
+    ],
+    "explication": "La fonction `translate(50px, 0)` déplace l'élément de 50 pixels vers la droite, sans déplacement vertical."
+  },
+  {
+    "id": 3145,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelles affirmations sont vraies concernant `position: absolute;` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "L'élément est retiré du flux normal du document",
+      "Sans ancêtre positionné, il se positionne par rapport au bloc conteneur initial",
+      "Il peut avoir des marges (`margin`)",
+      "Il reste toujours à la même place pendant le défilement"
+    ],
+    "reponse": [
+      "L'élément est retiré du flux normal du document",
+      "Sans ancêtre positionné, il se positionne par rapport au bloc conteneur initial",
+      "Il peut avoir des marges (`margin`)"
+    ],
+    "explication": "Un élément absolu est retiré du flux et se positionne par rapport à son ancêtre positionné le plus proche, ou au bloc conteneur initial à défaut. Il peut conserver des marges."
+  },
+  {
+    "id": 3146,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quel effet produit `display: block;` sur un élément `span` ?",
+    "options": [
+      "Il se comporte comme une boîte de bloc et commence sur une nouvelle ligne",
+      "Il reste obligatoirement dans la même ligne",
+      "Il devient fixe pendant le défilement",
+      "Il perd sa couleur de texte"
+    ],
+    "reponse": [
+      "Il se comporte comme une boîte de bloc et commence sur une nouvelle ligne"
+    ],
+    "explication": "La valeur `block` de `display` fait passer l'élément en affichage de bloc."
+  },
+  {
+    "id": 3147,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.element {\n  animation-direction: reverse;\n}\n```\nComment l'animation se comportera-t-elle ?",
+    "options": [
+      "Elle se jouera normalement",
+      "Elle se jouera à l'envers (de `to` vers `from`)",
+      "Elle alternera entre avant et arrière",
+      "Elle ne se jouera qu'une seule fois"
+    ],
+    "reponse": [
+      "Elle se jouera à l'envers (de `to` vers `from`)"
+    ],
+    "explication": "La valeur `reverse` pour `animation-direction` inverse le sens de lecture des `@keyframes`."
+  },
+  {
+    "id": 3148,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\n.card {\n  filter: invert(100%);\n}\n```\nQuel sera l'effet sur l'élément `.card` ?",
+    "options": [
+      "Il sera flou",
+      "Ses couleurs seront inversées",
+      "Il sera en niveaux de gris",
+      "Il sera agrandi"
+    ],
+    "reponse": [
+      "Ses couleurs seront inversées"
+    ],
+    "explication": "La fonction `invert(100%)` inverse complètement les couleurs."
+  },
+  {
+    "id": 3149,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "En observant le code HTML et CSS, quelles affirmations sont correctes ?\n```html\n<p>Premier</p>\n<p class=\"note\">Deuxième</p>\n<p>Troisième</p>\n```\n```css\n.note {\n  display: inline-block;\n  width: 50%;\n  background-color: yellow;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "Le deuxième paragraphe aura un fond jaune",
+      "Le deuxième paragraphe aura une largeur de 50%",
+      "Tous les paragraphes auront un fond jaune",
+      "Le deuxième paragraphe deviendra fixe"
+    ],
+    "reponse": [
+      "Le deuxième paragraphe aura un fond jaune",
+      "Le deuxième paragraphe aura une largeur de 50%"
+    ],
+    "explication": "Le sélecteur `.note` ne cible que le deuxième paragraphe ; `inline-block` lui permet d'avoir une largeur définie."
+  },
+  {
+    "id": 3150,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelles sont des valeurs valides pour `animation-direction` ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`normal`",
+      "`reverse`",
+      "`alternate`",
+      "`alternate-reverse`"
+    ],
+    "reponse": [
+      "`normal`",
+      "`reverse`",
+      "`alternate`",
+      "`alternate-reverse`"
+    ],
+    "explication": "Ces quatre valeurs contrôlent la direction et le cycle de lecture de l'animation."
+  },
+  {
+    "id": 3151,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant la règle CSS ci-dessous, quelles affirmations sont correctes concernant les éléments `<p class=\"special\">` ?\n```css\np.special {\n  font: bold 16px Arial;\n  text-align: center;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "Le texte sera en gras.",
+      "Le texte sera centré horizontalement.",
+      "La police Arial sera utilisée si elle est disponible.",
+      "La taille de la police sera de 16%."
+    ],
+    "reponse": [
+      "Le texte sera en gras.",
+      "Le texte sera centré horizontalement.",
+      "La police Arial sera utilisée si elle est disponible."
+    ],
+    "explication": "La super-propriété `font` définit ici le `font-weight` (`bold`), la `font-size` (`16px`) et la `font-family` (`Arial`). La propriété `text-align` centre le contenu de l'élément."
+  },
+  {
+    "id": 3152,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant le code ci-dessous, quelles affirmations sont vraies concernant le style du paragraphe ?\n```html\n<p class=\"important\">Texte d'avertissement.</p>\n<p>Texte normal.</p>\n```\n```css\np {\n  color: blue;\n}\n.important {\n  font-weight: bold;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "Le premier paragraphe sera seulement gras, sans être bleu.",
+      "Tous les paragraphes seront en gras.",
+      "Le premier paragraphe sera bleu et en gras.",
+      "Le deuxième paragraphe sera bleu et pas en gras."
+    ],
+    "reponse": [
+      "Le premier paragraphe sera bleu et en gras.",
+      "Le deuxième paragraphe sera bleu et pas en gras."
+    ],
+    "explication": "La règle `p` donne la couleur bleue aux deux paragraphes. La règle `.important` ajoute le gras au premier paragraphe : les deux déclarations se cumulent."
+  },
+  {
+    "id": 3153,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle CSS avec la valeur correcte pour que les bordures des cellules d'un tableau soient fusionnées en une seule.\n```css\ntable {\n  border-collapse: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "collapse",
+      "collapse;"
+    ],
+    "explication": "La propriété `border-collapse` avec la valeur `collapse` est utilisée pour que les cellules de tableau partagent une seule et même bordure, ce qui donne un aspect plus net et moderne."
+  },
+  {
+    "id": 3154,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Un `div` a `width: 50%;`. Par rapport à quoi ce pourcentage est-il calculé ?",
+    "options": [
+      "La largeur de la fenêtre du navigateur",
+      "La largeur de son contenu",
+      "La largeur du bloc conteneur",
+      "La hauteur de l’élément"
+    ],
+    "reponse": [
+      "La largeur du bloc conteneur"
+    ],
+    "explication": "Un pourcentage de `width` est calculé par rapport à la largeur du bloc conteneur."
+  },
+  {
+    "id": 3155,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle d'animation pour que l'animation `mon-effet` ne se joue qu'une seule fois.\n```css\n.element {\n  animation-name: mon-effet;\n  animation-duration: 2s;\n  animation-iteration-count: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "1",
+      "1;",
+      "1.0",
+      "1.0;"
+    ],
+    "explication": "La propriété `animation-iteration-count` contrôle le nombre de fois qu'une animation se répète. La valeur `1`, qui est aussi la valeur par défaut, indique que l'animation ne doit se jouer qu'une seule fois."
+  },
+  {
+    "id": 3156,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelle est la syntaxe pour appliquer une transition de 3 secondes sur la propriété `background-color` ?",
+    "options": [],
+    "reponse": [
+      "transition: background-color 3s",
+      "transition: background-color 3s;",
+      "transition: 3s background-color",
+      "transition: 3s background-color;",
+      "transition: background-color 3000ms",
+      "transition: background-color 3000ms;"
+    ],
+    "explication": "La propriété raccourcie `transition` s’écrit en général : `propriété`, `durée`, puis éventuellement `fonction de temporisation` et `délai`. Ici, seule la durée (3s) est définie."
+  },
+  {
+    "id": 3157,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant le code ci-dessous, comment le texte sera-t-il affiché ?\n```html\n<div class=\"boite\">\n  Ce texte est délibérément très long pour illustrer l'effet de la propriété overflow.\n</div>\n```\n```css\n.boite {\n  width: 150px;\n  height: 50px;\n  border: 1px solid white;\n  overflow: hidden;\n}\n```",
+    "options": [
+      "Le texte entier sera visible et la boîte va s'agrandir.",
+      "Des barres de défilement apparaîtront pour lire tout le texte.",
+      "Seule la partie du texte qui rentre dans la boîte de 150px × 50px sera visible, le reste sera coupé.",
+      "Le texte débordera et sera visible à l'extérieur des bordures de la boîte."
+    ],
+    "reponse": [
+      "Seule la partie du texte qui rentre dans la boîte de 150px × 50px sera visible, le reste sera coupé."
+    ],
+    "explication": "La propriété `overflow` avec la valeur `hidden` instruit le navigateur de masquer tout contenu qui dépasse les dimensions (`width` et `height`) de l'élément. Le contenu qui déborde est donc coupé et rendu invisible."
+  },
+  {
+    "id": 3158,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Complétez la règle pour que les liens déjà visités aient un fond jaune.\n```css\na:visited {\n  ...\n}\n```",
+    "options": [],
+    "reponse": [
+      "background-color: yellow",
+      "background-color: yellow;",
+      "background: yellow",
+      "background: yellow;"
+    ],
+    "explication": "La pseudo-classe `:visited` cible les liens déjà visités ; `background-color` définit leur couleur de fond."
+  },
+  {
+    "id": 3159,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Écrivez le sélecteur qui cible uniquement les champs `<input>` de type `email`.\n```css\n... {\n  border: 2px solid blue;\n}\n```",
+    "options": [],
+    "reponse": [
+      "input[type=\"email\"]",
+      "input[type='email']",
+      "input[type=email]",
+      "`input[type=\"email\"]`"
+    ],
+    "explication": "La forme `element[attr=valeur]` cible les `input` dont l'attribut `type` vaut `email`."
+  },
+  {
+    "id": 3160,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Pour qu'une ombre noire, sans décalage, avec un flou de `10px` apparaisse au survol d'un élément `.boite`, complétez la règle CSS manquante.\n```css\n.boite:hover {\n  ...\n}\n```",
+    "options": [],
+    "reponse": [
+      "box-shadow: 0 0 10px black",
+      "box-shadow: 0 0 10px black;",
+      "box-shadow: black 0 0 10px",
+      "box-shadow: black 0 0 10px;",
+      "box-shadow: 0px 0px 10px black",
+      "box-shadow: 0px 0px 10px black;",
+      "box-shadow: 0 0 10px 0 black",
+      "box-shadow: 0 0 10px 0 black;",
+      "box-shadow: black 0 0 10px 0",
+      "box-shadow: black 0 0 10px 0;"
+    ],
+    "explication": "La pseudo-classe `:hover` applique le style au survol. Pour créer une ombre diffuse sans décalage, on utilise `box-shadow` avec des décalages horizontal et vertical à `0`, suivis du rayon de flou (ici `10px`) et de la couleur."
+  },
+  {
+    "id": 3161,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Complétez la règle CSS manquante pour que les couleurs de l'image soient totalement inversées.\n```css\nimg.inverted {\n  filter: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "invert(100%)",
+      "invert(1)",
+      "invert(100%);",
+      "invert(1);"
+    ],
+    "explication": "La fonction `invert()` de la propriété `filter` est utilisée pour inverser les couleurs d'un élément. Une valeur de `100%` (ou `1`) correspond à une inversion complète des couleurs."
+  },
+  {
+    "id": 3162,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Complétez la règle pour appliquer aux paragraphes une bordure rouge de 4px avec le style `double`.\n```css\np {\n  border: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "4px double red",
+      "4px double red;",
+      "4px red double",
+      "4px red double;",
+      "double 4px red",
+      "double 4px red;",
+      "double red 4px",
+      "double red 4px;",
+      "red 4px double",
+      "red 4px double;",
+      "red double 4px",
+      "red double 4px;"
+    ],
+    "explication": "La super-propriété `border` regroupe l'épaisseur, le style et la couleur de la bordure."
+  },
+  {
+    "id": 3163,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Complétez la règle pour appliquer une transition de 1 seconde à `color`, avec un délai de 0,5 seconde.\n```css\na {\n  transition: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "color 1s 0.5s",
+      "color 1s 0.5s;",
+      "color 1s .5s",
+      "color 1s .5s;",
+      "1s color 0.5s",
+      "1s color 0.5s;",
+      "1s 0.5s color",
+      "1s 0.5s color;",
+      "color 1000ms 500ms",
+      "color 1000ms 500ms;"
+    ],
+    "explication": "Dans `transition`, la première durée est celle de la transition et la seconde est le délai."
+  },
+  {
+    "id": 3164,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n.element {\n  animation: ma-super-animation 3s infinite alternate;\n}\n```\nComment se déroulera l'animation ?",
+    "options": [
+      "Elle se jouera une fois en 3 secondes",
+      "Elle se jouera à l'infini, toujours dans le même sens",
+      "Elle se jouera à l'infini, en alternant le sens (avant, arrière, avant...)",
+      "Le code est invalide"
+    ],
+    "reponse": [
+      "Elle se jouera à l'infini, en alternant le sens (avant, arrière, avant...)"
+    ],
+    "explication": "La valeur `infinite` assure la répétition sans fin, et `alternate` inverse la direction de l'animation à chaque cycle."
+  },
+  {
+    "id": 3165,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Écrivez le sélecteur qui cible uniquement les champs `<input>` de type `text`.",
+    "options": [],
+    "reponse": [
+      "input[type=\"text\"]",
+      "input[type='text']",
+      "input[type=text]",
+      "`input[type=\"text\"]`"
+    ],
+    "explication": "La forme `element[attr=valeur]` cible les `input` dont l'attribut `type` vaut `text`."
+  },
+  {
+    "id": 3166,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "La largeur du bloc conteneur parent vaut 300px et son enfant a `width: 50%;`. Quelle est la largeur calculée de l’enfant ?",
+    "options": [
+      "`50px`",
+      "`100px`",
+      "`150px`",
+      "`300px`"
+    ],
+    "reponse": [
+      "`150px`"
+    ],
+    "explication": "Une largeur en pourcentage se calcule par rapport à la largeur du parent : 50% de 300px valent 150px."
+  },
+  {
+    "id": 3167,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné le code suivant, quelles affirmations sont correctes, si la ligne est assez large concernant l'affichage des deux boîtes ?\n```html\n<div class=\"boite\">A</div><div class=\"boite\">B</div>\n```\n```css\n.boite {\n  display: inline-block;\n  margin: 10px;\n  width: 50px;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "L'espace horizontal total entre les deux boîtes sera de `20px`.",
+      "Les deux boîtes s'afficheront l'une en dessous de l'autre.",
+      "L'espace horizontal entre les deux boîtes sera de `10px` (à cause de la fusion des marges).",
+      "Les deux boîtes s'afficheront sur la même ligne, côte à côte."
+    ],
+    "reponse": [
+      "L'espace horizontal total entre les deux boîtes sera de `20px`.",
+      "Les deux boîtes s'afficheront sur la même ligne, côte à côte."
+    ],
+    "explication": "La propriété `display: inline-block` permet aux éléments de se placer sur la même ligne. Contrairement aux marges verticales, les marges horizontales entre éléments adjacents ne fusionnent pas ; elles s'additionnent. L'espace total est donc la marge droite du premier (`10px`) + la marge gauche du second (`10px`), soit `20px`."
+  },
+  {
+    "id": 3168,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Écrivez la règle CSS pour que tous les liens visités (`<a>`) apparaissent en gris (`gray`).",
+    "options": [],
+    "reponse": [
+      "a:visited { color: gray; }",
+      "a:visited { color: gray; };",
+      "a:visited{color:gray;}",
+      "a:visited{color:gray;};",
+      "a:visited { color: grey; }",
+      "a:visited { color: grey; };",
+      "a:visited{color:grey;}",
+      "a:visited{color:grey;};"
+    ],
+    "explication": "La pseudo-classe `:visited` permet de styliser les liens qui ont déjà été cliqués par l'utilisateur."
+  },
+  {
+    "id": 3169,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Un élément a `position: fixed; top: 10px; right: 10px;`. Où reste-t-il pendant le défilement ?",
+    "options": [
+      "À 10px du haut et de la droite de la fenêtre",
+      "À 10px du haut de son parent",
+      "Au centre de la page",
+      "À sa position normale dans le flux"
+    ],
+    "reponse": [
+      "À 10px du haut et de la droite de la fenêtre"
+    ],
+    "explication": "Un élément `fixed` est positionné par rapport à la fenêtre et reste visible pendant le défilement."
+  },
+  {
+    "id": 3170,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle pour répéter l'image de fond uniquement verticalement.\n```css\nbody {\n  background-image: url('fond.jpg');\n  background-repeat: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "repeat-y",
+      "repeat-y;"
+    ],
+    "explication": "La valeur `repeat-y` répète l'image de fond le long de l'axe vertical."
+  },
+  {
+    "id": 3171,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné le code suivant, quelle sera la largeur calculée en pixels de l'élément `.enfant` ?\n```html\n<div class=\"parent\">\n  <div class=\"enfant\"></div>\n</div>\n```\n```css\n.parent {\n  width: 100px;\n}\n.enfant {\n  width: 75%;\n}\n```",
+    "options": [
+      "`100px`",
+      "`75px`",
+      "`75%`",
+      "Cela dépend de la taille de la fenêtre"
+    ],
+    "reponse": [
+      "`75px`"
+    ],
+    "explication": "Le pourcentage de `width` est calculé par rapport à la largeur du bloc conteneur : 75 % de 100px valent 75px."
+  },
+  {
+    "id": 3172,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Un `<span>` est `inline` par défaut. Si on lui applique la règle `display: inline-block;`, quelles affirmations deviennent vraies ?\n```css\n.mon-span {\n  display: inline-block;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "On peut maintenant lui définir une `width` et une `height`.",
+      "Il se comportera comme un `<div>` et créera un retour à la ligne.",
+      "Il restera sur la même ligne que le texte adjacent.",
+      "Il occupera automatiquement toute la largeur disponible."
+    ],
+    "reponse": [
+      "On peut maintenant lui définir une `width` et une `height`.",
+      "Il restera sur la même ligne que le texte adjacent."
+    ],
+    "explication": "La valeur `inline-block` est un hybride : l'élément reste 'en ligne' (ne crée pas de retour à la ligne), mais il acquiert la capacité d'avoir des dimensions (`width`, `height`) et des marges verticales, comme un élément de type `block`."
+  },
+  {
+    "id": 3173,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez le sélecteur CSS manquant pour que la couleur de fond d'un lien (`<a>`) passe au rouge uniquement pendant le bref instant où l'utilisateur clique dessus.\n```css\n... {\n  background-color: red;\n}\n```",
+    "options": [],
+    "reponse": [
+      "a:active",
+      "`a:active`"
+    ],
+    "explication": "La pseudo-classe `:active` s'applique à un élément, comme un lien, uniquement pendant la durée de son activation (par exemple, entre le clic et le relâchement du bouton de la souris)."
+  },
+  {
+    "id": 3174,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné le code suivant, quelles affirmations sont correctes ?\n```html\n<div class=\"boite\"></div>\n<div class=\"boite\"></div>\n```\n```css\n.boite {\n  width: 100px;\n  height: 100px;\n  background-color: blue;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "Chaque `div` sera un carré bleu de 100px de côté.",
+      "Les deux `div` s'afficheront l'un en dessous de l'autre.",
+      "Seul le premier `div` sera bleu.",
+      "Les deux `div` s'afficheront sur la même ligne."
+    ],
+    "reponse": [
+      "Chaque `div` sera un carré bleu de 100px de côté.",
+      "Les deux `div` s'afficheront l'un en dessous de l'autre."
+    ],
+    "explication": "La classe `.boite` applique un style à tous les éléments qui la possèdent. Par défaut, un `<div>` est un élément de type `block`, ce qui signifie qu'il occupe toute la largeur disponible et crée un retour à la ligne avant et après lui."
+  },
+  {
+    "id": 3175,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "En utilisant la super-propriété `margin`, complétez la règle pour appliquer une marge de `30px` en haut et en bas, et de `10px` à gauche et à droite.\n```css\n.element {\n  margin: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "30px 10px",
+      "30px 10px;",
+      "30px 10px 30px 10px",
+      "30px 10px 30px 10px;"
+    ],
+    "explication": "Lorsque deux valeurs sont utilisées pour `margin` ou `padding`, la première valeur s'applique aux marges verticales (haut et bas) et la seconde aux marges horizontales (gauche et droite)."
+  },
+  {
+    "id": 3176,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "```css\np {\n  font-family: Arial;\n  font-size: 18px;\n}\n```\nQuel effet produit cette règle ?",
+    "options": [
+      "Les paragraphes utilisent Arial si elle est disponible, en 18px",
+      "Les paragraphes deviennent gras et italiques",
+      "Seul le premier paragraphe change",
+      "La taille vaut 18%"
+    ],
+    "reponse": [
+      "Les paragraphes utilisent Arial si elle est disponible, en 18px"
+    ],
+    "explication": "`font-family` choisit la police et `font-size` fixe sa taille."
+  },
+  {
+    "id": 3177,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n@keyframes pulse {\n  50% { transform: scale(1.1); }\n}\n.item {\n  animation: pulse 2s infinite;\n}\n```\nQuelles sont les affirmations correctes ?\nCochez toutes les affirmations correctes.",
+    "options": [
+      "L'élément grandira de 10% au milieu de l'animation",
+      "Sans autre transformation de départ, l'élément reviendra à sa taille initiale à la fin de chaque cycle",
+      "L'animation se répètera à l'infini",
+      "L'élément restera agrandi à la fin"
+    ],
+    "reponse": [
+      "L'élément grandira de 10% au milieu de l'animation",
+      "Sans autre transformation de départ, l'élément reviendra à sa taille initiale à la fin de chaque cycle",
+      "L'animation se répètera à l'infini"
+    ],
+    "explication": "Les étapes absentes 0 % et 100 % reprennent l’état de départ. Sans autre transformation, l’élément passe donc par scale(1.1) à mi-cycle puis revient à sa taille initiale, en boucle."
+  },
+  {
+    "id": 3178,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Écrivez le sélecteur qui cible uniquement les champs `<input>` portant l'attribut `required`.",
+    "options": [],
+    "reponse": [
+      "input[required]",
+      "`input[required]`"
+    ],
+    "explication": "La forme `element[attr]` cible les éléments qui possèdent l'attribut indiqué."
+  },
+  {
+    "id": 3179,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle CSS manquante pour que tous les liens hypertextes (`<a>`) de la page apparaissent en gras.\n```css\na {\n  ...\n}\n```",
+    "options": [],
+    "reponse": [
+      "font-weight: bold",
+      "font-weight: bold;",
+      "font-weight: 700",
+      "font-weight: 700;"
+    ],
+    "explication": "Le sélecteur de type `a` cible tous les liens. La propriété `font-weight` avec la valeur `bold` est la méthode standard pour mettre un texte en gras."
+  },
+  {
+    "id": 3180,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Complétez la règle CSS manquante pour changer la couleur de fond en `lightgray` pour tous les éléments de liste (`<li>`) lorsqu'ils sont survolés par la souris.\n```css\nli:hover {\n  ...\n}\n```",
+    "options": [],
+    "reponse": [
+      "background-color: lightgray",
+      "background-color: lightgray;",
+      "background-color: lightgrey",
+      "background-color: lightgrey;",
+      "background: lightgray",
+      "background: lightgray;",
+      "background: lightgrey",
+      "background: lightgrey;"
+    ],
+    "explication": "La pseudo-classe `:hover` applique le style au survol. La propriété `background-color` est utilisée pour changer la couleur d'arrière-plan de l'élément."
+  },
+  {
+    "id": 3181,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné le code suivant, quelle sera la taille visuelle finale de l'élément `.boite` ?\n```css\n.boite {\n  width: 100px;\n  height: 50px;\n  transform: scale(1.5);\n}\n```",
+    "options": [
+      "Largeur 100px, Hauteur 50px",
+      "Largeur 150px, Hauteur 75px",
+      "Largeur 101.5px, Hauteur 51.5px",
+      "La taille ne changera pas, l'élément sera juste déplacé."
+    ],
+    "reponse": [
+      "Largeur 150px, Hauteur 75px"
+    ],
+    "explication": "La fonction `transform: scale(1.5);` agrandit l'élément de 50% sur tous les axes. Ses dimensions visuelles deviennent donc `100px * 1.5 = 150px` en largeur et `50px * 1.5 = 75px` en hauteur."
+  },
+  {
+    "id": 3182,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné la règle CSS suivante, quelles affirmations sont correctes concernant un élément `<div class=\"boite\">` ?\n```css\n.boite {\n  width: 100px;\n  border: 5px solid blue;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "La largeur totale visible de l'élément sera de `110px`.",
+      "La largeur visible de l'élément restera de `100px`.",
+      "L'élément aura une bordure bleue pleine sur tous les côtés.",
+      "La bordure sera à l'intérieur de la `width` de 100px."
+    ],
+    "reponse": [
+      "La largeur totale visible de l'élément sera de `110px`.",
+      "L'élément aura une bordure bleue pleine sur tous les côtés."
+    ],
+    "explication": "Par défaut, la bordure s'ajoute à l'extérieur de la `width`. La largeur totale vaut donc 100px + 5px à gauche + 5px à droite = 110px."
+  },
+  {
+    "id": 3183,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné la règle CSS suivante, quelles affirmations sont correctes concernant le comportement du tableau ?\n```css\ntable {\n  table-layout: fixed;\n  width: 100%;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "La largeur des colonnes s'adaptera dynamiquement au contenu de la cellule la plus large.",
+      "La largeur des colonnes est déterminée à partir du tableau et de la première ligne, sans attendre tout le contenu.",
+      "Le contenu des lignes suivantes ne modifie pas la largeur des colonnes.",
+      "Cette propriété ne fonctionne que si les bordures sont fusionnées (`border-collapse: collapse`)."
+    ],
+    "reponse": [
+      "La largeur des colonnes est déterminée à partir du tableau et de la première ligne, sans attendre tout le contenu.",
+      "Le contenu des lignes suivantes ne modifie pas la largeur des colonnes."
+    ],
+    "explication": "Avec `table-layout: fixed`, les largeurs sont déterminées par le tableau et la première ligne ; le contenu ultérieur ne recalcule pas les colonnes."
+  },
+  {
+    "id": 3184,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant ces règles, quelles affirmations sont correctes sur les délais et durées des transitions au survol de `.bouton` ?\n```css\n.bouton {\n  background-color: blue;\n  transition: background-color 2s 0s, transform 1s 0.5s;\n}\n.bouton:hover {\n  background-color: red;\n  transform: rotate(10deg);\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "L'animation de la couleur de fond démarre avant l'animation de la transformation.",
+      "L'animation de la transformation se termine avant l'animation de la couleur de fond.",
+      "Les deux animations durent 2 secondes.",
+      "L'animation de la transformation démarre immédiatement, sans délai."
+    ],
+    "reponse": [
+      "L'animation de la couleur de fond démarre avant l'animation de la transformation.",
+      "L'animation de la transformation se termine avant l'animation de la couleur de fond."
+    ],
+    "explication": "La couleur démarre sans délai et dure 2s. La transformation démarre après 0,5s et dure 1s ; elle se termine donc à 1,5s, avant la couleur."
+  },
+  {
+    "id": 3185,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle pour retarder le début de l'animation de 2 secondes.\n```css\n.element {\n  animation-name: rebond;\n  animation-duration: 3s;\n  animation-delay: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "2s",
+      "2s;",
+      "2000ms",
+      "2000ms;"
+    ],
+    "explication": "La propriété `animation-delay` définit le délai avant le début de l'animation."
+  },
+  {
+    "id": 3186,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant ces règles CSS, quelles affirmations sur le comportement d'un lien hypertexte sont correctes ?\n```css\na:link { color: blue; }\na:visited { color: purple; }\na:active { color: red; }\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "Un lien non visité apparaîtra en bleu.",
+      "Pendant l'instant précis du clic, le lien deviendra rouge.",
+      "Le lien deviendra violet au survol de la souris.",
+      "Après avoir été cliqué, le lien s'affichera en violet lors des prochaines visites."
+    ],
+    "reponse": [
+      "Un lien non visité apparaîtra en bleu.",
+      "Pendant l'instant précis du clic, le lien deviendra rouge.",
+      "Après avoir été cliqué, le lien s'affichera en violet lors des prochaines visites."
+    ],
+    "explication": "Les pseudo-classes `:link`, `:visited`, et `:active` permettent de styliser les différents états d'un lien : son état initial (`:link`), son état après visite (`:visited`), et son état pendant le clic (`:active`)."
+  },
+  {
+    "id": 3187,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n@keyframes tilt {\n  30% { transform: skew(20deg); }\n  60% { transform: skew(-20deg); }\n}\n.item {\n  animation: tilt 3s infinite;\n}\n```\nQuelles sont les affirmations correctes ?\nCochez toutes les affirmations correctes.",
+    "options": [
+      "L'élément aura `skew(20deg)` à 30% de l'animation",
+      "L'élément aura `skew(-20deg)` à 60% de l'animation",
+      "Sans autre transformation de départ, l'élément reviendra à son état initial à la fin de chaque cycle",
+      "L'animation s’exécutera une seule fois"
+    ],
+    "reponse": [
+      "L'élément aura `skew(20deg)` à 30% de l'animation",
+      "L'élément aura `skew(-20deg)` à 60% de l'animation",
+      "Sans autre transformation de départ, l'élément reviendra à son état initial à la fin de chaque cycle"
+    ],
+    "explication": "L'élément est incliné à 30%, incliné en sens opposé à 60%, puis revient à son état initial à chaque cycle grâce à `infinite`."
+  },
+  {
+    "id": 3188,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Complétez la règle pour justifier le texte des paragraphes de classe `article`.\n```css\np.article {\n  text-align: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "justify",
+      "justify;"
+    ],
+    "explication": "La valeur `justify` aligne le texte sur les marges gauche et droite."
+  },
+  {
+    "id": 3189,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné le code suivant, quelles affirmations sont correctes lorsque l'on survole l'élément `.boite` ?\n```html\n<div class=\"boite\"></div>\n```\n```css\n.boite {\n  width: 100px;\n  height: 100px;\n  background-color: blue;\n  transition: background-color 0.5s, transform 0.5s;\n}\n.boite:hover {\n  background-color: red;\n  transform: rotate(45deg);\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "La couleur de fond passera instantanément du bleu au rouge.",
+      "La boîte tournera de 45 degrés en 0.5 seconde.",
+      "La couleur de fond passera du bleu au rouge en 0.5 seconde.",
+      "Lorsque la souris quitte la boîte, le retour sera aussi progressif."
+    ],
+    "reponse": [
+      "La boîte tournera de 45 degrés en 0.5 seconde.",
+      "La couleur de fond passera du bleu au rouge en 0.5 seconde.",
+      "Lorsque la souris quitte la boîte, le retour sera aussi progressif."
+    ],
+    "explication": "Les deux propriétés indiquées dans `transition` changent progressivement pendant 0,5 seconde au survol."
+  },
+  {
+    "id": 3190,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Complétez la règle pour afficher des puces circulaires placées à l'intérieur des éléments de liste.\n```css\nli {\n  list-style: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "circle inside",
+      "circle inside;",
+      "inside circle",
+      "inside circle;"
+    ],
+    "explication": "La super-propriété `list-style` peut regrouper le type de marqueur et sa position."
+  },
+  {
+    "id": 3191,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné la règle CSS suivante, quelles affirmations sont correctes ?\n```css\n.transparent {\n  opacity: 0.5;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "L'élément et tout son contenu (texte, images) deviendront transparents à 50%.",
+      "Seul l'arrière-plan de l'élément deviendra transparent.",
+      "L'élément sera complètement invisible.",
+      "La valeur `0.5` est équivalente à la valeur `50%`."
+    ],
+    "reponse": [
+      "L'élément et tout son contenu (texte, images) deviendront transparents à 50%.",
+      "La valeur `0.5` est équivalente à la valeur `50%`."
+    ],
+    "explication": "`opacity` affecte tout l'élément et son contenu. Les valeurs `0.5` et `50%` donnent une opacité de moitié."
+  },
+  {
+    "id": 3192,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez le code avec la super-propriété correcte pour définir à la fois la couleur de fond et l'image de fond en une seule règle.\n```css\nbody {\n  ...: #000 url('image.jpg');\n}\n```",
+    "options": [],
+    "reponse": [
+      "background",
+      "`background`"
+    ],
+    "explication": "La super-propriété `background` est un raccourci qui permet de définir plusieurs propriétés d'arrière-plan (comme `background-color` et `background-image`) en une seule déclaration."
+  },
+  {
+    "id": 3193,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle pour que l'animation `rebond` dure 2 secondes.\n```css\n.element {\n  animation-name: rebond;\n  animation-duration: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "2s",
+      "2s;",
+      "2000ms",
+      "2000ms;"
+    ],
+    "explication": "La propriété `animation-duration` définit la durée d'un cycle de l'animation."
+  },
+  {
+    "id": 3194,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle est la différence entre `display: inline-block` et `float: left` ?",
+    "options": [
+      "Aucune, le résultat est le même",
+      "`inline-block` place l'élément dans le flux comme un mot, `float` le sort du flux",
+      "`float` ne permet pas de définir de `width`",
+      "`inline-block` ne fonctionne que pour les images"
+    ],
+    "reponse": [
+      "`inline-block` place l'élément dans le flux comme un mot, `float` le sort du flux"
+    ],
+    "explication": "`inline-block` est plus prévisible pour créer des grilles simples car les éléments restent dans le flux normal. `float` est une technique plus ancienne qui sort l'élément du flux, ce qui peut compliquer la gestion des éléments suivants."
+  },
+  {
+    "id": 3195,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle règle répète une image de fond horizontalement et lui donne une largeur de 100px et une hauteur de 50px ?",
+    "options": [
+      "`background-image: url('fond.jpg'); background-repeat: repeat-x; background-size: 100px 50px;`",
+      "`background-image: url('fond.jpg'); background-repeat: repeat-y; background-size: 50px 100px;`",
+      "`background-color: url('fond.jpg'); background-repeat: repeat-x;`",
+      "`background-image: url('fond.jpg'); background-size: 100% 50%;`"
+    ],
+    "reponse": [
+      "`background-image: url('fond.jpg'); background-repeat: repeat-x; background-size: 100px 50px;`"
+    ],
+    "explication": "`repeat-x` répète horizontalement et `background-size` reçoit d'abord la largeur puis la hauteur."
+  },
+  {
+    "id": 3196,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Complétez la règle pour afficher une image en niveaux de gris à 50%.\n```css\nimg {\n  filter: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "grayscale(50%)",
+      "grayscale(.5)",
+      "grayscale(0.5)",
+      "grayscale(50%);",
+      "grayscale(.5);"
+    ],
+    "explication": "La fonction `grayscale()` applique un effet de niveaux de gris selon le pourcentage indiqué."
+  },
+  {
+    "id": 3197,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Un parent en `position: relative` a `overflow: hidden`. Un enfant en `position: absolute` dépasse ses bords. Que se passe-t-il ?",
+    "options": [
+      "La partie qui dépasse est coupée",
+      "L'enfant reste entièrement visible",
+      "Le parent devient fixe",
+      "L'enfant passe au centre du parent"
+    ],
+    "reponse": [
+      "La partie qui dépasse est coupée"
+    ],
+    "explication": "Avec un parent positionné, `overflow: hidden` coupe la partie de l'enfant absolu qui dépasse."
+  },
+  {
+    "id": 3198,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Quelle est la syntaxe pour appliquer une rotation de 45 degrés ET un agrandissement de 50% en même temps à un élément ?",
+    "options": [],
+    "reponse": [
+      "transform: rotate(45deg) scale(1.5)",
+      "transform: rotate(45deg) scale(1.5);",
+      "transform: scale(1.5) rotate(45deg)",
+      "transform: scale(1.5) rotate(45deg);",
+      "transform: rotate(45deg) scale(150%)",
+      "transform: rotate(45deg) scale(150%);",
+      "transform: scale(150%) rotate(45deg)",
+      "transform: scale(150%) rotate(45deg);"
+    ],
+    "explication": "On peut combiner plusieurs fonctions de `transform` en les listant les unes après les autres, séparées par un espace, dans la même déclaration."
+  },
+  {
+    "id": 3199,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Étant donné le code suivant, quelles affirmations sont correctes ?\n```css\n.cercle {\n  width: 100px;\n  height: 100px;\n  border: 2px solid red;\n  border-radius: 50%;\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "L'élément sera un carré aux coins arrondis.",
+      "L'élément aura une forme circulaire.",
+      "La bordure sera rouge et solide.",
+      "La largeur totale de l'élément sera de 104px."
+    ],
+    "reponse": [
+      "L'élément aura une forme circulaire.",
+      "La bordure sera rouge et solide.",
+      "La largeur totale de l'élément sera de 104px."
+    ],
+    "explication": "Appliquer un `border-radius` de `50%` à un élément carré (même `width` et `height`) le transforme en cercle. La bordure (`2px` de chaque côté) s'ajoute à la `width` pour une largeur totale de `100px + 2*2px = 104px`."
+  },
+  {
+    "id": 3200,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Écrivez un sélecteur qui cible uniquement les champs `<input>` portant l'attribut `disabled`.",
+    "options": [],
+    "reponse": [
+      "input[disabled]",
+      "`input[disabled]`"
+    ],
+    "explication": "La forme `element[attr]` cible les éléments qui possèdent l'attribut indiqué."
+  },
+  {
+    "id": 3201,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Quel sélecteur cible uniquement les champs `<input>` de type `email` ?",
+    "options": [
+      "`input.email`",
+      "`input[type=\"email\"]`",
+      "`#email`",
+      "`input:email`"
+    ],
+    "reponse": [
+      "`input[type=\"email\"]`"
+    ],
+    "explication": "La forme `element[attr=valeur]` permet de cibler un type de champ précis."
+  },
+  {
+    "id": 3202,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "debutant",
+    "question": "Complétez la règle pour afficher les titres `h2` en majuscules.\n```css\nh2 {\n  text-transform: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "uppercase",
+      "uppercase;"
+    ],
+    "explication": "La valeur `uppercase` de `text-transform` affiche le texte en majuscules."
+  },
+  {
+    "id": 3203,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "En observant le code, quelles affirmations sont correctes ?\n```html\n<p class=\"note\">A</p>\n<p>B</p>\n```\n```css\np { color: blue; }\np.note { font-weight: bold; }\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "A est bleu et gras",
+      "B est bleu",
+      "B est gras",
+      "A est seulement gras"
+    ],
+    "reponse": [
+      "A est bleu et gras",
+      "B est bleu"
+    ],
+    "explication": "La règle `p` s'applique aux deux paragraphes et `p.note` ajoute le gras au premier."
+  },
+  {
+    "id": 3204,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Une boîte a `width: 150px; padding: 10px; border: 5px solid black;`. Quelle est sa largeur totale sans `margin` ?",
+    "options": [
+      "`165px`",
+      "`170px`",
+      "`180px`",
+      "`190px`"
+    ],
+    "reponse": [
+      "`180px`"
+    ],
+    "explication": "Le calcul est 150 + 2×10 de padding + 2×5 de bordure = 180px."
+  },
+  {
+    "id": 3205,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Complétez la règle pour animer `background-color` pendant 2 secondes avec un délai de 1 seconde.\n```css\n.bouton {\n  transition: ...;\n}\n```",
+    "options": [],
+    "reponse": [
+      "background-color 2s 1s",
+      "background-color 2s 1s;",
+      "2s background-color 1s",
+      "2s background-color 1s;",
+      "2s 1s background-color",
+      "2s 1s background-color;",
+      "background-color 2000ms 1000ms",
+      "background-color 2000ms 1000ms;"
+    ],
+    "explication": "Dans `transition`, on indique la propriété, la durée puis le délai."
+  },
+  {
+    "id": 3206,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "intermediaire",
+    "question": "Quelles déclarations utilisent correctement des propriétés du référentiel ? Cochez toutes les réponses correctes.",
+    "options": [
+      "`list-style-type: upper-roman;`",
+      "`border-collapse: collapse;`",
+      "`background-repeat: repeat-y;`",
+      "`display: inline-block;`"
+    ],
+    "reponse": [
+      "`list-style-type: upper-roman;`",
+      "`border-collapse: collapse;`",
+      "`background-repeat: repeat-y;`",
+      "`display: inline-block;`"
+    ],
+    "explication": "Ces quatre déclarations utilisent des propriétés et valeurs prévues au référentiel."
+  },
+  {
+    "id": 3207,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\np { color: black; }\n.note { color: blue; }\np.note { color: red; }\n```\nQuelle couleur aura `<p class=\"note\">` ?",
+    "options": [
+      "Noire",
+      "Bleue",
+      "Rouge",
+      "Violette"
+    ],
+    "reponse": [
+      "Rouge"
+    ],
+    "explication": "Le sélecteur `p.note` est plus spécifique que `.note` et que `p`."
+  },
+  {
+    "id": 3208,
+    "type": "choix_multiple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "En observant le code, quelles affirmations sont correctes ?\n```css\n.carte {\n  position: relative;\n  overflow: hidden;\n  transition: transform 1s;\n}\n.carte:hover {\n  transform: scale(1.1);\n}\n```\nCochez toutes les affirmations correctes.",
+    "options": [
+      "La carte s'agrandit progressivement au survol",
+      "Le contenu qui dépasse est coupé",
+      "La carte devient fixe au survol",
+      "La transition dure 1 seconde"
+    ],
+    "reponse": [
+      "La carte s'agrandit progressivement au survol",
+      "Le contenu qui dépasse est coupé",
+      "La transition dure 1 seconde"
+    ],
+    "explication": "`overflow: hidden` coupe le dépassement et `transition` anime `transform` pendant 1 seconde."
+  },
+  {
+    "id": 3209,
+    "type": "zone_saisie",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "Écrivez la déclaration `animation` pour l'animation `pulse`, d'une durée de 2 secondes, répétée indéfiniment en alternant le sens.",
+    "options": [],
+    "reponse": [
+      "animation: infinite alternate pulse 2s",
+      "animation: infinite alternate pulse 2s;",
+      "animation: 2s alternate infinite pulse",
+      "animation: 2s alternate infinite pulse;",
+      "animation: pulse infinite alternate 2s",
+      "animation: pulse infinite alternate 2s;",
+      "animation: alternate 2s infinite pulse",
+      "animation: alternate 2s infinite pulse;",
+      "animation: 2s alternate pulse infinite",
+      "animation: 2s alternate pulse infinite;",
+      "animation: alternate 2s pulse infinite",
+      "animation: alternate 2s pulse infinite;",
+      "animation: pulse infinite 2s alternate",
+      "animation: pulse infinite 2s alternate;",
+      "animation: 2s pulse infinite alternate",
+      "animation: 2s pulse infinite alternate;",
+      "animation: alternate infinite 2s pulse",
+      "animation: alternate infinite 2s pulse;",
+      "animation: pulse alternate 2s infinite",
+      "animation: pulse alternate 2s infinite;",
+      "animation: infinite alternate 2s pulse",
+      "animation: infinite alternate 2s pulse;",
+      "animation: alternate pulse 2s infinite",
+      "animation: alternate pulse 2s infinite;",
+      "animation: infinite pulse alternate 2s",
+      "animation: infinite pulse alternate 2s;",
+      "animation: infinite 2s alternate pulse",
+      "animation: infinite 2s alternate pulse;",
+      "animation: pulse 2s infinite alternate",
+      "animation: pulse 2s infinite alternate;",
+      "animation: 2s infinite pulse alternate",
+      "animation: 2s infinite pulse alternate;",
+      "animation: infinite 2s pulse alternate",
+      "animation: infinite 2s pulse alternate;",
+      "animation: 2s pulse alternate infinite",
+      "animation: 2s pulse alternate infinite;",
+      "animation: pulse 2s alternate infinite",
+      "animation: pulse 2s alternate infinite;",
+      "animation: infinite pulse 2s alternate",
+      "animation: infinite pulse 2s alternate;",
+      "animation: alternate pulse infinite 2s",
+      "animation: alternate pulse infinite 2s;",
+      "animation: alternate infinite pulse 2s",
+      "animation: alternate infinite pulse 2s;",
+      "animation: 2s infinite alternate pulse",
+      "animation: 2s infinite alternate pulse;",
+      "animation: pulse alternate infinite 2s",
+      "animation: pulse alternate infinite 2s;"
+    ],
+    "explication": "La super-propriété `animation` regroupe le nom, la durée, le nombre de répétitions et la direction."
+  },
+  {
+    "id": 3210,
+    "type": "choix_simple",
+    "theme": "CSS",
+    "niveau": "avance",
+    "question": "```css\n@keyframes apparition {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n.message {\n  animation: apparition 2s;\n}\n```\nQuel effet est produit ?",
+    "options": [
+      "Le message apparaît progressivement en 2 secondes",
+      "Le message disparaît en 2 secondes",
+      "Le message tourne pendant 2 secondes",
+      "Le message se répète indéfiniment"
+    ],
+    "reponse": [
+      "Le message apparaît progressivement en 2 secondes"
+    ],
+    "explication": "L'opacité passe de 0 à 1 pendant les 2 secondes de l'animation."
+  }
+]
